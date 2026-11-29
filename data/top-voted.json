@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T15:04:15.657Z",
-  "total_tracked": 173,
+  "updated": "2026-11-29T23:42:02.384Z",
+  "total_tracked": 181,
   "top": [
+    {
+      "symbol": "GPIX",
+      "name": "Goldman Sachs S&P 500 Premium Income ETF",
+      "votes": 30,
+      "yield": "8.5%"
+    },
     {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
@@ -21,15 +27,9 @@
       "yield": "14%"
     },
     {
-      "symbol": "GPIX",
-      "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 9,
-      "yield": "8.5%"
-    },
-    {
       "symbol": "HDV",
       "name": "iShares Core High Dividend ETF",
-      "votes": 8,
+      "votes": 10,
       "yield": "3.1%"
     },
     {
@@ -45,6 +45,12 @@
       "yield": "1.4%"
     },
     {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 4,
+      "yield": "40.5%"
+    },
+    {
       "symbol": "HCOW",
       "name": "Amplify COWS Covered Call ETF",
       "votes": 4,
@@ -55,12 +61,6 @@
       "name": "Information Technology Covered Call & Growth ETF",
       "votes": 4,
       "yield": "11.8%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 1,
-      "yield": "28.7%"
     }
   ]
 }
