@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-29T05:40:58.815Z",
+  "updated": "2026-11-29T15:04:15.657Z",
   "total_tracked": 173,
   "top": [
+    {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 12,
+      "yield": "22%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 11,
+      "yield": "2.3%"
+    },
+    {
+      "symbol": "FIZY",
+      "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
+      "votes": 10,
+      "yield": "14%"
+    },
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
@@ -9,27 +27,21 @@
       "yield": "8.5%"
     },
     {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
       "votes": 8,
-      "yield": "22%"
+      "yield": "3.1%"
     },
     {
-      "symbol": "FIZY",
-      "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
+      "symbol": "SEPI",
+      "name": "Shelton Equity Premium Income ETF",
       "votes": 7,
-      "yield": "14%"
-    },
-    {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 6,
-      "yield": "2.3%"
+      "yield": "8.3%"
     },
     {
       "symbol": "COWS",
       "name": "Amplify Cash Flow Dividend Leaders ETF",
-      "votes": 4,
+      "votes": 5,
       "yield": "1.4%"
     },
     {
@@ -37,18 +49,6 @@
       "name": "Amplify COWS Covered Call ETF",
       "votes": 4,
       "yield": "10.0%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 4,
-      "yield": "3.1%"
-    },
-    {
-      "symbol": "SEPI",
-      "name": "Shelton Equity Premium Income ETF",
-      "votes": 4,
-      "yield": "8.3%"
     },
     {
       "symbol": "TYLG",
