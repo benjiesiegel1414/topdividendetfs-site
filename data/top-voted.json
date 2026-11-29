@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:22:26.118Z",
+  "updated": "2026-11-29T05:40:58.815Z",
   "total_tracked": 173,
   "top": [
     {
@@ -9,58 +9,58 @@
       "yield": "8.5%"
     },
     {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 8,
+      "yield": "22%"
+    },
+    {
       "symbol": "FIZY",
       "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
-      "votes": 2,
+      "votes": 7,
       "yield": "14%"
     },
     {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 2,
-      "yield": "22%"
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 6,
+      "yield": "2.3%"
+    },
+    {
+      "symbol": "COWS",
+      "name": "Amplify Cash Flow Dividend Leaders ETF",
+      "votes": 4,
+      "yield": "1.4%"
+    },
+    {
+      "symbol": "HCOW",
+      "name": "Amplify COWS Covered Call ETF",
+      "votes": 4,
+      "yield": "10.0%"
+    },
+    {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 4,
+      "yield": "3.1%"
+    },
+    {
+      "symbol": "SEPI",
+      "name": "Shelton Equity Premium Income ETF",
+      "votes": 4,
+      "yield": "8.3%"
+    },
+    {
+      "symbol": "TYLG",
+      "name": "Information Technology Covered Call & Growth ETF",
+      "votes": 4,
+      "yield": "11.8%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 1,
       "yield": "28.7%"
-    },
-    {
-      "symbol": "AMYY",
-      "name": "GraniteShares YieldBOOST AMD ETF",
-      "votes": 1,
-      "yield": "71%"
-    },
-    {
-      "symbol": "COWS",
-      "name": "Amplify Cash Flow Dividend Leaders ETF",
-      "votes": 1,
-      "yield": "1.4%"
-    },
-    {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 1,
-      "yield": "2.3%"
-    },
-    {
-      "symbol": "GPIQ",
-      "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
-      "votes": 1,
-      "yield": "10.5%"
-    },
-    {
-      "symbol": "HCOW",
-      "name": "Amplify COWS Covered Call ETF",
-      "votes": 1,
-      "yield": "10.0%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 1,
-      "yield": "3.1%"
     }
   ]
 }
