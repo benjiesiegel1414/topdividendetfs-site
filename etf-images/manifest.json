@@ -199,6 +199,14 @@
   "TSYW": "Roundhill Treasury Bond WeeklyPay ETF",
   "UBEW": "Roundhill UBER WeeklyPay ETF",
   "UNHW": "Roundhill UNH WeeklyPay ETF",
-  "XPAY": "Roundhill S&P 500 Target 20 Managed Distribution ETF"
+  "XPAY": "Roundhill S&P 500 Target 20 Managed Distribution ETF",
+  "DJIA": "Global X Dow 30 Covered Call ETF",
+  "IQQQ": "ProShares Nasdaq-100 High Income ETF",
+  "NBOS": "Neuberger Option Strategy ETF",
+  "PAPI": "Parametric Equity Premium Income ETF",
+  "QQA": "Invesco QQQ Income Advantage ETF",
+  "QQQT": "Defiance Nasdaq 100 Income Target ETF",
+  "QYLG": "Global X Nasdaq 100 Covered Call & Growth ETF",
+  "SPYD": "SPDR Portfolio S&P 500 High Dividend ETF"
  }
 }
