@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-02T01:14:19.508Z",
-  "total_tracked": 181,
+  "updated": "2026-12-03T06:16:11.075Z",
+  "total_tracked": 180,
   "top": [
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 40,
-      "yield": "8.9%"
+      "votes": 50,
+      "yield": "8.7%"
+    },
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 14,
+      "yield": "16%"
+    },
+    {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 13,
+      "yield": "3.1%"
     },
     {
       "symbol": "DIVB",
@@ -15,34 +27,22 @@
       "yield": "2.1%"
     },
     {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 12,
-      "yield": "16%"
-    },
-    {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 12,
       "yield": "22%"
     },
     {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 11,
+      "yield": "40.5%"
+    },
+    {
       "symbol": "FIZY",
       "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
       "votes": 10,
       "yield": "14%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 10,
-      "yield": "3.4%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 7,
-      "yield": "40.5%"
     },
     {
       "symbol": "SEPI",
@@ -57,10 +57,10 @@
       "yield": "1.4%"
     },
     {
-      "symbol": "HCOW",
-      "name": "Amplify COWS Covered Call ETF",
-      "votes": 4,
-      "yield": "10.0%"
+      "symbol": "JEPQ",
+      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
+      "votes": 5,
+      "yield": "12.1%"
     }
   ]
 }
