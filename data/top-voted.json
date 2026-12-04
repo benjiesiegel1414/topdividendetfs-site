@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:16:11.075Z",
+  "updated": "2026-12-04T07:31:31.689Z",
   "total_tracked": 180,
   "top": [
     {
@@ -11,8 +11,14 @@
     {
       "symbol": "HAKY",
       "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 14,
+      "votes": 15,
       "yield": "16%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 13,
+      "yield": "2.1%"
     },
     {
       "symbol": "HDV",
@@ -21,22 +27,16 @@
       "yield": "3.1%"
     },
     {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
       "votes": 12,
-      "yield": "2.1%"
+      "yield": "40.5%"
     },
     {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 12,
       "yield": "22%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 11,
-      "yield": "40.5%"
     },
     {
       "symbol": "FIZY",
