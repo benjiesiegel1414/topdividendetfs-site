@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-04T07:31:31.689Z",
+  "updated": "2026-12-04T20:19:14.478Z",
   "total_tracked": 180,
   "top": [
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 50,
-      "yield": "8.7%"
+      "yield": "8.8%"
     },
     {
       "symbol": "HAKY",
       "name": "Amplify HACK Cybersecurity Covered Call ETF",
       "votes": 15,
-      "yield": "16%"
-    },
-    {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 13,
-      "yield": "2.1%"
+      "yield": "14%"
     },
     {
       "symbol": "HDV",
       "name": "iShares Core High Dividend ETF",
-      "votes": 13,
+      "votes": 14,
       "yield": "3.1%"
     },
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 12,
+      "votes": 13,
       "yield": "40.5%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 13,
+      "yield": "2.3%"
     },
     {
       "symbol": "TMGN",
@@ -54,7 +54,7 @@
       "symbol": "COWS",
       "name": "Amplify Cash Flow Dividend Leaders ETF",
       "votes": 5,
-      "yield": "1.4%"
+      "yield": "1.3%"
     },
     {
       "symbol": "JEPQ",
