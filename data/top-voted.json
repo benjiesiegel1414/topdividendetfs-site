@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-06T15:15:48.379Z",
+  "updated": "2026-12-06T23:55:47.339Z",
   "total_tracked": 180,
   "top": [
     {
       "symbol": "SPYI",
       "name": "NEOS S&P 500 High Income ETF",
-      "votes": 8,
+      "votes": 9,
       "yield": "12.30%"
+    },
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 6,
+      "yield": "40.5%"
+    },
+    {
+      "symbol": "OVL",
+      "name": "Overlay Shares Large Cap Equity ETF",
+      "votes": 6,
+      "yield": "10.5%"
     },
     {
       "symbol": "JEPQ",
@@ -15,16 +27,10 @@
       "yield": "12.1%"
     },
     {
-      "symbol": "OVL",
-      "name": "Overlay Shares Large Cap Equity ETF",
-      "votes": 5,
-      "yield": "10.5%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
       "votes": 3,
-      "yield": "40.5%"
+      "yield": "63.4%"
     },
     {
       "symbol": "JEPI",
@@ -39,6 +45,12 @@
       "yield": "8.5%"
     },
     {
+      "symbol": "DIVO",
+      "name": "Amplify CWP Enhanced Dividend Income ETF",
+      "votes": 2,
+      "yield": "4.8%"
+    },
+    {
       "symbol": "GPIQ",
       "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
       "votes": 2,
@@ -49,18 +61,6 @@
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 2,
       "yield": "8.8%"
-    },
-    {
-      "symbol": "OVQ",
-      "name": "Overlay Shares Nasdaq 100 Income ETF",
-      "votes": 2,
-      "yield": "12%"
-    },
-    {
-      "symbol": "QDVO",
-      "name": "Amplify CWP Growth & Income ETF",
-      "votes": 2,
-      "yield": "10.8%"
     }
   ]
 }
