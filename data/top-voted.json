@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T01:17:03.608Z",
+  "updated": "2026-12-08T17:40:49.507Z",
   "total_tracked": 180,
   "top": [
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 11,
-      "yield": "40.5%"
+      "votes": 12,
+      "yield": "41.6%"
     },
     {
       "symbol": "SPYI",
       "name": "NEOS S&P 500 High Income ETF",
-      "votes": 11,
+      "votes": 12,
       "yield": "12.30%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 8,
+      "votes": 9,
       "yield": "12.1%"
     },
     {
@@ -25,6 +25,12 @@
       "name": "Overlay Shares Large Cap Equity ETF",
       "votes": 8,
       "yield": "10.5%"
+    },
+    {
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "votes": 7,
+      "yield": "3.0%"
     },
     {
       "symbol": "DIVB",
@@ -39,28 +45,22 @@
       "yield": "70.0%"
     },
     {
-      "symbol": "SCHD",
-      "name": "Schwab U.S. Dividend Equity ETF",
-      "votes": 5,
-      "yield": "3.0%"
-    },
-    {
       "symbol": "HAKY",
       "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 4,
+      "votes": 5,
       "yield": "14%"
     },
     {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "symbol": "JEPI",
+      "name": "JPMorgan Equity Premium Income ETF",
       "votes": 4,
-      "yield": "22%"
+      "yield": "8.1%"
     },
     {
-      "symbol": "BALI",
-      "name": "iShares US Large Cap Premium Income Active ETF",
-      "votes": 3,
-      "yield": "8.6%"
+      "symbol": "QQQI",
+      "name": "NEOS Nasdaq 100 High Income ETF",
+      "votes": 4,
+      "yield": "14.2%"
     }
   ]
 }
