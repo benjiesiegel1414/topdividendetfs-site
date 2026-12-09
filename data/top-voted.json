@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:40:49.507Z",
+  "updated": "2026-12-09T03:14:18.283Z",
   "total_tracked": 180,
   "top": [
     {
@@ -17,8 +17,20 @@
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 9,
+      "votes": 10,
       "yield": "12.1%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 8,
+      "yield": "2.1%"
+    },
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 8,
+      "yield": "14%"
     },
     {
       "symbol": "OVL",
@@ -33,34 +45,22 @@
       "yield": "3.0%"
     },
     {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 6,
-      "yield": "2.1%"
-    },
-    {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 5,
+      "votes": 6,
       "yield": "70.0%"
     },
     {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 6,
+      "yield": "22%"
+    },
+    {
+      "symbol": "COWS",
+      "name": "Amplify Cash Flow Dividend Leaders ETF",
       "votes": 5,
-      "yield": "14%"
-    },
-    {
-      "symbol": "JEPI",
-      "name": "JPMorgan Equity Premium Income ETF",
-      "votes": 4,
-      "yield": "8.1%"
-    },
-    {
-      "symbol": "QQQI",
-      "name": "NEOS Nasdaq 100 High Income ETF",
-      "votes": 4,
-      "yield": "14.2%"
+      "yield": "1.3%"
     }
   ]
 }
