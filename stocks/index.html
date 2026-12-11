@@ -8,11 +8,11 @@
     <meta name="robots" content="index, follow">
     <meta name="author" content="TopDividendETFs.com">
     <title>Top Dividend Stocks 2026: Dividend Kings, Aristocrats &amp; High Yield Screener | TopDividendETFs.com</title>
-    <meta name="description" content="Free screener of 160+ top dividend stocks updated daily: Dividend Kings, Dividend Aristocrats, high yield and monthly payers. Compare yield, dividend growth, years of increases, total return and price decay.">
+    <meta name="description" content="Free screener of 470+ top dividend stocks updated daily: Dividend Kings, Dividend Aristocrats, high yield and monthly payers. Compare yield, dividend growth, years of increases, total return and price decay.">
     <link rel="canonical" href="https://topdividendetfs.com/stocks/">
 
     <meta property="og:title" content="Top Dividend Stocks 2026: Kings, Aristocrats &amp; High Yield">
-    <meta property="og:description" content="Screen 160+ dividend stocks by yield, dividend growth, years of increases, total return and price decay. Updated daily, 100% free.">
+    <meta property="og:description" content="Screen 470+ dividend stocks by yield, dividend growth, years of increases, total return and price decay. Updated daily, 100% free.">
     <meta property="og:image" content="https://topdividendetfs.com/images/top-dividend-stocks-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@TopDividendETFs">
     <meta name="twitter:title" content="Top Dividend Stocks 2026: Kings, Aristocrats &amp; High Yield">
-    <meta name="twitter:description" content="Screen 160+ dividend stocks by yield, dividend growth, years of increases and total return. Updated daily.">
+    <meta name="twitter:description" content="Screen 470+ dividend stocks by yield, dividend growth, years of increases and total return. Updated daily.">
     <meta name="twitter:image" content="https://topdividendetfs.com/images/top-dividend-stocks-card.png">
     <link rel="icon" href="/favicon.ico">
 
@@ -127,6 +127,8 @@
         tbody tr.row:hover{background:#dff5eb;cursor:pointer}
         .sort-asc::after{content:' \25B2'}.sort-desc::after{content:' \25BC'}
         .symbol{font-weight:900;font-size:1.15em;color:var(--green-deep)}
+        .symbol a{color:inherit;text-decoration:none;border-bottom:2px solid rgba(22,163,116,.35)}
+        tbody tr.row:hover .symbol a{border-bottom-color:var(--green-shine)}
         .col-name{color:#555;text-align:center;max-width:230px}
         .tagrow{display:flex;gap:4px;flex-wrap:wrap;margin-top:3px;justify-content:center}
         @media(max-width:768px){.tagrow{justify-content:flex-end}}
@@ -223,7 +225,7 @@
 
     <h1>Top Dividend Stocks 2026</h1>
     <p class="intro-text">
-        <strong id="countTxt">160+</strong> of the top dividend stocks in one screener: every <strong>Dividend King</strong>, every <strong>Dividend Aristocrat</strong>, plus the most popular high yield, monthly, REIT, BDC and MLP names.
+        <strong id="countTxt">470+</strong> of the top dividend stocks in one screener: every <strong>Dividend King</strong>, every <strong>Dividend Aristocrat</strong>, plus the large-cap dividend payers of the S&amp;P 500, big international names, and the most popular high yield, monthly, REIT, BDC and MLP stocks. Tap any stock for its full dividend page.
         <span class="big">Updated DAILY! 100% FREE! Sort by any column and screen for anything.</span>
         <span class="small">
             <strong>Dividend Yield:</strong> latest regular dividend, annualized, divided by the share price (special dividends left out).<br>
@@ -291,6 +293,7 @@
     </div>
 
     <div class="more-wrap" id="moreWrap" hidden><button id="showMore" type="button"></button></div>
+    <p style="text-align:center;margin:10px 0 0;font-weight:900"><a href="/stocks/directory" style="color:var(--green)">Browse every dividend stock page by sector &rarr;</a></p>
 
     <div class="lists" id="lists"></div>
 
@@ -342,6 +345,7 @@
   function pct(v, signed){ if (v == null) return '<span style="color:#bbb">-</span>'; var c = v > 0 ? 'pos' : v < 0 ? 'neg' : ''; return '<span class="' + c + '">' + (signed && v > 0 ? '+' : '') + v.toFixed(1) + '%</span>'; }
   function money(v){ return v == null ? '-' : '$' + v.toFixed(2); }
   function has(s, t){ return s.tags.indexOf(t) > -1; }
+  function slug(t){ return String(t).toLowerCase().replace(/[^a-z0-9-]/g, '-'); }
   var VIEWS = {
     all: function(){ return true; },
     king: function(s){ return has(s, 'King'); },
@@ -370,7 +374,7 @@
 
   function rowHtml(s){
     return '<tr class="row" data-s="' + esc(s.s) + '">' +
-      '<td data-label="Symbol" class="symbol">' + esc(s.s) + '</td>' +
+      '<td data-label="Symbol" class="symbol"><a href="/stocks/' + slug(s.s) + '">' + esc(s.s) + '</a></td>' +
       '<td data-label="Company" class="col-name"><span>' + esc(s.n) + '<span class="tagrow">' + tagsHtml(s) + '</span></span></td>' +
       '<td data-label="Sector" class="mh">' + esc(s.sec) + '</td>' +
       '<td data-label="Price"><span>' + money(s.px) + (s.chg != null ? '<br><small class="' + (s.chg < 0 ? 'neg' : 'pos') + '">' + (s.chg > 0 ? '+' : '') + s.chg.toFixed(2) + '%</small>' : '') + '</span></td>' +
@@ -386,38 +390,6 @@
       '<td data-label="Trading Since" class="mh">' + (s.since <= 1985 ? 'Before 1985' : s.since) + '</td>' +
       '<td data-label="Off 52W High" class="mh">' + pct(s.offHi, false) + '</td>' +
       '</tr>';
-  }
-
-  function detailHtml(s){
-    // annual dividend totals, last 10 years
-    var by = {}, y0 = new Date().getFullYear();
-    (s.hist || []).forEach(function(h){ var y = +h[0].slice(0, 4); by[y] = (by[y] || 0) + h[1]; });
-    var firstYear = s.hist && s.hist.length ? +s.hist[0][0].slice(0, 4) : 0, partial = s.hist && s.hist.length && s.hist[0][0].slice(5) > '01-20';
-    var ys = Object.keys(by).map(Number).filter(function(y){ return y < y0 && !(partial && y === firstYear); }).sort();
-    var bars = '';
-    if (ys.length >= 2) {
-      var W = 520, H = 170, L = 44, B = 24, T = 12, max = Math.max.apply(null, ys.map(function(y){ return by[y]; })) * 1.12, bw = (W - L - 8) / ys.length;
-      for (var g = 0; g <= 2; g++) { var v = max * g / 2, yy = T + (H - T - B) * (1 - g / 2); bars += '<line x1="' + L + '" x2="' + (W - 6) + '" y1="' + yy + '" y2="' + yy + '" stroke="#e3ebe7"/><text x="' + (L - 5) + '" y="' + (yy + 4) + '" text-anchor="end" font-size="10" fill="#999">$' + v.toFixed(2) + '</text>'; }
-      ys.forEach(function(y, i){
-        var h = by[y] / max * (H - T - B), x = L + i * bw + 3;
-        bars += '<rect x="' + x.toFixed(1) + '" y="' + (H - B - h).toFixed(1) + '" width="' + (bw - 6).toFixed(1) + '" height="' + h.toFixed(1) + '" rx="3" fill="' + (i === ys.length - 1 ? '#16A374' : '#0F5C46') + '"><title>' + y + ': $' + by[y].toFixed(2) + '</title></rect>' +
-          '<text x="' + (x + (bw - 6) / 2).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="10" fill="#999">' + String(y).slice(2) + '</text>';
-      });
-      bars = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block" role="img" aria-label="Dividends paid per year">' + bars + '</svg>';
-    }
-    return '<tr class="detail"><td colspan="15"><div class="det">' +
-      '<div><h4>$' + esc(s.s) + ' dividends paid per year (per share)</h4>' + (bars || '<p>Not enough dividend history yet.</p>') + '</div>' +
-      '<div><h4>More on ' + esc(s.n) + '</h4><div class="det-stats">' +
-        '<div><em>Trailing yield</em><b>' + (s.ttmY == null ? '-' : s.ttmY.toFixed(2) + '%') + '</b></div>' +
-        '<div><em>Last dividend</em><b>' + (s.lastDiv == null ? '-' : '$' + s.lastDiv.toFixed(4)) + '</b></div>' +
-        '<div><em>Last ex-date</em><b>' + (s.exDate || '-') + '</b></div>' +
-        '<div><em>10Y div growth / yr</em><b>' + (s.g10 == null ? '-' : s.g10.toFixed(1) + '%') + '</b></div>' +
-        '<div><em>10Y total return / yr</em><b>' + (s.tr10 == null ? '-' : s.tr10.toFixed(1) + '%') + '</b></div>' +
-        '<div><em>Worst drop (5Y)</em><b>' + (s.mdd == null ? '-' : s.mdd.toFixed(1) + '%') + '</b></div>' +
-        '<div><em>52W range</em><b>' + money(s.lo52) + ' to ' + money(s.hi52) + '</b></div>' +
-        '<div><em>Price 5Y ago</em><b>' + money(s.p5) + '</b></div>' +
-        '<div><em>Sector</em><b>' + esc(s.sec) + '</b></div>' +
-      '</div></div></div></td></tr>';
   }
 
   function filtered(){
@@ -444,8 +416,8 @@
     });
     var all = rows.length; rows = rows.slice(0, shown);
     $('moreWrap').hidden = all <= shown; $('showMore').textContent = 'Show more stocks (' + (all - shown) + ' more)';
-    tbody.innerHTML = rows.length ? rows.map(function(s){ return rowHtml(s) + (open === s.s ? detailHtml(s) : ''); }).join('') : '<tr><td colspan="15" class="no-results">No stocks match these filters. Try loosening one.</td></tr>';
-    $('resultLine').textContent = all + ' of ' + DATA.length + ' dividend stocks match. Tap any stock for its dividend history.';
+    tbody.innerHTML = rows.length ? rows.map(rowHtml).join('') : '<tr><td colspan="15" class="no-results">No stocks match these filters. Try loosening one.</td></tr>';
+    $('resultLine').textContent = all + ' of ' + DATA.length + ' dividend stocks match. Tap any stock for its full dividend page.';
     document.querySelectorAll('th').forEach(function(th){ th.classList.remove('sort-asc', 'sort-desc'); if (th.dataset.k === sortK) th.classList.add(sortDir > 0 ? 'sort-asc' : 'sort-desc'); });
   }
 
@@ -485,8 +457,9 @@
   });
   tbody.addEventListener('click', function(e){
     var tr = e.target.closest('tr.row'); if (!tr) return;
-    open = open === tr.dataset.s ? null : tr.dataset.s; render();
-    if (open) gtag('event', 'stock_detail_open', { symbol: open });
+    if (e.target.closest('a')) return;                      // the ticker link handles itself
+    try { gtag('event', 'stock_page_open', { symbol: tr.dataset.s }); } catch (x) {}
+    location.href = '/stocks/' + slug(tr.dataset.s);
   });
   document.querySelectorAll('.chip').forEach(function(c){
     c.addEventListener('click', function(){
