@@ -1,6 +1,7 @@
 name: Dividend Stocks Data
 
-# Refreshes stocks/stocks.json for topdividendetfs.com/stocks (prices, yields, dividend growth, returns).
+# Refreshes stocks/stocks.json for topdividendetfs.com/stocks (prices, yields, dividend growth, returns),
+# plus one page per stock (stocks/<ticker>.html), stocks/directory.html and stocks/q.json.
 # The stock list lives in stocks/universe.csv: add a row there and the stock shows up on the next run.
 on:
   schedule:
@@ -36,7 +37,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Build stocks.json
+      - name: Build stocks.json and the stock pages
         run: node scripts/build-stocks.mjs
 
       - name: Commit if changed
@@ -44,7 +45,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stocks/stocks.json
+          git add -A stocks
           if git diff --cached --quiet; then
             echo "No changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
