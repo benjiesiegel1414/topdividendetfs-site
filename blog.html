@@ -1367,17 +1367,17 @@
         <small style="color:#666; font-size:0.78em; font-weight:400; text-align:center; max-width:100%; overflow-wrap:anywhere;">Read carefully before investing. Prospectus: <a href="https://lsfunds.com/hubfs/Regulatory/Prospectus.pdf?hsLang=en" target="_blank" rel="noopener noreferrer" style="color:#666 !important; font-family:inherit !important; font-size:inherit !important; font-weight:400 !important; text-shadow:none !important; background:none !important; letter-spacing:normal; text-decoration:underline !important;">https://lsfunds.com/hubfs/Regulatory/Prospectus.pdf?hsLang=en</a></small>
     </div>
 
-        <!-- LATEST -->
+        <!-- LATEST: filled automatically from the four newest cards in the article grid below (by data-date). Nothing to edit here when adding a post. -->
         <div class="section-label" id="latest"><span>Latest Articles</span></div>
         <div class="latest-wrap">
-            <a class="lead-card" href="https://topdividendetfs.com/simply-wall-st-black-friday-deal">
+            <a class="lead-card" href="https://topdividendetfs.com/dvy-etf-dividend-history-2026">
                 <span class="lead-badge">&#10024; Newest Article</span>
-                <span class="lead-meta">Nov 23, 2026 &bull; Investing Tools &amp; Reviews</span>
-                <h2>Simply Wall St Black Friday 2026: 50% Off Annual Plans (Nov 23 to Dec 4)</h2>
-                <p>Simply Wall St is 50% off annual plans through December 4. What it does for dividend investors, who it's for, and how to claim the deal (no code needed).</p>
+                <span class="lead-meta">Dec 10, 2026 &bull; Dividend Dates &amp; History</span>
+                <h2>DVY Dividend History 2026: Every Payout and Next Date</h2>
+                <p>Every $DVY quarterly payout since 2023, four straight years of higher annual dividends, the December 15 ex-date, the 2027 schedule, how the index picks stocks and what $10,000 pays.</p>
                 <span class="lead-btn">Read the article &#8594;</span>
             </a>
-            <div class="side-list"><a class="side-card" href="https://topdividendetfs.com/amdy-etf-dividend-history-2026.html"><span class="side-icon">&#10024;</span><span><em>Nov 22, 2026 &bull; Dividend Dates &amp; History</em><strong>AMDY Dividend History 2026: Every Weekly Payout and Yield</strong></span></a><a class="side-card" href="https://topdividendetfs.com/sgov-etf-dividend-dates-2026.html"><span class="side-icon"></span><span><em>Nov 20, 2026 &bull; Dividend Dates &amp; History</em><strong>SGOV Dividend Dates 2026: Next Ex-Date, Every Payout</strong></span></a><a class="side-card" href="https://topdividendetfs.com/jepq-vs-qqqi-2026.html"><span class="side-icon"></span><span><em>Nov 17, 2026 &bull; ETF Deep Dives &amp; Comparisons</em><strong>JEPQ vs QQQI 2026: Which Nasdaq Income ETF Is Better?</strong></span></a></div>
+            <div class="side-list"><a class="side-card" href="https://topdividendetfs.com/schd-q4-2026-record-dividend"><span class="side-icon">&#10024;</span><span><em>Dec 8, 2026 &bull; SCHD Hub</em><strong>Biggest SCHD Dividend Ever: $0.2798 Per Share for Q4 2026</strong></span></a><a class="side-card" href="https://topdividendetfs.com/haky-etf-review-2026"><span class="side-icon"></span><span><em>Dec 8, 2026 &bull; ETF Deep Dives &amp; Comparisons</em><strong>This ETF Targets 15% Yield and Just Keeps Growing ($HAKY)</strong></span></a><a class="side-card" href="https://topdividendetfs.com/jepi-vs-jepq-2026"><span class="side-icon"></span><span><em>Dec 7, 2026 &bull; ETF Deep Dives &amp; Comparisons</em><strong>JEPI vs JEPQ 2026: Which JPMorgan Income ETF Is Better?</strong></span></a></div>
         </div>
 
         <!-- START HERE -->
@@ -2737,6 +2737,16 @@
   cards=[].slice.call(grid.querySelectorAll('.blog-card'));
   /* keep the hero badge in step with the grid: live article count and newest post date */
   (function(){var hb=document.getElementById('heroBadge');if(!hb||!cards.length)return;var mx='';cards.forEach(function(c){var d=c.dataset.date||'';if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&d>mx)mx=d;});var t=cards.length+' Articles';if(mx){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],p=mx.split('-');t+=' \u2022 Updated '+M[+p[1]-1]+' '+(+p[2])+', '+p[0];}hb.textContent=t;})();
+  /* Latest Articles: always the four newest cards in the grid, so a new post shows up here on its own */
+  (function(){var w=document.querySelector('.latest-wrap');if(!w||cards.length<4)return;
+    var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    function e(t){return String(t||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+    function info(c){var a=c.querySelector('a.read-more')||c.querySelector('a'),p=(c.dataset.date||'').split('-');
+      return{h:a?a.getAttribute('href').replace(/\.html$/,''):'#',d:p.length===3?M[+p[1]-1]+' '+(+p[2])+', '+p[0]:'',c:NAMES[c.dataset.cat]||'Article',t:((c.querySelector('h3')||{}).textContent||'').trim(),p:((c.querySelector('.blog-card-body p')||{}).textContent||'').trim()};}
+    var top=cards.slice().sort(function(a,b){return a.dataset.date<b.dataset.date?1:a.dataset.date>b.dataset.date?-1:0;}).slice(0,4).map(info),L=top[0];
+    w.innerHTML='<a class="lead-card" href="'+e(L.h)+'"><span class="lead-badge">&#10024; Newest Article</span><span class="lead-meta">'+e(L.d)+' &bull; '+e(L.c)+'</span><h2>'+e(L.t)+'</h2><p>'+e(L.p)+'</p><span class="lead-btn">Read the article &#8594;</span></a>'+
+      '<div class="side-list">'+top.slice(1).map(function(x,i){return '<a class="side-card" href="'+e(x.h)+'"><span class="side-icon">'+(i===0?'&#10024;':'')+'</span><span><em>'+e(x.d)+' &bull; '+e(x.c)+'</em><strong>'+e(x.t)+'</strong></span></a>';}).join('')+'</div>';
+  })();
   var countEl=document.getElementById('resultCount'), clr=document.getElementById('clearFilters'), more=document.getElementById('showMore'), none=document.getElementById('noResults');
   function order(){
     var s=document.getElementById('blogSort').value;
