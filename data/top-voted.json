@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12T05:07:57.999Z",
+  "updated": "2026-12-12T21:34:54.727Z",
   "total_tracked": 180,
   "top": [
+    {
+      "symbol": "AVGW",
+      "name": "Roundhill AVGO WeeklyPay ETF",
+      "votes": 1,
+      "yield": "57%"
+    },
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
@@ -13,6 +19,12 @@
       "name": "REX FANG & Innovation Equity Premium Income ETF",
       "votes": 1,
       "yield": "25.2%"
+    },
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 1,
+      "yield": "14%"
     },
     {
       "symbol": "JEPQ",
@@ -33,34 +45,22 @@
       "yield": "11.3%"
     },
     {
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "votes": 1,
+      "yield": "3.0%"
+    },
+    {
+      "symbol": "SOXY",
+      "name": "YieldMax® Target 12™ Semiconductor Option Income ETF",
+      "votes": 1,
+      "yield": "12%"
+    },
+    {
       "symbol": "SPHD",
       "name": "Invesco S&P 500 High Dividend Low Volatility ETF",
       "votes": 1,
       "yield": "4.7%"
-    },
-    {
-      "symbol": "AAPW",
-      "name": "Roundhill AAPL WeeklyPay ETF",
-      "votes": 0,
-      "yield": "18%"
-    },
-    {
-      "symbol": "ACKY",
-      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
-      "votes": 0,
-      "yield": "15.8%"
-    },
-    {
-      "symbol": "AHD",
-      "name": "GraniteShares Autocallable HOOD ETF",
-      "votes": 0,
-      "yield": "37%"
-    },
-    {
-      "symbol": "AIPI",
-      "name": "REX AI Equity Premium Income ETF",
-      "votes": 0,
-      "yield": "34.8%"
     }
   ]
 }
