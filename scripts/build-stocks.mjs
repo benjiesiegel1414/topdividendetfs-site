@@ -510,6 +510,7 @@ function stockPage(s, all) {
     <a href="https://etftotalreturns.com/" class="site-pill">&#128202; ETFTotalReturns.com</a>
     <a href="https://topdividendtools.com/" class="site-pill">&#128736;&#65039; TopDividendTools.com</a>
     <a href="https://topetfs.com/" class="site-pill">&#128240; TopETFs.com</a>
+    <a href="https://everythingetfs.com/" class="site-pill">🌐 EverythingETFs.com</a>
 </div></div>
 
 <div class="hero"><div class="hero-in">
