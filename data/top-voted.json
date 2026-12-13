@@ -1,66 +1,66 @@
 {
-  "updated": "2026-12-12T21:34:54.727Z",
+  "updated": "2026-12-13T11:44:18.208Z",
   "total_tracked": 180,
   "top": [
     {
-      "symbol": "AVGW",
-      "name": "Roundhill AVGO WeeklyPay ETF",
-      "votes": 1,
-      "yield": "57%"
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 6,
+      "yield": "22%"
     },
     {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 1,
-      "yield": "40.5%"
+      "symbol": "COWS",
+      "name": "Amplify Cash Flow Dividend Leaders ETF",
+      "votes": 4,
+      "yield": "1.3%"
     },
     {
-      "symbol": "FEPI",
-      "name": "REX FANG & Innovation Equity Premium Income ETF",
-      "votes": 1,
-      "yield": "25.2%"
+      "symbol": "CSHI",
+      "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
+      "votes": 4,
+      "yield": "5.0%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 4,
+      "yield": "2.2%"
     },
     {
       "symbol": "HAKY",
       "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 1,
+      "votes": 4,
       "yield": "14%"
+    },
+    {
+      "symbol": "HCOW",
+      "name": "Amplify COWS Covered Call ETF",
+      "votes": 4,
+      "yield": "9.9%"
+    },
+    {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 3,
+      "yield": "3.1%"
+    },
+    {
+      "symbol": "SEPI",
+      "name": "Shelton Equity Premium Income ETF",
+      "votes": 3,
+      "yield": "8.3%"
+    },
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 2,
+      "yield": "40.5%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 1,
+      "votes": 2,
       "yield": "13.3%"
-    },
-    {
-      "symbol": "QQQI",
-      "name": "NEOS Nasdaq 100 High Income ETF",
-      "votes": 1,
-      "yield": "14.2%"
-    },
-    {
-      "symbol": "QYLD",
-      "name": "Global X Nasdaq 100 Covered Call ETF",
-      "votes": 1,
-      "yield": "11.3%"
-    },
-    {
-      "symbol": "SCHD",
-      "name": "Schwab U.S. Dividend Equity ETF",
-      "votes": 1,
-      "yield": "3.0%"
-    },
-    {
-      "symbol": "SOXY",
-      "name": "YieldMax® Target 12™ Semiconductor Option Income ETF",
-      "votes": 1,
-      "yield": "12%"
-    },
-    {
-      "symbol": "SPHD",
-      "name": "Invesco S&P 500 High Dividend Low Volatility ETF",
-      "votes": 1,
-      "yield": "4.7%"
     }
   ]
 }
