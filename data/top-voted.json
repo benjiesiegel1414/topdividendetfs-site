@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-13T11:44:18.208Z",
+  "updated": "2026-12-14T03:16:53.320Z",
   "total_tracked": 180,
   "top": [
+    {
+      "symbol": "GPIX",
+      "name": "Goldman Sachs S&P 500 Premium Income ETF",
+      "votes": 11,
+      "yield": "9.1%"
+    },
+    {
+      "symbol": "SPYI",
+      "name": "NEOS S&P 500 High Income ETF",
+      "votes": 6,
+      "yield": "12.30%"
+    },
     {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
@@ -11,8 +23,26 @@
     {
       "symbol": "COWS",
       "name": "Amplify Cash Flow Dividend Leaders ETF",
-      "votes": 4,
+      "votes": 5,
       "yield": "1.3%"
+    },
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 5,
+      "yield": "14%"
+    },
+    {
+      "symbol": "HCOW",
+      "name": "Amplify COWS Covered Call ETF",
+      "votes": 5,
+      "yield": "9.9%"
+    },
+    {
+      "symbol": "JEPQ",
+      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
+      "votes": 5,
+      "yield": "13.3%"
     },
     {
       "symbol": "CSHI",
@@ -27,40 +57,10 @@
       "yield": "2.2%"
     },
     {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "symbol": "GPIQ",
+      "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
       "votes": 4,
-      "yield": "14%"
-    },
-    {
-      "symbol": "HCOW",
-      "name": "Amplify COWS Covered Call ETF",
-      "votes": 4,
-      "yield": "9.9%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 3,
-      "yield": "3.1%"
-    },
-    {
-      "symbol": "SEPI",
-      "name": "Shelton Equity Premium Income ETF",
-      "votes": 3,
-      "yield": "8.3%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 2,
-      "yield": "40.5%"
-    },
-    {
-      "symbol": "JEPQ",
-      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 2,
-      "yield": "13.3%"
+      "yield": "11.6%"
     }
   ]
 }
