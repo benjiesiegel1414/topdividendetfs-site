@@ -294,6 +294,12 @@
    }
 
     </style>
+<style>/* network bar: every site fits; wraps to a second centered row on narrower screens */
+.site-network-track{flex-wrap:wrap;justify-content:center;gap:4px;row-gap:6px;overflow:visible}
+.site-network-track::after{display:none}
+.site-pill{padding:4px 8px;font-size:.66em;gap:3px}.site-network-track{padding:0 10px}
+@media(max-width:760px){.site-network-track{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
+</style>
 </head>
 <body>
 <div class="content">
@@ -572,7 +578,8 @@
         <a href="FAQ.html">FAQ</a> | 
         <a href="https://etftotalreturns.com/">Total Returns</a> | 
         <a href="https://topdividendetfs.com/blog">BLOG</a> | 
-        Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a>
+        Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a> | 
+        <a href="https://topdividendetfs.com/contact">Contact</a>
     </p>
     <p style="margin-top: 10px;">
         Dividend Dates 2026: <a href="https://topdividendetfs.com/schd-etf-2026-dividend-dates">SCHD</a> | 
@@ -597,6 +604,9 @@
                     Top Growth ETFs!
                 </a>
             </strong>
+        </p>
+        <p style="margin-top:18px;text-align:center;">
+            <a href="https://topdividendetfs.com/contact" style="display:inline-block;background:#1A3C34;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:11px 26px;box-shadow:0 4px 10px rgba(0,0,0,.18);">✉️ Contact Us</a>
         </p>
     </footer>
 

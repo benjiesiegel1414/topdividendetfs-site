@@ -134,6 +134,12 @@
         .go-pro-block a{display:inline-block;padding:10px 24px;background:linear-gradient(135deg,var(--gold1),var(--gold2));color:var(--dark);font-weight:900;font-size:1em;border-radius:8px;text-decoration:none;border:2px solid #FF8C00;box-shadow:0 4px 12px rgba(255,215,0,.4);transition:all .3s ease;letter-spacing:.5px}
         .go-pro-block a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(255,215,0,.6);background:linear-gradient(135deg,var(--gold2),var(--gold1))}
     </style>
+<style>/* network bar: every site fits; wraps to a second centered row on narrower screens */
+.site-network-track{flex-wrap:wrap;justify-content:center;gap:4px;row-gap:6px;overflow:visible}
+.site-network-track::after{display:none}
+.site-pill{padding:4px 8px;font-size:.66em;gap:3px}.site-network-track{padding:0 10px}
+@media(max-width:760px){.site-network-track{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
+</style>
 </head>
 <body>
 <div class="content">
@@ -228,7 +234,7 @@
             <a href="terms-of-use.html">Terms of Use</a> |
             <a href="privacy-policy.html">Privacy Policy</a> |
             <a href="FAQ.html">FAQ</a> |
-            Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a>
+            Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a> | <a href="https://topdividendetfs.com/contact">Contact</a>
         </p>
         <p style="margin-top:12px;text-align:center">
             <strong>

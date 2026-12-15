@@ -351,6 +351,12 @@
    @media print{#stickySponsor{display:none;}}
 
     </style>
+<style>/* network bar: every site fits; wraps to a second centered row on narrower screens */
+.site-network-track{flex-wrap:wrap;justify-content:center;gap:4px;row-gap:6px;overflow:visible}
+.site-network-track::after{display:none}
+.site-pill{padding:4px 8px;font-size:.66em;gap:3px}.site-network-track{padding:0 10px}
+@media(max-width:760px){.site-network-track{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}}
+</style>
 </head>
 <body>
 <div class="content">
@@ -623,7 +629,7 @@
         <a href="FAQ.html">FAQ</a> | 
         <a href="https://etftotalreturns.com/">Total Returns</a> | 
         <a href="https://topdividendetfs.com/blog">BLOG</a> | 
-        Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a>
+        Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a> | <a href="https://topdividendetfs.com/contact">Contact</a>
     </p>
         <p style="margin-top: 12px; text-align: center;">
             <strong>
