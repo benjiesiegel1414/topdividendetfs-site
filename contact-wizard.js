@@ -1,10 +1,11 @@
 /* Contact wizard for TopDividendETFs.com (used on /contact and /advertise).
    Drop <div data-contact-wizard></div> on a page; add data-mode="advertise" to skip
    straight to the advertising form. Messages are delivered to Business@TopDividendETFs.com
-   through FormSubmit; if that ever fails, the visitor gets a ready-to-send email link. */
+   through Web3Forms; if that ever fails, the visitor gets a ready-to-send email link. */
 (function () {
   var TO = "Business@TopDividendETFs.com";
-  var ENDPOINT = "https://formsubmit.co/ajax/" + TO;
+  var ENDPOINT = "https://api.web3forms.com/submit";
+  var KEY = "343031e3-fd0f-4dc9-8f57-cf5161f736de"; // public Web3Forms form key
   var REASONS = [
     { id: "advertise", icon: "📣", t: "Advertise with us", d: "Sponsor a site, a post or a launch" },
     { id: "partner", icon: "🤝", t: "Partnership or collab", d: "Tools, creators and brands" },
@@ -98,12 +99,12 @@
         if (f.querySelector("[name=_honey]").value) { done(ev); return; }
         btn.disabled = true; btn.textContent = "Sending…";
         var subject = "[" + r.t + "] " + (nv || ev) + " via TopDividendETFs.com";
-        var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: ev, Reason: r.t, Email: ev, Name: nv || "(not given)", Message: mv, Page: location.href };
+        var payload = { access_key: KEY, subject: subject, from_name: "TopDividendETFs.com contact form", replyto: ev, Reason: r.t, email: ev, name: nv || "(not given)", message: mv, Page: location.href };
         if (adv) payload["Interested in"] = state.interests.join(", ") || "(not selected)";
         var mailto = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mv + (adv && state.interests.length ? "\n\nInterested in: " + state.interests.join(", ") : "") + "\n\nFrom: " + (nv ? nv + " " : "") + "<" + ev + ">");
-        var ac = window.AbortController ? new AbortController() : null; if (ac) setTimeout(function () { ac.abort(); }, 8000);
+        var ac = window.AbortController ? new AbortController() : null; if (ac) setTimeout(function () { ac.abort(); }, 15000);
         fetch(ENDPOINT, { method: "POST", signal: ac ? ac.signal : undefined, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) })
-          .then(function (res) { return res.json().then(function (j) { if (!res.ok || String(j.success) === "false") throw new Error(j.message || "send failed"); }); })
+          .then(function (res) { return res.json().then(function (j) { if (!res.ok || j.success !== true) throw new Error(j.message || "send failed"); }); })
           .then(function () { track("generate_lead", { reason: r.id, form: fixed ? "advertise" : "contact" }); done(ev); })
           .catch(function () {
             btn.disabled = false; btn.textContent = "Send message →";
