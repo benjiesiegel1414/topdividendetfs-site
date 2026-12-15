@@ -101,13 +101,13 @@
         var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: ev, Reason: r.t, Email: ev, Name: nv || "(not given)", Message: mv, Page: location.href };
         if (adv) payload["Interested in"] = state.interests.join(", ") || "(not selected)";
         var mailto = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mv + (adv && state.interests.length ? "\n\nInterested in: " + state.interests.join(", ") : "") + "\n\nFrom: " + (nv ? nv + " " : "") + "<" + ev + ">");
-        var ac = window.AbortController ? new AbortController() : null; if (ac) setTimeout(function () { ac.abort(); }, 15000);
+        var ac = window.AbortController ? new AbortController() : null; if (ac) setTimeout(function () { ac.abort(); }, 8000);
         fetch(ENDPOINT, { method: "POST", signal: ac ? ac.signal : undefined, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) })
           .then(function (res) { return res.json().then(function (j) { if (!res.ok || String(j.success) === "false") throw new Error(j.message || "send failed"); }); })
           .then(function () { track("generate_lead", { reason: r.id, form: fixed ? "advertise" : "contact" }); done(ev); })
           .catch(function () {
             btn.disabled = false; btn.textContent = "Send message →";
-            err.innerHTML = 'That did not go through. <a href="' + mailto + '">Click here to send it by email instead</a>, or write to ' + TO; err.hidden = false;
+            err.innerHTML = 'Our form is busy right now. <a href="' + mailto + '" style="display:inline-block;margin:8px 0 4px;background:#1A3C34;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:9px 18px">Send it by email instead &rarr;</a><br>Your message is already filled in. Or write to ' + TO; err.hidden = false;
           });
       });
     }
