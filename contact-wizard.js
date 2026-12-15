@@ -101,7 +101,8 @@
         var payload = { _subject: subject, _template: "table", _captcha: "false", _replyto: ev, Reason: r.t, Email: ev, Name: nv || "(not given)", Message: mv, Page: location.href };
         if (adv) payload["Interested in"] = state.interests.join(", ") || "(not selected)";
         var mailto = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mv + (adv && state.interests.length ? "\n\nInterested in: " + state.interests.join(", ") : "") + "\n\nFrom: " + (nv ? nv + " " : "") + "<" + ev + ">");
-        fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) })
+        var ac = window.AbortController ? new AbortController() : null; if (ac) setTimeout(function () { ac.abort(); }, 15000);
+        fetch(ENDPOINT, { method: "POST", signal: ac ? ac.signal : undefined, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) })
           .then(function (res) { return res.json().then(function (j) { if (!res.ok || String(j.success) === "false") throw new Error(j.message || "send failed"); }); })
           .then(function () { track("generate_lead", { reason: r.id, form: fixed ? "advertise" : "contact" }); done(ev); })
           .catch(function () {
