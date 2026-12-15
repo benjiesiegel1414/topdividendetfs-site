@@ -76,7 +76,11 @@ header.tde-head{line-height:1.2}
     [].forEach.call(document.querySelectorAll('body *'), function (el) {
       if (hd.contains(el)) return;
       var cs = getComputedStyle(el);
-      if (cs.position === 'sticky' && (cs.top === '0px' || el.dataset.tdeTop)) { el.dataset.tdeTop = 1; el.style.top = h + 'px'; }
+      if (cs.position === 'sticky' && (cs.top === '0px' || el.dataset.tdeTop)) {
+        // Sticky cells inside their own scroll box (table wrappers) stick to that box, not the page: leave them alone
+        for (var p = el.parentElement; p && p !== document.body; p = p.parentElement) { var o = getComputedStyle(p); if (/(auto|scroll|hidden)/.test(o.overflowX + o.overflowY)) return; }
+        el.dataset.tdeTop = 1; el.style.top = h + 'px';
+      }
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', offsetSticky); else offsetSticky();
