@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:42:32.873Z",
+  "updated": "2026-12-16T23:46:01.365Z",
   "total_tracked": 179,
   "top": [
     {
@@ -21,16 +21,22 @@
       "yield": "12.1%"
     },
     {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 7,
+      "yield": "40.4%"
+    },
+    {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 7,
       "yield": "22%"
     },
     {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
       "votes": 6,
-      "yield": "40.4%"
+      "yield": "3.2%"
     },
     {
       "symbol": "SPYI",
@@ -55,12 +61,6 @@
       "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
       "votes": 5,
       "yield": "11.6%"
-    },
-    {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 5,
-      "yield": "14%"
     }
   ]
 }
