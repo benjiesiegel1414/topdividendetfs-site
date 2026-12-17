@@ -1,36 +1,48 @@
 {
-  "updated": "2026-12-17T12:23:40.816Z",
+  "updated": "2026-12-17T21:46:57.160Z",
   "total_tracked": 179,
   "top": [
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 11,
-      "yield": "96.4%"
+      "yield": "86.7%"
+    },
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 11,
+      "yield": "40.4%"
     },
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 11,
-      "yield": "9.3%"
+      "yield": "9.0%"
+    },
+    {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 10,
+      "yield": "22%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 9,
-      "yield": "12.1%"
+      "yield": "12.9%"
     },
     {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 7,
-      "yield": "40.4%"
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 8,
+      "yield": "14%"
     },
     {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 7,
-      "yield": "22%"
+      "symbol": "QQQI",
+      "name": "NEOS Nasdaq 100 High Income ETF",
+      "votes": 6,
+      "yield": "14.2%"
     },
     {
       "symbol": "SCHD",
@@ -49,18 +61,6 @@
       "name": "Amplify Cash Flow Dividend Leaders ETF",
       "votes": 5,
       "yield": "1.4%"
-    },
-    {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 5,
-      "yield": "2.4%"
-    },
-    {
-      "symbol": "GPIQ",
-      "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
-      "votes": 5,
-      "yield": "11.6%"
     }
   ]
 }
