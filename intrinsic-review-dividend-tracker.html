@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Benjie">
+    <title>Intrinsic Review: The Dividend Tracker That Shows What Your Dividends Actually Pay You | TopDividendETFs.com</title>
+    <meta name="description" content="My Intrinsic review: a dividend calendar, 12-month income projections, dividends after tax withheld, stocks, ETFs and crypto in one dashboard, plus DCF valuation tools. 14-day free trial. Sponsored.">
+    <link rel="canonical" href="https://topdividendetfs.com/intrinsic-review-dividend-tracker">
+    <link rel="icon" href="favicon.ico">
+    <meta property="og:title" content="Intrinsic Review: The Dividend Tracker That Shows What Your Dividends Actually Pay You">
+    <meta property="og:description" content="My Intrinsic review: a dividend calendar, 12-month income projections, dividends after tax withheld, stocks, ETFs and crypto in one dashboard, plus DCF valuation tools. 14-day free trial. Sponsored.">
+    <meta property="og:image" content="https://topdividendetfs.com/images/intrinsic/intrinsic-review-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://topdividendetfs.com/intrinsic-review-dividend-tracker">
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-17T10:00:00-05:00">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@TopDividendETFs">
+    <meta name="twitter:title" content="Intrinsic Review: The Dividend Tracker That Shows What Your Dividends Actually Pay You">
+    <meta name="twitter:description" content="My Intrinsic review: a dividend calendar, 12-month income projections, dividends after tax withheld, stocks, ETFs and crypto in one dashboard, plus DCF valuation tools. 14-day free trial. Sponsored.">
+    <meta name="twitter:image" content="https://topdividendetfs.com/images/intrinsic/intrinsic-review-og.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8TGV115DP"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B8TGV115DP');</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Intrinsic Review: The Dividend Tracker That Shows What Your Dividends Actually Pay You", "description": "My Intrinsic review: a dividend calendar, 12-month income projections, dividends after tax withheld, stocks, ETFs and crypto in one dashboard, plus DCF valuation tools. 14-day free trial. Sponsored.", "image": "https://topdividendetfs.com/images/intrinsic/intrinsic-review-og.jpg", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Benjie"}, "publisher": {"@type": "Organization", "name": "TopDividendETFs.com", "url": "https://topdividendetfs.com"}, "mainEntityOfPage": "https://topdividendetfs.com/intrinsic-review-dividend-tracker"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Intrinsic?", "acceptedAnswer": {"@type": "Answer", "text": "Intrinsic is a dividend tracker and portfolio app for the web and iPhone. It shows every dividend payment on a calendar, projects your dividend income for the next 12 months, tracks stocks, ETFs and crypto in one dashboard, and includes valuation models like DCF and dividend discount."}}, {"@type": "Question", "name": "How much does Intrinsic cost?", "acceptedAnswer": {"@type": "Answer", "text": "Intrinsic offers a 14-day free trial for new subscribers. After that, it's $14.99 a month on the web, and you can cancel anytime. On the App Store the app is a free download with Intrinsic Pro as an in-app purchase, and prices may vary by country."}}, {"@type": "Question", "name": "Does Intrinsic show dividends after tax withheld?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The dividend calendar shows past payments after tax withheld at source, where your broker reports it."}}, {"@type": "Question", "name": "Can Intrinsic place trades or access my money?", "acceptedAnswer": {"@type": "Answer", "text": "No. Intrinsic is a tracking and research tool. It never places trades and does not hold your money. You can add holdings manually, import trades from a CSV file, or optionally link a brokerage account to import positions. Availability depends on your broker."}}, {"@type": "Question", "name": "Is Intrinsic available on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Intrinsic is available on the web and on iPhone and iPad through the App Store. An Android app is not listed as of December 2026."}}]}</script>
+    <style>
+:root {
+            --green:       #1A3C34;
+            --green-mid:   #2E5D54;
+            --green-light: #3d7a6e;
+            --gold:        #f5a623;
+            --gold-dark:   #d4891a;
+            --gold-light:  #fef3dc;
+            --bg:          #f4f4f4;
+            --white:       #ffffff;
+            --text:        #222;
+            --gray:        #555;
+            --border:      #dde;
+            --card-shadow: 0 4px 18px rgba(0,0,0,.10);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+        body {
+            font-family: 'Lato', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* ── HEADER ── */
+        header {
+            background: var(--green);
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0,0,0,.28);
+        }
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .logo {
+            font-size: clamp(18px, 4vw, 26px);
+            font-weight: 900;
+            color: #fff;
+            text-decoration: none;
+            letter-spacing: -0.3px;
+            cursor: pointer;
+        }
+        .header-links {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .header-links a {
+            color: rgba(255,255,255,0.88);
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 20px;
+            border: 1.5px solid rgba(255,255,255,0.35);
+            transition: background 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+        .header-links a:hover {
+            background: rgba(255,255,255,0.15);
+            color: #fff;
+        }
+        .header-links a.gold-link {
+            background: var(--gold);
+            color: #1a1200;
+            border-color: var(--gold);
+            font-weight: 900;
+        }
+        .header-links a.gold-link:hover {
+            background: var(--gold-dark);
+            border-color: var(--gold-dark);
+            color: #fff;
+        }
+
+        /* ── NETWORK BAR ── */
+        .network-bar {
+            width: 100%;
+            background: #fff;
+            border-bottom: 2px solid #e0ede8;
+        }
+        .network-bar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: stretch;
+            overflow-x: auto;
+        }
+        .network-bar-label {
+            background: var(--green-mid);
+            color: #fff;
+            font-weight: 900;
+            font-size: 0.75rem;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            padding: 13px 20px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        .network-bar-links {
+            display: flex;
+            align-items: stretch;
+        }
+        .network-bar-links a {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.87rem;
+            color: var(--green-mid);
+            border-right: 1px solid #e0ede8;
+            transition: background 0.18s;
+            white-space: nowrap;
+        }
+        .network-bar-links a:hover { background: #eaf5f0; }
+        .network-bar-links a.nb-current {
+            background: #eaf5f0;
+            color: var(--green);
+            font-weight: 900;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 60%, var(--green-light) 100%);
+            color: #fff;
+            width: 100%;
+            text-align: center;
+            padding: 60px 20px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -70px; right: -70px;
+            width: 300px; height: 300px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.05);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -90px; left: -40px;
+            width: 240px; height: 240px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.04);
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1.5px solid rgba(255,255,255,0.35);
+            border-radius: 30px;
+            padding: 5px 18px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 900;
+            margin: 0 0 14px;
+            position: relative;
+            z-index: 1;
+            letter-spacing: -0.5px;
+        }
+        .hero p {
+            font-size: 1.08rem;
+            max-width: 640px;
+            margin: 0 auto;
+            opacity: 0.88;
+            position: relative;
+            z-index: 1;
+            line-height: 1.65;
+        }
+
+        /* ── MAIN CONTENT WRAPPER ── */
+        .content {
+            width: 94%;
+            max-width: 1200px;
+            padding: 48px 0 60px;
+        }
+
+        /* ── DISCLAIMER ── */
+        .disclaimer {
+            font-size: 0.87rem;
+            color: #777;
+            margin: 24px 0 10px;
+            line-height: 1.5;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+
+        /* ── FOOTER ── */
+        .site-footer {
+            background: var(--green);
+            width: 100%;
+            padding: 30px 20px 22px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .site-footer p {
+            color: rgba(255,255,255,0.65);
+            font-size: 0.85rem;
+            margin-bottom: 14px;
+        }
+        .footer-links-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 16px;
+            margin-bottom: 14px;
+        }
+        .footer-links-row a {
+            color: rgba(255,255,255,0.85);
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border: 1.5px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            transition: background 0.18s;
+        }
+        .footer-links-row a:hover { background: rgba(255,255,255,0.12); }
+        .footer-links-row a.fl-gold {
+            background: var(--gold);
+            color: #1a1200;
+            border-color: var(--gold);
+            font-weight: 900;
+        }
+        .footer-links-row a.fl-gold:hover { background: var(--gold-dark); color: #fff; }
+        .footer-copy {
+            color: rgba(255,255,255,0.38);
+            font-size: 0.78rem;
+            margin-top: 12px;
+        }
+        .tracker-link {
+            border: 2px solid var(--green-mid);
+            padding: 4px 10px;
+            border-radius: 4px;
+            animation: glow 2s infinite;
+            font-weight: 900;
+            text-decoration: none;
+            color: var(--green);
+        }
+        @keyframes glow {
+            0%,100%{box-shadow:0 0 5px rgba(46,93,84,.3)}
+            50%{box-shadow:0 0 10px rgba(46,93,84,.6)}
+        }
+
+        
+        .content { max-width: 920px; padding: 28px 0 50px; }
+        .crumbs { font-size: .85rem; color: var(--gray); margin-bottom: 18px; }
+        .crumbs a { color: var(--green-mid); font-weight: 700; text-decoration: none; }
+        .crumbs a:hover { text-decoration: underline; }
+        .crumbs span { margin: 0 6px; color: #aaa; }
+        .jump { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 18px 22px; margin-bottom: 26px; }
+        .jump h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--green-mid); margin-bottom: 10px; }
+        .jump ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+        .jump a { display: inline-block; background: #eaf5f0; color: var(--green); text-decoration: none; font-weight: 700; font-size: .86rem; padding: 6px 13px; border-radius: 20px; }
+        .jump a:hover { background: #d6eee3; }
+        .qa { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 24px 26px; margin-bottom: 16px; border-left: 5px solid var(--green-mid); scroll-margin-top: 16px; }
+        .qa h2 { color: var(--green); font-size: 1.22rem; font-weight: 900; margin-bottom: 8px; line-height: 1.35; }
+        .qa p { color: #3a3a3a; font-size: 1rem; }
+        .qa p + p { margin-top: 10px; }
+        .qa a, .card a.inline { color: var(--green-mid); font-weight: 700; }
+        .btn { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font-weight: 900; font-size: .92rem; padding: 10px 20px; border-radius: 8px; margin-top: 12px; }
+        .btn:hover { background: var(--green-mid); }
+        .qa a.btn, .card a.btn { color: #fff; }
+        .card a.btn.ghost { color: var(--green); }
+        .btn.ghost { background: #fff; color: var(--green); border: 2px solid var(--green-mid); }
+        .btn.ghost:hover { background: #eaf5f0; }
+        .btn.gold { background: var(--gold); color: #1a1200; }
+        .contact { background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%); color: #fff; border-radius: 12px; padding: 26px; text-align: center; margin: 28px 0 8px; }
+        .contact h2 { font-size: 1.3rem; margin-bottom: 6px; }
+        .contact p { opacity: .88; }
+        .contact a.mail { color: #FFD966; font-weight: 900; text-decoration: none; }
+        .promo { display: block; text-align: center; background: var(--gold-light); border: 2px solid var(--gold); border-radius: 12px; padding: 16px 20px; margin: 18px 0 0; color: #5a3d00; font-weight: 900; text-decoration: none; }
+        .promo:hover { background: #fde7b8; }
+        .card { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 26px 28px; margin-bottom: 20px; }
+        .card h2 { color: var(--green); font-size: 1.4rem; font-weight: 900; margin-bottom: 10px; }
+        .card p { color: #3a3a3a; }
+        .card p + p { margin-top: 10px; }
+        .factors { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-top: 14px; }
+        .factor { border: 2px solid #e0ede8; border-radius: 10px; padding: 16px 18px; background: #fbfdfc; }
+        .factor .fh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+        .factor h3 { color: var(--green); font-size: 1.02rem; font-weight: 900; }
+        .factor .pts { flex-shrink: 0; background: var(--green-mid); color: #fff; font-size: .78rem; font-weight: 900; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+        .factor p { font-size: .94rem; color: #444; }
+        .bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 14px 0 4px; }
+        .bar span { display: block; height: 100%; }
+        .bar-key { font-size: .8rem; color: var(--gray); }
+        .caps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+        .caps li { background: #eaf5f0; border-radius: 10px; padding: 14px 10px; text-align: center; font-size: .88rem; color: var(--green-mid); font-weight: 700; }
+        .caps li strong { display: block; font-size: 1.5rem; color: var(--green); font-weight: 900; line-height: 1.2; }
+        .scale { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 8px; margin-top: 12px; }
+        .scale div { border-radius: 10px; padding: 12px 6px; text-align: center; color: #fff; font-size: .8rem; font-weight: 700; }
+        .scale div strong { display: block; font-size: 1.35rem; font-weight: 900; }
+        .scale .dark { color: #1a1a1a; }
+        .ex { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+        .ex a { flex: 1 1 200px; display: flex; align-items: center; gap: 12px; border: 2px solid #e0ede8; border-radius: 10px; padding: 12px 14px; text-decoration: none; color: var(--text); }
+        .ex a:hover { border-color: var(--green-mid); }
+        .ex .g { width: 44px; height: 44px; border-radius: 10px; background: #2ecc71; color: #fff; font-weight: 900; font-size: 1.15rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .ex b { color: var(--green); }
+        .ex small { display: block; color: var(--gray); }
+        .note { background: var(--gold-light); border-left: 5px solid var(--gold); }
+        .page-nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 26px; }
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; align-items: flex-start; }
+            .header-links { gap: 6px; }
+            .header-links a { font-size: .78rem; padding: 4px 10px; }
+            .hero { padding: 40px 16px 34px; }
+            .hero h1 { font-size: 2rem; }
+            .content { width: 100%; padding: 22px 16px 40px; }
+            .qa, .card { padding: 20px 18px; }
+            .factors { grid-template-columns: 1fr; }
+            .caps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+            .scale { grid-template-columns: repeat(3, minmax(0,1fr)); }
+        }
+
+    .content{max-width:900px;padding:22px 0 50px}
+    .hero h1{max-width:780px;margin:0 auto 14px;font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.2;letter-spacing:-.3px}
+    .hero p{max-width:620px}
+    figure.shot a{display:block;cursor:pointer}figure.shot a:hover img{opacity:.92}
+    .crumbs{font-size:.85rem;color:var(--gray);margin-bottom:14px}.crumbs a{color:var(--green-mid);font-weight:700;text-decoration:none}.crumbs span{margin:0 6px;color:#aaa}
+    .sponsor-note{background:var(--gold-light);border:2px solid var(--gold);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:.95rem;color:#5a3d00}
+    .sponsor-note strong{color:#3d2900}
+    .byline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.88rem;color:var(--gray);margin:0 0 18px}.byline b{color:var(--green)}
+    .art p{font-size:1.06rem;line-height:1.75;color:#2b2b2b;margin:0 0 16px}
+    .art h2{color:var(--green);font-size:1.6rem;font-weight:900;margin:40px 0 12px;padding-bottom:8px;border-bottom:3px solid var(--green-mid);line-height:1.25}
+    .art h3{color:var(--green);font-size:1.18rem;font-weight:900;margin:24px 0 8px}
+    .art ul,.art ol{margin:0 0 18px 22px}.art li{font-size:1.04rem;line-height:1.7;margin-bottom:6px;color:#2b2b2b}
+    .art a{color:var(--green-mid);font-weight:700}
+    .answer{background:#fff;border:3px solid var(--green-mid);border-radius:12px;padding:22px 24px;margin:6px 0 10px;box-shadow:var(--card-shadow)}
+    .answer .lbl{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green-mid);font-weight:900;margin-bottom:8px}
+    .answer p{margin:0}
+    .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+    .kpi{background:#f2fbf5;border:1px solid #c8e6d8;border-radius:8px;padding:12px 12px}
+    .kpi dt{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);font-weight:700}
+    .kpi dd{font-size:1.2rem;font-weight:900;color:var(--green);margin:2px 0 0}
+    figure.shot{margin:20px 0 24px;background:#fff;border-radius:12px;box-shadow:var(--card-shadow);overflow:hidden;border:1px solid #e3ece8}
+    figure.shot img{display:block;width:100%;height:auto}
+    figure.shot figcaption{font-size:.88rem;color:var(--gray);padding:10px 16px;border-top:1px solid #edf2ef;background:#fafcfb;line-height:1.5}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;background:linear-gradient(135deg,var(--green) 0%,var(--green-mid) 100%);border-radius:12px;padding:24px 20px;margin:26px 0;text-align:center}
+    .cta p{color:#fff!important;width:100%;margin:0 0 4px!important;font-weight:700}
+    .cta a.btn{display:inline-block;background:var(--gold);color:#1a1200!important;font-weight:900;text-decoration:none;padding:12px 22px;border-radius:8px}
+    .cta a.btn.ghost{background:transparent;color:#fff!important;border:2px solid rgba(255,255,255,.7)}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:var(--card-shadow);margin:14px 0 22px;font-size:.97rem}
+    .tbl th{background:var(--green);color:#fff;text-align:left;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:11px 12px}
+    .tbl td{padding:10px 12px;border-bottom:1px solid #eef2f0;vertical-align:top}
+    .tbl tr:last-child td{border-bottom:0}
+    .tbl td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .tbl .yes{color:#1c8c5a;font-weight:900}.tbl .no{color:#c0392b;font-weight:900}
+    .tip{border-left:5px solid var(--green-mid);background:#fff;border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+    .tip.gold{border-left-color:var(--gold)}
+    .tip strong{color:var(--green)}
+    .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 20px}
+    .feat div{background:#fff;border:2px solid #e0ede8;border-radius:10px;padding:14px 16px}
+    .feat h4{color:var(--green);font-size:1rem;margin-bottom:4px}
+    .feat p{font-size:.95rem!important;margin:0!important;line-height:1.55!important}
+    .faq details{background:#fff;border:2px solid #e0ede8;border-radius:10px;margin-bottom:10px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:900;color:var(--green);padding:15px 0;font-size:1.02rem}
+    .faq details p{margin:0 0 15px}
+    .disc{font-size:.85rem;color:#777;border-top:1px solid #ddd;padding-top:16px;margin-top:30px;line-height:1.6}
+    @media(max-width:768px){.content{width:100%;padding:18px 16px 40px}}
+    @media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.art h2{font-size:1.35rem}.tbl{font-size:.9rem}.tbl th,.tbl td{padding:9px 8px}}
+        figure.shot.narrow{max-width:460px;margin-left:auto;margin-right:auto}
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="https://topdividendetfs.com" class="logo">TopDividendETFs.com</a>
+            <nav class="header-links" aria-label="Main">
+                <a href="https://topdividendetfs.com">&#127968; Home</a>
+                <a href="https://topdividendetfs.com">&#128202; ETF Rankings</a>
+                <a href="/etfs/">&#128269; All ETFs</a>
+                <a href="/blog">&#128221; Blog</a>
+                <a href="https://topdividendtools.com" target="_blank">&#128295; Dividend Tools</a>
+            </nav>
+        </div>
+    </header>
+<script src="/site-search.js"></script>
+
+    <div class="network-bar">
+        <div class="network-bar-inner">
+            <div class="network-bar-label">Our Sites</div>
+            <div class="network-bar-links">
+                <a href="https://topdividendetfs.com">&#128202; TopDividendETFs.com</a>
+                <a href="https://weeklyetfs.com" target="_blank">&#128197; WeeklyETFs.com</a>
+                <a href="https://monthlyetfs.com" target="_blank">&#128198; MonthlyETFs.com</a>
+                <a href="https://topdividendtools.com" target="_blank">&#128295; TopDividendTools.com</a>
+                <a href="https://topdividendetfs.com/blog">&#128221; Blog</a>
+                <a href="https://topdividendetfs.com/FAQ.html">&#10067; FAQ</a>
+                <a href="https://topdividendetfs.com/how-we-grade-etfs.html">&#127941; How We Grade</a>
+                <a href="https://topetfs.com/" target="_blank">&#128240; TopETFs.com</a>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="hero">
+        <div class="hero-badge">&#10022; Sponsored Review &#10022;</div>
+        <h1>Intrinsic Review: The Dividend Tracker That Shows What Your Dividends Actually Pay You</h1>
+        <p>A dividend calendar, 12-month income projections, dividends after tax withheld and valuation tools in one app. Here is what it does, what I like, and what to keep in mind.</p>
+    </section>
+
+    <main class="content">
+        <div class="crumbs"><a href="https://topdividendetfs.com">Home</a><span>&rsaquo;</span><a href="/blog">Blog</a><span>&rsaquo;</span>Intrinsic Review</div>
+
+        <div class="sponsor-note"><strong>Sponsored post.</strong> Intrinsic paid for this review, and links on this page are tracked sponsor links. The opinions are 100% mine. Screenshots show Intrinsic's sample portfolio, not my personal holdings. Not financial advice.</div>
+
+        <div class="byline">By <b>Benjie</b><span>&middot;</span><span>December 17, 2026</span><span>&middot;</span><span>7 min read</span></div>
+
+        <article class="art">
+        <div class="answer">
+            <div class="lbl">Quick answer</div>
+            <p><strong>Intrinsic</strong> is a dividend tracker and portfolio app for the web and iPhone. It puts every dividend payment on a calendar, projects your dividend income for the next 12 months, shows what each payment actually paid you <em>after tax withheld</em>, and tracks your stocks, ETFs and crypto in one dashboard. It also has built-in valuation models (DCF, reverse DCF, dividend discount and historical P/E). You can <a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener">try Intrinsic free for 14 days</a>.</p>
+            <dl class="kpis">
+                <div class="kpi"><dt>Free trial</dt><dd>14 days</dd></div>
+                <div class="kpi"><dt>Price</dt><dd>$14.99/mo</dd></div>
+                <div class="kpi"><dt>Platforms</dt><dd>Web + iPhone</dd></div>
+                <div class="kpi"><dt>Tracks</dt><dd>Stocks, ETFs, crypto</dd></div>
+            </dl>
+            <p style="font-size:.8rem;color:#777;margin-top:8px">Web pricing as listed on yourintrinsic.com in December 2026. Cancel anytime. App Store pricing may vary by country.</p>
+        </div>
+
+        <h2>Why I care about how a dividend tracker shows income</h2>
+        <p>I have been a dividend investor for over 10 years, and the question I care about most is simple: <strong>how much money is actually going to hit my account, and when?</strong> Not the yield on a screener. Not a vague annual number. The real payments, month by month.</p>
+        <p>Most portfolio apps are built for people who check stock prices all day. Dividend investors think differently. We want to see our paychecks lined up, plan around slow months, and know what we are really earning. That is the angle Intrinsic is built around, and it's why I wanted to take a closer look at it.</p>
+
+        <h2>Every dividend payment, on a calendar</h2>
+        <p>The feature that stands out first is the <a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener">payment calendar</a>. Every dividend shows up on the day it pays, with the amount, so you can see your whole month at a glance.</p>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-dividend-calendar.jpg" alt="Intrinsic dividend payment calendar showing dividend payments on their pay dates in November 2026" loading="lazy" width="1146" height="620"></a><figcaption>The payment calendar, shown with Intrinsic's sample portfolio. Each payment sits on the day it hits your account.</figcaption></figure>
+        <p>Below that, Intrinsic projects your <strong>dividend income for the next 12 months</strong>, month by month. This is the view I wish more apps had. You can instantly see which months are heavy and which ones run thin, which is exactly what you need if you're trying to build a smoother monthly income.</p>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-projected-dividends-12-months.jpg" alt="Intrinsic bar chart of projected dividend payments for the next 12 months" loading="lazy" width="1146" height="470"></a><figcaption>Projected payments for the next 12 months (sample portfolio). Projections are estimates and can change if companies raise, cut or skip a dividend.</figcaption></figure>
+        <div class="cta"><p>See every dividend payment you have coming, month by month. Free for 14 days.</p><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" class="btn">Try Intrinsic free &rarr;</a></div>
+
+        <h2>The feature most trackers skip: dividends after tax withheld</h2>
+        <p>Here is something a lot of dividend investors don't think about until they look closely at their statements. If you own foreign stocks, tax is often <strong>withheld at source</strong> before the dividend ever reaches you. A $100 dividend might only show up as $70.</p>
+        <figure class="shot narrow"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-dividends-after-tax-withheld.jpg" alt="Hypothetical example: a $100 dividend with 30% tax withheld at source leaves $70 received" loading="lazy" width="800" height="800"></a><figcaption>A hypothetical example. Withholding rates vary by country and tax treaty.</figcaption></figure>
+        <p>Intrinsic's calendar shows what each past payment <strong>actually paid you after tax withheld</strong>, where your broker reports it. I like this a lot, because it keeps you focused on your real income instead of the headline number. If you hold international dividend stocks, this is worth paying attention to. (This is not tax advice, so check with a tax professional on what you can reclaim.)</p>
+
+        <h2>Your whole portfolio in one dashboard</h2>
+        <p>Like most of you, I have money spread across more than one account. Intrinsic tracks <strong>stocks, ETFs and crypto</strong> across your accounts and pulls it into one dashboard: total value, total invested, total gain or loss, cash, your day's move, projected annual dividends and your portfolio yield (including yield on cost).</p>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-portfolio-summary.jpg" alt="Intrinsic portfolio summary showing total value, total invested, gain or loss, cash, projected annual dividends and portfolio yield" loading="lazy" width="1146" height="350"></a><figcaption>The portfolio summary (sample portfolio).</figcaption></figure>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-portfolio-value-chart.jpg" alt="Intrinsic portfolio value chart comparing portfolio value with total invested over time" loading="lazy" width="1146" height="520"></a><figcaption>Portfolio value vs. total invested over time, built from your transactions and market price history (sample portfolio).</figcaption></figure>
+        <p>You can add holdings and transactions yourself, import trades from a CSV file, or optionally link a brokerage account to import your positions. Availability depends on your broker. One thing I always check with these apps: Intrinsic <strong>never places trades and doesn't hold your money</strong>. It's a tracking and research tool, which is exactly what I want.</p>
+
+        <h2>See exactly where your money is</h2>
+        <p>Concentration is one of the easiest risks to miss. Intrinsic breaks your portfolio down <strong>by holding and by sector</strong>, plus asset type, currency, region and country, so you can see at a glance if a few positions are doing all the heavy lifting.</p>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-diversification-by-holding.jpg" alt="Intrinsic diversification breakdown by holding with a donut chart" loading="lazy" width="1146" height="440"></a><figcaption>Diversification by holding (sample portfolio).</figcaption></figure>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-diversification-by-sector.jpg" alt="Intrinsic diversification breakdown by sector with a donut chart" loading="lazy" width="1146" height="440"></a><figcaption>Diversification by sector (sample portfolio).</figcaption></figure>
+
+        <h2>Valuation tools for the companies you own</h2>
+        <p>This is where Intrinsic goes further than a typical dividend tracker. It has built-in valuation models: <strong>discounted cash flow (DCF), reverse DCF, dividend discount and historical P/E</strong>, with assumptions you can change yourself, like free cash flow, growth rate, terminal growth and discount rate.</p>
+        <figure class="shot"><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" title="Try Intrinsic free for 14 days"><img src="/images/intrinsic/intrinsic-dcf-valuation.jpg" alt="Intrinsic discounted cash flow model with editable assumptions and an intrinsic value per share" loading="lazy" width="1146" height="790"></a><figcaption>A sample DCF model. The output depends entirely on the assumptions you enter, so treat it as a starting point for your own research, not a price target.</figcaption></figure>
+        <p>I don't think anyone should buy or sell a stock off one model. But having a quick way to sanity-check what you're paying for a company you already own is genuinely useful, especially for dividend growth investors who care about not overpaying.</p>
+
+        <h2>What I like</h2>
+        <ul>
+            <li><strong>Built for income.</strong> The payment calendar and 12-month projection are front and center, not buried.</li>
+            <li><strong>Real income after tax withheld.</strong> A feature most trackers skip.</li>
+            <li><strong>Everything in one place.</strong> Stocks, ETFs and crypto across your accounts.</li>
+            <li><strong>Valuation built in.</strong> DCF and dividend discount models without a spreadsheet.</li>
+            <li><strong>Web and iPhone.</strong> Use it on your computer or on the go.</li>
+        </ul>
+
+        <h2>What to keep in mind</h2>
+        <ul>
+            <li><strong>It's a paid app.</strong> After the 14-day free trial it's $14.99 a month on the web (App Store pricing can vary by country).</li>
+            <li><strong>It's new.</strong> The iPhone app is still in its early versions (1.0 came out in November), so it doesn't have many App Store reviews yet.</li>
+            <li><strong>No Android app</strong> is listed right now, though the web app works in any browser.</li>
+            <li><strong>Market data can be delayed</strong>, and projections and valuation models are estimates, not guarantees.</li>
+        </ul>
+
+        <h2>My take</h2>
+        <p>If you're a dividend investor who wants to <strong>see your income clearly</strong> (every payment on a calendar, the next 12 months projected, and what you actually received after tax), Intrinsic is worth a look. The valuation tools are a nice bonus if you like doing your own homework on the companies you own.</p>
+        <p>The easiest way to judge it is to add your own holdings during the free trial and see how your dividend calendar looks.</p>
+        <div class="cta"><p>Try Intrinsic free for 14 days on the web, or grab the iPhone app.</p><a href="https://yourintrinsic.com/?utm_source=topdividendetfs&amp;utm_medium=sponsored&amp;utm_campaign=blog_review" target="_blank" rel="sponsored noopener" class="btn">Start my free trial &rarr;</a><p style="margin-top:10px;font-size:.9rem"><a href="https://apps.apple.com/app/apple-store/id6811000009?pt=129440440&amp;ct=tde_blog&amp;mt=8" target="_blank" rel="sponsored noopener">Get Intrinsic on the App Store</a></p></div>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+            <details><summary>What is Intrinsic?</summary><p>Intrinsic is a dividend tracker and portfolio app for the web and iPhone. It shows every dividend payment on a calendar, projects your dividend income for the next 12 months, tracks stocks, ETFs and crypto in one dashboard, and includes valuation models like DCF and dividend discount.</p></details><details><summary>How much does Intrinsic cost?</summary><p>Intrinsic offers a 14-day free trial for new subscribers. After that, it's $14.99 a month on the web, and you can cancel anytime. On the App Store the app is a free download with Intrinsic Pro as an in-app purchase, and prices may vary by country.</p></details><details><summary>Does Intrinsic show dividends after tax withheld?</summary><p>Yes. The dividend calendar shows past payments after tax withheld at source, where your broker reports it.</p></details><details><summary>Can Intrinsic place trades or access my money?</summary><p>No. Intrinsic is a tracking and research tool. It never places trades and does not hold your money. You can add holdings manually, import trades from a CSV file, or optionally link a brokerage account to import positions. Availability depends on your broker.</p></details><details><summary>Is Intrinsic available on Android?</summary><p>Intrinsic is available on the web and on iPhone and iPad through the App Store. An Android app is not listed as of December 2026.</p></details>
+        </div>
+
+        <p class="disc"><strong>Sponsored disclosure:</strong> Intrinsic (Your Intrinsic LLC) paid TopDividendETFs.com for this review, and links on this page are tracked sponsor links. The opinions are my own. Screenshots come from Intrinsic's App Store listing and show a sample portfolio, not my personal holdings. Features and pricing were checked on yourintrinsic.com and the App Store in December 2026 and may change. Intrinsic's projections and valuation models are estimates, not guarantees, and nothing here is financial or tax advice. Investing involves risk, including loss of principal.</p>
+
+        </article>
+
+        <div class="page-nav" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px">
+            <a class="back-to-top" href="/blog" style="text-decoration:none">&larr; Back to the Blog</a>
+            <a class="back-to-top" href="https://topdividendetfs.com" style="text-decoration:none">ETF Rankings</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>Built by dividend investors, for dividend investors.</p>
+        <div class="footer-links-row">
+            <a href="https://topdividendetfs.com">Home</a>
+            <a href="/etfs/">All ETFs</a>
+            <a href="/blog">Blog</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="how-we-grade-etfs.html">How We Grade ETFs</a>
+            <a href="https://weeklyetfs.com" target="_blank">WeeklyETFs.com</a>
+            <a href="https://monthlyetfs.com" target="_blank">MonthlyETFs.com</a>
+            <a href="https://topdividendtools.com" target="_blank">TopDividendTools.com</a>
+            <a href="terms-of-use.html">Terms of Use</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+        <p style="margin:8px 0 2px;font-size:0.8rem;">Contact and sponsorships: <a href="mailto:Business@TopDividendETFs.com" style="color:rgba(255,255,255,0.75);">Business@TopDividendETFs.com</a></p>
+        <div class="footer-copy">&copy; 2026 TopDividendETFs.com &bull; For educational use only &bull; Not financial advice</div>
+    </footer>
+
+</body>
+</html>
