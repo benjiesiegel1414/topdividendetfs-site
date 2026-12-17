@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T23:46:01.365Z",
+  "updated": "2026-12-17T04:41:55.205Z",
   "total_tracked": 179,
   "top": [
+    {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 11,
+      "yield": "96.4%"
+    },
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 11,
       "yield": "9.3%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 10,
-      "yield": "96.4%"
     },
     {
       "symbol": "JEPQ",
