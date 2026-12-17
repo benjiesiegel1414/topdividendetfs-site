@@ -68,7 +68,13 @@
   </url>
   <url>
     <loc>https://topdividendetfs.com/bito-etf-dividend-history-2026.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://topdividendetfs.com/blox-etf-dividend-history-2026</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -14708,7 +14714,7 @@
   </url>
   <url>
     <loc>https://topdividendetfs.com/fepi-etf-dividend-history-2026.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
