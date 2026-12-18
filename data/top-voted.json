@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-18T11:59:17.335Z",
+  "updated": "2026-12-18T17:37:49.518Z",
   "total_tracked": 179,
   "top": [
+    {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 14,
+      "yield": "22%"
+    },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 13,
-      "yield": "86.7%"
+      "yield": "43.2%"
+    },
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 13,
+      "yield": "14%"
     },
     {
       "symbol": "CHPY",
@@ -17,26 +29,26 @@
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 11,
-      "yield": "9.0%"
-    },
-    {
-      "symbol": "TMGN",
-      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 11,
-      "yield": "22%"
-    },
-    {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 9,
-      "yield": "14%"
+      "votes": 12,
+      "yield": "8.5%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 9,
-      "yield": "12.9%"
+      "yield": "12.1%"
+    },
+    {
+      "symbol": "CSHI",
+      "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
+      "votes": 7,
+      "yield": "5.0%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 7,
+      "yield": "2.4%"
     },
     {
       "symbol": "QQQI",
@@ -45,22 +57,10 @@
       "yield": "14.2%"
     },
     {
-      "symbol": "CSHI",
-      "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
+      "symbol": "GPIQ",
+      "name": "Goldman Sachs Nasdaq-100 Premium Income ETF",
       "votes": 6,
-      "yield": "5.0%"
-    },
-    {
-      "symbol": "SCHD",
-      "name": "Schwab U.S. Dividend Equity ETF",
-      "votes": 6,
-      "yield": "3.2%"
-    },
-    {
-      "symbol": "SPYI",
-      "name": "NEOS S&P 500 High Income ETF",
-      "votes": 6,
-      "yield": "12.30%"
+      "yield": "10.5%"
     }
   ]
 }
