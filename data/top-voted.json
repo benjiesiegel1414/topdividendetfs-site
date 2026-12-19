@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-19T11:29:58.315Z",
+  "updated": "2026-12-19T16:31:39.000Z",
   "total_tracked": 179,
   "top": [
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 3,
+      "yield": "14%"
+    },
     {
       "symbol": "CSHI",
       "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
@@ -13,12 +19,6 @@
       "name": "iShares Core Dividend ETF",
       "votes": 2,
       "yield": "2.4%"
-    },
-    {
-      "symbol": "HAKY",
-      "name": "Amplify HACK Cybersecurity Covered Call ETF",
-      "votes": 2,
-      "yield": "14%"
     },
     {
       "symbol": "TMGN",
