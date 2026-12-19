@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:54:17.496Z",
+  "updated": "2026-12-19T11:29:58.315Z",
   "total_tracked": 179,
   "top": [
     {
@@ -45,6 +45,12 @@
       "yield": "40.4%"
     },
     {
+      "symbol": "COIW",
+      "name": "Roundhill COIN WeeklyPay ETF",
+      "votes": 1,
+      "yield": "104.6%"
+    },
+    {
       "symbol": "FIZY",
       "name": "Fitz-Gerald Must Have Portfolio and Options Overlay ETF",
       "votes": 1,
@@ -55,12 +61,6 @@
       "name": "iShares Core High Dividend ETF",
       "votes": 1,
       "yield": "3.1%"
-    },
-    {
-      "symbol": "AAPW",
-      "name": "Roundhill AAPL WeeklyPay ETF",
-      "votes": 0,
-      "yield": "24%"
     }
   ]
 }
