@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:06:17.499Z",
+  "updated": "2026-12-21T03:59:43.921Z",
   "total_tracked": 179,
   "top": [
     {
@@ -39,28 +39,28 @@
       "yield": "5.0%"
     },
     {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 2,
-      "yield": "43.2%"
-    },
-    {
       "symbol": "COIW",
       "name": "Roundhill COIN WeeklyPay ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "104.6%"
     },
     {
       "symbol": "HDV",
       "name": "iShares Core High Dividend ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "3.1%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "12.1%"
+    },
+    {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 2,
+      "yield": "43.2%"
     }
   ]
 }
