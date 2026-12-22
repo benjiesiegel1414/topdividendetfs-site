@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Benjie">
+    <title>How to Build Your Own Dividend ETF Index (and Backtest It) with Indices Lab | TopDividendETFs.com</title>
+    <meta name="description" content="Build your own dividend ETF index, backtest it against the S&amp;P 500, check ETF overlap and replay it through real crashes with Indices Lab. Free plan plus a 30-day free trial. Sponsored.">
+    <link rel="canonical" href="https://topdividendetfs.com/build-your-own-dividend-index-indices-lab">
+    <link rel="icon" href="favicon.ico">
+    <meta property="og:title" content="How to Build Your Own Dividend ETF Index (and Backtest It) with Indices Lab">
+    <meta property="og:description" content="Build your own dividend ETF index, backtest it against the S&amp;P 500, check ETF overlap and replay it through real crashes with Indices Lab. Free plan plus a 30-day free trial. Sponsored.">
+    <meta property="og:image" content="https://topdividendetfs.com/images/indiceslab/indices-lab-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://topdividendetfs.com/build-your-own-dividend-index-indices-lab">
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2026-12-22T14:00:00-05:00">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@TopDividendETFs">
+    <meta name="twitter:title" content="How to Build Your Own Dividend ETF Index (and Backtest It) with Indices Lab">
+    <meta name="twitter:description" content="Build your own dividend ETF index, backtest it against the S&amp;P 500, check ETF overlap and replay it through real crashes with Indices Lab. Free plan plus a 30-day free trial. Sponsored.">
+    <meta name="twitter:image" content="https://topdividendetfs.com/images/indiceslab/indices-lab-og.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8TGV115DP"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B8TGV115DP');</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Build Your Own Dividend ETF Index (and Backtest It) with Indices Lab", "description": "Build your own dividend ETF index, backtest it against the S&P 500, check ETF overlap and replay it through real crashes with Indices Lab. Free plan plus a 30-day free trial. Sponsored.", "image": "https://topdividendetfs.com/images/indiceslab/indices-lab-og.jpg", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "author": {"@type": "Person", "name": "Benjie"}, "publisher": {"@type": "Organization", "name": "TopDividendETFs.com", "url": "https://topdividendetfs.com"}, "mainEntityOfPage": "https://topdividendetfs.com/build-your-own-dividend-index-indices-lab"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Indices Lab?", "acceptedAnswer": {"@type": "Answer", "text": "Indices Lab is a web app for building your own index of stocks and ETFs, backtesting it against the market, and tracking it live. It is a research and education tool: it never places trades, connects to a broker or moves money."}}, {"@type": "Question", "name": "Is Indices Lab free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, there is a free Explorer plan with one index of up to 15 holdings, 10 years of performance, a 10-year future simulation and live tracking with alerts. Paid plans are Investor at $19/month and Portfolio Manager at $39/month. Readers who use our link get a 30-day free trial of the Investor plan."}}, {"@type": "Question", "name": "Can I backtest a basket of dividend ETFs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can add ETFs like SCHD, VYM, DGRO, JEPI and VIG by ticker, set your own weights and rebalancing, and see return, risk and worst drawdown compared with the S&P 500."}}, {"@type": "Question", "name": "Does Indices Lab connect to my brokerage?", "acceptedAnswer": {"@type": "Answer", "text": "No. Indices Lab is read-only research software. You enter the holdings you want to test, and it never trades or moves money."}}]}</script>
+    <style>
+:root {
+            --green:       #1A3C34;
+            --green-mid:   #2E5D54;
+            --green-light: #3d7a6e;
+            --gold:        #f5a623;
+            --gold-dark:   #d4891a;
+            --gold-light:  #fef3dc;
+            --bg:          #f4f4f4;
+            --white:       #ffffff;
+            --text:        #222;
+            --gray:        #555;
+            --border:      #dde;
+            --card-shadow: 0 4px 18px rgba(0,0,0,.10);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+        body {
+            font-family: 'Lato', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* ── HEADER ── */
+        header {
+            background: var(--green);
+            width: 100%;
+            box-shadow: 0 2px 8px rgba(0,0,0,.28);
+        }
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 14px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .logo {
+            font-size: clamp(18px, 4vw, 26px);
+            font-weight: 900;
+            color: #fff;
+            text-decoration: none;
+            letter-spacing: -0.3px;
+            cursor: pointer;
+        }
+        .header-links {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .header-links a {
+            color: rgba(255,255,255,0.88);
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 20px;
+            border: 1.5px solid rgba(255,255,255,0.35);
+            transition: background 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+        .header-links a:hover {
+            background: rgba(255,255,255,0.15);
+            color: #fff;
+        }
+        .header-links a.gold-link {
+            background: var(--gold);
+            color: #1a1200;
+            border-color: var(--gold);
+            font-weight: 900;
+        }
+        .header-links a.gold-link:hover {
+            background: var(--gold-dark);
+            border-color: var(--gold-dark);
+            color: #fff;
+        }
+
+        /* ── NETWORK BAR ── */
+        .network-bar {
+            width: 100%;
+            background: #fff;
+            border-bottom: 2px solid #e0ede8;
+        }
+        .network-bar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: stretch;
+            overflow-x: auto;
+        }
+        .network-bar-label {
+            background: var(--green-mid);
+            color: #fff;
+            font-weight: 900;
+            font-size: 0.75rem;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            padding: 13px 20px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        .network-bar-links {
+            display: flex;
+            align-items: stretch;
+        }
+        .network-bar-links a {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 20px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.87rem;
+            color: var(--green-mid);
+            border-right: 1px solid #e0ede8;
+            transition: background 0.18s;
+            white-space: nowrap;
+        }
+        .network-bar-links a:hover { background: #eaf5f0; }
+        .network-bar-links a.nb-current {
+            background: #eaf5f0;
+            color: var(--green);
+            font-weight: 900;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 60%, var(--green-light) 100%);
+            color: #fff;
+            width: 100%;
+            text-align: center;
+            padding: 60px 20px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -70px; right: -70px;
+            width: 300px; height: 300px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.05);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -90px; left: -40px;
+            width: 240px; height: 240px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.04);
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1.5px solid rgba(255,255,255,0.35);
+            border-radius: 30px;
+            padding: 5px 18px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 900;
+            margin: 0 0 14px;
+            position: relative;
+            z-index: 1;
+            letter-spacing: -0.5px;
+        }
+        .hero p {
+            font-size: 1.08rem;
+            max-width: 640px;
+            margin: 0 auto;
+            opacity: 0.88;
+            position: relative;
+            z-index: 1;
+            line-height: 1.65;
+        }
+
+        /* ── MAIN CONTENT WRAPPER ── */
+        .content {
+            width: 94%;
+            max-width: 1200px;
+            padding: 48px 0 60px;
+        }
+
+        /* ── DISCLAIMER ── */
+        .disclaimer {
+            font-size: 0.87rem;
+            color: #777;
+            margin: 24px 0 10px;
+            line-height: 1.5;
+            text-align: center;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+
+        /* ── FOOTER ── */
+        .site-footer {
+            background: var(--green);
+            width: 100%;
+            padding: 30px 20px 22px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .site-footer p {
+            color: rgba(255,255,255,0.65);
+            font-size: 0.85rem;
+            margin-bottom: 14px;
+        }
+        .footer-links-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 16px;
+            margin-bottom: 14px;
+        }
+        .footer-links-row a {
+            color: rgba(255,255,255,0.85);
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border: 1.5px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            transition: background 0.18s;
+        }
+        .footer-links-row a:hover { background: rgba(255,255,255,0.12); }
+        .footer-links-row a.fl-gold {
+            background: var(--gold);
+            color: #1a1200;
+            border-color: var(--gold);
+            font-weight: 900;
+        }
+        .footer-links-row a.fl-gold:hover { background: var(--gold-dark); color: #fff; }
+        .footer-copy {
+            color: rgba(255,255,255,0.38);
+            font-size: 0.78rem;
+            margin-top: 12px;
+        }
+        .tracker-link {
+            border: 2px solid var(--green-mid);
+            padding: 4px 10px;
+            border-radius: 4px;
+            animation: glow 2s infinite;
+            font-weight: 900;
+            text-decoration: none;
+            color: var(--green);
+        }
+        @keyframes glow {
+            0%,100%{box-shadow:0 0 5px rgba(46,93,84,.3)}
+            50%{box-shadow:0 0 10px rgba(46,93,84,.6)}
+        }
+
+        
+        .content { max-width: 920px; padding: 28px 0 50px; }
+        .crumbs { font-size: .85rem; color: var(--gray); margin-bottom: 18px; }
+        .crumbs a { color: var(--green-mid); font-weight: 700; text-decoration: none; }
+        .crumbs a:hover { text-decoration: underline; }
+        .crumbs span { margin: 0 6px; color: #aaa; }
+        .jump { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 18px 22px; margin-bottom: 26px; }
+        .jump h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--green-mid); margin-bottom: 10px; }
+        .jump ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+        .jump a { display: inline-block; background: #eaf5f0; color: var(--green); text-decoration: none; font-weight: 700; font-size: .86rem; padding: 6px 13px; border-radius: 20px; }
+        .jump a:hover { background: #d6eee3; }
+        .qa { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 24px 26px; margin-bottom: 16px; border-left: 5px solid var(--green-mid); scroll-margin-top: 16px; }
+        .qa h2 { color: var(--green); font-size: 1.22rem; font-weight: 900; margin-bottom: 8px; line-height: 1.35; }
+        .qa p { color: #3a3a3a; font-size: 1rem; }
+        .qa p + p { margin-top: 10px; }
+        .qa a, .card a.inline { color: var(--green-mid); font-weight: 700; }
+        .btn { display: inline-block; background: var(--green); color: #fff; text-decoration: none; font-weight: 900; font-size: .92rem; padding: 10px 20px; border-radius: 8px; margin-top: 12px; }
+        .btn:hover { background: var(--green-mid); }
+        .qa a.btn, .card a.btn { color: #fff; }
+        .card a.btn.ghost { color: var(--green); }
+        .btn.ghost { background: #fff; color: var(--green); border: 2px solid var(--green-mid); }
+        .btn.ghost:hover { background: #eaf5f0; }
+        .btn.gold { background: var(--gold); color: #1a1200; }
+        .contact { background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%); color: #fff; border-radius: 12px; padding: 26px; text-align: center; margin: 28px 0 8px; }
+        .contact h2 { font-size: 1.3rem; margin-bottom: 6px; }
+        .contact p { opacity: .88; }
+        .contact a.mail { color: #FFD966; font-weight: 900; text-decoration: none; }
+        .promo { display: block; text-align: center; background: var(--gold-light); border: 2px solid var(--gold); border-radius: 12px; padding: 16px 20px; margin: 18px 0 0; color: #5a3d00; font-weight: 900; text-decoration: none; }
+        .promo:hover { background: #fde7b8; }
+        .card { background: #fff; border-radius: 12px; box-shadow: var(--card-shadow); padding: 26px 28px; margin-bottom: 20px; }
+        .card h2 { color: var(--green); font-size: 1.4rem; font-weight: 900; margin-bottom: 10px; }
+        .card p { color: #3a3a3a; }
+        .card p + p { margin-top: 10px; }
+        .factors { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-top: 14px; }
+        .factor { border: 2px solid #e0ede8; border-radius: 10px; padding: 16px 18px; background: #fbfdfc; }
+        .factor .fh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+        .factor h3 { color: var(--green); font-size: 1.02rem; font-weight: 900; }
+        .factor .pts { flex-shrink: 0; background: var(--green-mid); color: #fff; font-size: .78rem; font-weight: 900; padding: 3px 10px; border-radius: 20px; white-space: nowrap; }
+        .factor p { font-size: .94rem; color: #444; }
+        .bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 14px 0 4px; }
+        .bar span { display: block; height: 100%; }
+        .bar-key { font-size: .8rem; color: var(--gray); }
+        .caps { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+        .caps li { background: #eaf5f0; border-radius: 10px; padding: 14px 10px; text-align: center; font-size: .88rem; color: var(--green-mid); font-weight: 700; }
+        .caps li strong { display: block; font-size: 1.5rem; color: var(--green); font-weight: 900; line-height: 1.2; }
+        .scale { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 8px; margin-top: 12px; }
+        .scale div { border-radius: 10px; padding: 12px 6px; text-align: center; color: #fff; font-size: .8rem; font-weight: 700; }
+        .scale div strong { display: block; font-size: 1.35rem; font-weight: 900; }
+        .scale .dark { color: #1a1a1a; }
+        .ex { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+        .ex a { flex: 1 1 200px; display: flex; align-items: center; gap: 12px; border: 2px solid #e0ede8; border-radius: 10px; padding: 12px 14px; text-decoration: none; color: var(--text); }
+        .ex a:hover { border-color: var(--green-mid); }
+        .ex .g { width: 44px; height: 44px; border-radius: 10px; background: #2ecc71; color: #fff; font-weight: 900; font-size: 1.15rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .ex b { color: var(--green); }
+        .ex small { display: block; color: var(--gray); }
+        .note { background: var(--gold-light); border-left: 5px solid var(--gold); }
+        .page-nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 26px; }
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; align-items: flex-start; }
+            .header-links { gap: 6px; }
+            .header-links a { font-size: .78rem; padding: 4px 10px; }
+            .hero { padding: 40px 16px 34px; }
+            .hero h1 { font-size: 2rem; }
+            .content { width: 100%; padding: 22px 16px 40px; }
+            .qa, .card { padding: 20px 18px; }
+            .factors { grid-template-columns: 1fr; }
+            .caps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+            .scale { grid-template-columns: repeat(3, minmax(0,1fr)); }
+        }
+
+    .content{max-width:900px;padding:22px 0 50px}
+    .hero h1{max-width:780px;margin:0 auto 14px;font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.2;letter-spacing:-.3px}
+    .hero p{max-width:620px}
+    figure.shot a{display:block;cursor:pointer}figure.shot a:hover img{opacity:.92}
+    .crumbs{font-size:.85rem;color:var(--gray);margin-bottom:14px}.crumbs a{color:var(--green-mid);font-weight:700;text-decoration:none}.crumbs span{margin:0 6px;color:#aaa}
+    .sponsor-note{background:var(--gold-light);border:2px solid var(--gold);border-radius:10px;padding:14px 18px;margin:0 0 18px;font-size:.95rem;color:#5a3d00}
+    .sponsor-note strong{color:#3d2900}
+    .byline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.88rem;color:var(--gray);margin:0 0 18px}.byline b{color:var(--green)}
+    .art p{font-size:1.06rem;line-height:1.75;color:#2b2b2b;margin:0 0 16px}
+    .art h2{color:var(--green);font-size:1.6rem;font-weight:900;margin:40px 0 12px;padding-bottom:8px;border-bottom:3px solid var(--green-mid);line-height:1.25}
+    .art h3{color:var(--green);font-size:1.18rem;font-weight:900;margin:24px 0 8px}
+    .art ul,.art ol{margin:0 0 18px 22px}.art li{font-size:1.04rem;line-height:1.7;margin-bottom:6px;color:#2b2b2b}
+    .art a{color:var(--green-mid);font-weight:700}
+    .answer{background:#fff;border:3px solid var(--green-mid);border-radius:12px;padding:22px 24px;margin:6px 0 10px;box-shadow:var(--card-shadow)}
+    .answer .lbl{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green-mid);font-weight:900;margin-bottom:8px}
+    .answer p{margin:0}
+    .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+    .kpi{background:#f2fbf5;border:1px solid #c8e6d8;border-radius:8px;padding:12px 12px}
+    .kpi dt{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);font-weight:700}
+    .kpi dd{font-size:1.2rem;font-weight:900;color:var(--green);margin:2px 0 0}
+    figure.shot{margin:20px 0 24px;background:#fff;border-radius:12px;box-shadow:var(--card-shadow);overflow:hidden;border:1px solid #e3ece8}
+    figure.shot img{display:block;width:100%;height:auto}
+    figure.shot figcaption{font-size:.88rem;color:var(--gray);padding:10px 16px;border-top:1px solid #edf2ef;background:#fafcfb;line-height:1.5}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;background:linear-gradient(135deg,var(--green) 0%,var(--green-mid) 100%);border-radius:12px;padding:24px 20px;margin:26px 0;text-align:center}
+    .cta p{color:#fff!important;width:100%;margin:0 0 4px!important;font-weight:700}
+    .cta a.btn{display:inline-block;background:var(--gold);color:#1a1200!important;font-weight:900;text-decoration:none;padding:12px 22px;border-radius:8px}
+    .cta a.btn.ghost{background:transparent;color:#fff!important;border:2px solid rgba(255,255,255,.7)}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;box-shadow:var(--card-shadow);margin:14px 0 22px;font-size:.97rem}
+    .tbl th{background:var(--green);color:#fff;text-align:left;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:11px 12px}
+    .tbl td{padding:10px 12px;border-bottom:1px solid #eef2f0;vertical-align:top}
+    .tbl tr:last-child td{border-bottom:0}
+    .tbl td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .tbl .yes{color:#1c8c5a;font-weight:900}.tbl .no{color:#c0392b;font-weight:900}
+    .tip{border-left:5px solid var(--green-mid);background:#fff;border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+    .tip.gold{border-left-color:var(--gold)}
+    .tip strong{color:var(--green)}
+    .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 20px}
+    .feat div{background:#fff;border:2px solid #e0ede8;border-radius:10px;padding:14px 16px}
+    .feat h4{color:var(--green);font-size:1rem;margin-bottom:4px}
+    .feat p{font-size:.95rem!important;margin:0!important;line-height:1.55!important}
+    .faq details{background:#fff;border:2px solid #e0ede8;border-radius:10px;margin-bottom:10px;padding:0 18px}
+    .faq summary{cursor:pointer;font-weight:900;color:var(--green);padding:15px 0;font-size:1.02rem}
+    .faq details p{margin:0 0 15px}
+    .disc{font-size:.85rem;color:#777;border-top:1px solid #ddd;padding-top:16px;margin-top:30px;line-height:1.6}
+    @media(max-width:768px){.content{width:100%;padding:18px 16px 40px}}
+    @media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.art h2{font-size:1.35rem}.tbl{font-size:.9rem}.tbl th,.tbl td{padding:9px 8px}}
+        figure.shot.narrow{max-width:460px;margin-left:auto;margin-right:auto}
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="https://topdividendetfs.com" class="logo">TopDividendETFs.com</a>
+            <nav class="header-links" aria-label="Main">
+                <a href="https://topdividendetfs.com">&#127968; Home</a>
+                <a href="https://topdividendetfs.com">&#128202; ETF Rankings</a>
+                <a href="/etfs/">&#128269; All ETFs</a>
+                <a href="/blog">&#128221; Blog</a>
+                <a href="https://topdividendtools.com" target="_blank">&#128295; Dividend Tools</a>
+            </nav>
+        </div>
+    </header>
+<script src="/site-search.js"></script>
+
+    <div class="network-bar">
+        <div class="network-bar-inner">
+            <div class="network-bar-label">Our Sites</div>
+            <div class="network-bar-links">
+                <a href="https://topdividendetfs.com">&#128202; TopDividendETFs.com</a>
+                <a href="https://weeklyetfs.com" target="_blank">&#128197; WeeklyETFs.com</a>
+                <a href="https://monthlyetfs.com" target="_blank">&#128198; MonthlyETFs.com</a>
+                <a href="https://topdividendtools.com" target="_blank">&#128295; TopDividendTools.com</a>
+                <a href="https://topdividendetfs.com/blog">&#128221; Blog</a>
+                <a href="https://topdividendetfs.com/FAQ.html">&#10067; FAQ</a>
+                <a href="https://topdividendetfs.com/how-we-grade-etfs.html">&#127941; How We Grade</a>
+                <a href="https://topetfs.com/" target="_blank">&#128240; TopETFs.com</a>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="hero">
+        <div class="hero-badge">&#10022; Sponsored Guide &#10022;</div>
+        <h1>How to Build Your Own Dividend ETF Index (and Backtest It) with Indices Lab</h1>
+        <p>Your dividend ETFs each look great on their own. Here is how to see how they actually behave together, before you put a dollar in.</p>
+    </section>
+
+    <main class="content">
+        <div class="crumbs"><a href="https://topdividendetfs.com">Home</a><span>&rsaquo;</span><a href="/blog">Blog</a><span>&rsaquo;</span>Build Your Own Dividend Index</div>
+
+        <div class="sponsor-note"><strong>Sponsored post.</strong> Indices Lab paid for this post, and links on this page are tracked partner links. The opinions are 100% mine. The example basket below is for illustration only, not my personal holdings. Not financial advice.</div>
+
+        <div class="byline">By <b>Benjie</b><span>&middot;</span><span>December 22, 2026</span><span>&middot;</span><span>6 min read</span></div>
+
+        <article class="art">
+        <div class="answer">
+            <div class="lbl">Quick answer</div>
+            <p><strong>Indices Lab</strong> lets you build your own index of stocks and ETFs, set the weights yourself, and see how that exact mix would have performed against the market. You can check ETF overlap, replay your basket through real crashes, and track it live. There's a free plan, and our readers get a <a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener">30-day free trial of the Investor plan</a>.</p>
+            <dl class="kpis">
+                <div class="kpi"><dt>Free plan</dt><dd>Yes, no card</dd></div>
+                <div class="kpi"><dt>Paid plans</dt><dd>$19 or $39/mo</dd></div>
+                <div class="kpi"><dt>Platform</dt><dd>Web</dd></div>
+                <div class="kpi"><dt>Coverage</dt><dd>~30,000 stocks &amp; ETFs</dd></div>
+            </dl>
+        </div>
+
+        <p>Most dividend investors end up with a handful of ETFs that all look great on their own: a little SCHD, some VYM, a covered call fund for extra income, maybe a dividend growth ETF on top. The question almost nobody answers before buying is simple: <strong>how does the whole basket actually behave together?</strong></p>
+        <p>That is exactly what <a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener">Indices Lab</a> is built for. It lets you put together your own index of stocks and ETFs, set the weights yourself, and see how that exact mix would have held up against the market, before you put a dollar into it.</p>
+
+        <h2>Step 1: Start from an ETF you already know</h2>
+        <p>You don't have to start from a blank page. Indices Lab lets you load an existing ETF's holdings as your starting point, then add, remove or reweight from there. If you like a dividend ETF but wish it held less of one sector or skipped a few names, this is the easiest way to build "your version" of it. You can also add stocks by ticker or by sector.</p>
+        <p>To show you how it works, we built a simple example: five popular dividend ETFs, SCHD, VYM, DGRO, JEPI and VIG, at 20% each and rebalanced quarterly.</p>
+        <figure class="shot"><a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener" title="Try Indices Lab free"><img src="/images/indiceslab/indices-lab-builder.jpg" alt="Building a Dividend ETF Core index in Indices Lab with SCHD, VYM, DGRO, JEPI and VIG at 20% each" loading="lazy" width="1200" height="683"></a><figcaption>Building our example "Dividend ETF Core" index in Indices Lab: five dividend ETFs at 20% each.</figcaption></figure>
+
+        <h2>Step 2: Test the whole basket, not just one fund</h2>
+        <p>Once your index is built, Indices Lab shows how it would have performed against the market: total return, risk, and the worst drop along the way, plus how much each holding contributed. For income investors, that last part matters. It shows you whether your high yielder is actually pulling its weight or quietly dragging the basket down.</p>
+        <p>Here is what our example basket looked like. Because JEPI launched in May 2020, the backtest starts there. From May 2020 to December 2026, the five-ETF basket returned <strong>14.1% a year</strong> versus 16.4% for SPY, turning $10,000 into about $23,900 (SPY: about $27,200). It trailed the S&amp;P 500 on return, but the ride was much smoother: volatility of 13.3% versus 17.1%, and a worst drop of <strong>-16.8%</strong> versus -24.5% for SPY. That is exactly the kind of tradeoff you want to see in black and white before you commit.</p>
+        <figure class="shot"><a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener" title="Try Indices Lab free"><img src="/images/indiceslab/indices-lab-overview.jpg" alt="Indices Lab backtest results for a five-ETF dividend basket vs SPY: 14.1% annual return, -16.8% max drawdown, 13.3% volatility" loading="lazy" width="943" height="478"></a><figcaption>Indices Lab backtest of our example basket vs SPY, May 2020 to Dec 2026. Hypothetical results; past performance does not predict future results.</figcaption></figure>
+        <p>It also runs 10,000 simulated future scenarios, so you get a range of possible outcomes instead of one rosy line on a chart.</p>
+        <div class="cta"><p>Build your own dividend basket and backtest it. Free plan, or a 30-day free trial of Investor.</p><a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener" class="btn">Try Indices Lab free &rarr;</a></div>
+
+        <h2>Step 3: Check how much you already own twice</h2>
+        <p>Overlap is the hidden problem in a lot of ETF portfolios. Two funds with different names and different tickers can own many of the same companies. Indices Lab's overlap check compares ETFs (or your own index) and shows the shared companies and how much of the weight overlaps, so you can see whether a new fund really adds anything.</p>
+        <p>Two more features worth knowing: <strong>rule-based indexes</strong>, where a rule picks and re-picks the holdings on a schedule (for example, "the strongest funds from my list, every month"), and <strong>factor exposure</strong>, which shows what is really driving your returns and whether a cheaper ETF would give you the same exposure.</p>
+
+        <h2>Step 4: Stress test it through a real crash</h2>
+        <p>This is my favorite feature for dividend investors. Indices Lab replays your current basket through four real market shocks: the dot-com crash, the 2008 financial crisis, the Covid crash and the 2022 rate shock. If your income portfolio would have fallen further than you could stomach, it is much better to find that out in a backtest than in real life.</p>
+        <p>Even in the standard backtest you can see it. In the 2022 rate shock our example basket fell about 16% while SPY fell about 24%, and in the 2025 tariff selloff it fell about 14% versus about 19% for SPY.</p>
+        <figure class="shot"><a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener" title="Try Indices Lab free"><img src="/images/indiceslab/indices-lab-drawdown.jpg" alt="Indices Lab drawdown chart for the example dividend ETF basket vs SPY with the worst drawdowns table" loading="lazy" width="955" height="741"></a><figcaption>Drawdowns for our example basket (black) vs SPY (red), with the worst falls and how long recovery took.</figcaption></figure>
+
+        <h2>Step 5: See what you keep after costs and taxes</h2>
+        <p>Dividends are taxed, trades can cost money, and both eat into real returns. Indices Lab lets you add broker fees and taxes on gains and dividends, so you can compare what you would have actually kept, not just the headline number.</p>
+
+        <h2>Step 6: Track it live and know when to rebalance</h2>
+        <p>Save your index and Indices Lab tracks it from that day forward against a benchmark. Starting prices are locked, so the history can't be quietly rewritten, and you get alerts when a weight drifts outside your range or a rebalance is due. It can even plan rebalances using new contributions instead of selling, which many income investors prefer.</p>
+
+        <h2>What it costs</h2>
+        <ul>
+            <li><strong>Explorer: free.</strong> One index with up to 15 holdings, 10 years of performance, a 10-year future simulation and live tracking with alerts. No card needed.</li>
+            <li><strong>Investor: $19/month.</strong> Up to 50 holdings and 5 live indexes, full history, costs and taxes, monthly investing, rule-based indexes, factor analysis, the optimizer and overlap checks, simulations up to 70 years and all four crash replays.</li>
+            <li><strong>Portfolio Manager: $39/month.</strong> Unlimited indexes, all optimizer goals and branded PDF reports.</li>
+        </ul>
+        <p>Our readers get a <strong>30-day free trial of the Investor plan</strong> with <a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener">our link</a>.</p>
+
+        <h2>Good to know</h2>
+        <p>Indices Lab is a research and education tool. It does not place trades, connect to your broker or move money, so you enter the holdings you want to test. Backtests use real historical prices, but they are hypothetical, and past performance does not predict future results.</p>
+
+        <h2>The bottom line</h2>
+        <p>If you have ever wondered whether your mix of dividend ETFs is as diversified and as sturdy as it looks, Indices Lab is a quick, free way to find out. Build your basket, run it through a few crashes, check the overlap, and then decide.</p>
+        <div class="cta"><p>Try Indices Lab free, or get a 30-day free trial of the Investor plan with our link.</p><a href="https://indiceslab.com/r/devoteddividend" target="_blank" rel="sponsored noopener" class="btn">Build my dividend index &rarr;</a></div>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+            <details><summary>What is Indices Lab?</summary><p>Indices Lab is a web app for building your own index of stocks and ETFs, backtesting it against the market, and tracking it live. It is a research and education tool: it never places trades, connects to a broker or moves money.</p></details><details><summary>Is Indices Lab free?</summary><p>Yes, there is a free Explorer plan with one index of up to 15 holdings, 10 years of performance, a 10-year future simulation and live tracking with alerts. Paid plans are Investor at $19/month and Portfolio Manager at $39/month. Readers who use our link get a 30-day free trial of the Investor plan.</p></details><details><summary>Can I backtest a basket of dividend ETFs?</summary><p>Yes. You can add ETFs like SCHD, VYM, DGRO, JEPI and VIG by ticker, set your own weights and rebalancing, and see return, risk and worst drawdown compared with the S&amp;P 500.</p></details><details><summary>Does Indices Lab connect to my brokerage?</summary><p>No. Indices Lab is read-only research software. You enter the holdings you want to test, and it never trades or moves money.</p></details>
+        </div>
+
+        <p class="disc"><strong>Sponsored disclosure:</strong> Indices Lab Technologies paid TopDividendETFs.com for this post, and links on this page are tracked partner links. The opinions are my own. The example basket is for illustration only and is not a recommendation. Backtest figures come from Indices Lab using historical prices from May 2020 to December 2026; they are hypothetical and past performance does not predict future results. Features and pricing were checked on indiceslab.com in December 2026 and may change. Nothing here is financial or tax advice. Investing involves risk, including loss of principal.</p>
+
+        </article>
+
+
+        <div class="page-nav" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px">
+            <a class="back-to-top" href="/blog" style="text-decoration:none">&larr; Back to the Blog</a>
+            <a class="back-to-top" href="https://topdividendetfs.com" style="text-decoration:none">ETF Rankings</a>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>Built by dividend investors, for dividend investors.</p>
+        <div class="footer-links-row">
+            <a href="https://topdividendetfs.com">Home</a>
+            <a href="/etfs/">All ETFs</a>
+            <a href="/blog">Blog</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="how-we-grade-etfs.html">How We Grade ETFs</a>
+            <a href="https://weeklyetfs.com" target="_blank">WeeklyETFs.com</a>
+            <a href="https://monthlyetfs.com" target="_blank">MonthlyETFs.com</a>
+            <a href="https://topdividendtools.com" target="_blank">TopDividendTools.com</a>
+            <a href="terms-of-use.html">Terms of Use</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+        <p style="margin:8px 0 2px;font-size:0.8rem;">Contact and sponsorships: <a href="mailto:Business@TopDividendETFs.com" style="color:rgba(255,255,255,0.75);">Business@TopDividendETFs.com</a></p>
+        <div class="footer-copy">&copy; 2026 TopDividendETFs.com &bull; For educational use only &bull; Not financial advice</div>
+    </footer>
+
+</body>
+</html>
