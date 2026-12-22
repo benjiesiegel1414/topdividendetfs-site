@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:15:48.950Z",
+  "updated": "2026-12-22T00:03:33.782Z",
   "total_tracked": 179,
   "top": [
     {
@@ -11,8 +11,14 @@
     {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
-      "votes": 10,
+      "votes": 11,
       "yield": "22%"
+    },
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 9,
+      "yield": "40.4%"
     },
     {
       "symbol": "FIZY",
@@ -24,13 +30,7 @@
       "symbol": "DIVB",
       "name": "iShares Core Dividend ETF",
       "votes": 8,
-      "yield": "2.4%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 7,
-      "yield": "40.4%"
+      "yield": "2.1%"
     },
     {
       "symbol": "CSHI",
@@ -39,28 +39,28 @@
       "yield": "5.0%"
     },
     {
+      "symbol": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "votes": 4,
+      "yield": "3.4%"
+    },
+    {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 4,
-      "yield": "12.1%"
+      "yield": "12.7%"
+    },
+    {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 3,
+      "yield": "42.6%"
     },
     {
       "symbol": "COIW",
       "name": "Roundhill COIN WeeklyPay ETF",
       "votes": 3,
-      "yield": "104.6%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 3,
-      "yield": "3.1%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 2,
-      "yield": "43.2%"
+      "yield": "103.6%"
     }
   ]
 }
