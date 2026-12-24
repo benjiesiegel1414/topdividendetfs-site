@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-24T04:55:22.568Z",
+  "updated": "2026-12-24T13:15:33.950Z",
   "total_tracked": 180,
   "top": [
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 13,
+      "yield": "40.4%"
+    },
     {
       "symbol": "DIVB",
       "name": "iShares Core Dividend ETF",
       "votes": 13,
       "yield": "2.3%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 11,
-      "yield": "40.4%"
     },
     {
       "symbol": "HAKY",
@@ -51,16 +51,16 @@
       "yield": "101.2%"
     },
     {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 4,
+      "yield": "47.1%"
+    },
+    {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 4,
       "yield": "12.7%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 3,
-      "yield": "47.1%"
     }
   ]
 }
