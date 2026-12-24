@@ -225,11 +225,10 @@ footer{text-align:center;padding:30px 20px 50px;color:var(--mut);font-size:.88re
 <p class="sub">No inflated impressions and no guesswork. Every number on this page comes straight from TopDividendETFs.com's Google Analytics, and the data our readers come for refreshes every single day.</p>
 <div class="live">
 <div class="lv"><span class="tag"><i></i>Live now</span><b id="lvEtfs">100+</b><span>ETFs ranked on TopDividendETFs.com right now</span></div>
-<div class="lv"><span class="tag"><i></i>Live now</span><b id="lvTop">Live</b><span id="lvTopL">Highest yield on the list today</span></div>
+<div class="lv"><b>73%</b><span>of sessions are direct, returning visits</span></div>
 <div class="lv"><b>103,487</b><span>Users on TopDividendETFs.com, last 90 days</span></div>
 <div class="lv"><b>74%</b><span>of engaged sessions come from the U.S.</span></div>
 </div>
-<div class="tape" aria-label="Live yields from TopDividendETFs.com"><div class="mq"><div class="mq-track" id="tape"><span class="tk">Loading today's live yields&hellip;</span></div></div></div>
 
 <div class="aud">
 <div class="ac"><h4>How they browse (TopDividendETFs.com)</h4>
@@ -375,11 +374,6 @@ footer{text-align:center;padding:30px 20px 50px;color:var(--mut);font-size:.88re
     var list=rows.slice(1).map(function(r){return {s:(r[si]||'').trim(),y:parseFloat((r[yi]||'').replace(/[^0-9.]/g,''))};}).filter(function(x){return x.s&&x.y>0;});
     if(!list.length)return;
     document.getElementById('lvEtfs').textContent=list.length;
-    var top=list.slice().sort(function(a,b){return b.y-a.y;});
-    document.getElementById('lvTop').textContent=top[0].y.toFixed(1)+'%';
-    document.getElementById('lvTopL').textContent='Highest yield on the list today ($'+top[0].s+')';
-    var tk=top.slice(0,30).map(function(x){return '<span class="tk"><b>$'+x.s+'</b><span>'+x.y.toFixed(1)+'% yield</span></span>';}).join('');
-    document.getElementById('tape').innerHTML=tk+tk;
   }).catch(function(){});
 })();
 </script>
