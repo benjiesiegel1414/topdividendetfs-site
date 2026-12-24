@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T13:15:33.950Z",
+  "updated": "2026-12-24T22:29:47.701Z",
   "total_tracked": 180,
   "top": [
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 13,
-      "yield": "40.4%"
+      "votes": 14,
+      "yield": "40.3%"
     },
     {
       "symbol": "DIVB",
@@ -48,19 +48,19 @@
       "symbol": "COIW",
       "name": "Roundhill COIN WeeklyPay ETF",
       "votes": 6,
-      "yield": "101.2%"
+      "yield": "66.7%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 4,
-      "yield": "47.1%"
+      "votes": 5,
+      "yield": "92.7%"
     },
     {
       "symbol": "JEPQ",
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 4,
-      "yield": "12.7%"
+      "votes": 5,
+      "yield": "12.1%"
     }
   ]
 }
