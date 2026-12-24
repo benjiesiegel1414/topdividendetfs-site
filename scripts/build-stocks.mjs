@@ -630,7 +630,7 @@ function stockPage(s, all) {
     ${BANNER}
 
     <p class="disclaimer"><strong>Disclaimer:</strong> TopDividendETFs.com is published by Dividend Empire LLC for educational &amp; entertainment purposes only. We are not financial advisors, and nothing here is financial advice, a recommendation, or a solicitation to buy or sell any security. Stock data is compiled from public sources, may be delayed, inaccurate, or outdated, and may differ from the company's own figures. Dividends are never guaranteed and can be cut at any time. Years of raises marked "est." are estimated from the dividend history. Past performance does not guarantee future results.</p>
-    <footer class="footer"><p><a href="/stocks/">All Dividend Stocks</a> | <a href="/stocks/directory">Stock Directory</a> | <a href="/">Top Dividend ETFs</a> | <a href="/terms-of-use.html">Terms of Use</a> | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="https://topdividendetfs.com/blog">BLOG</a> | Sponsorship Inquiries: <a href="https://topdividendetfs.com/advertise">Advertise</a></p></footer>
+    <footer class="footer"><p><a href="/stocks/">All Dividend Stocks</a> | <a href="/stocks/directory">Stock Directory</a> | <a href="/">Top Dividend ETFs</a> | <a href="/terms-of-use.html">Terms of Use</a> | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="https://topdividendetfs.com/blog">BLOG</a> | <a href="https://topdividendetfs.com/advertise" style="display:inline-block;background:#1A3C34;color:#fff;font-weight:800;padding:7px 16px;border-radius:999px;margin:6px 4px;letter-spacing:.02em;text-decoration:none">Advertise With Us</a></p></footer>
 </div>
 <script>
 (function(){
