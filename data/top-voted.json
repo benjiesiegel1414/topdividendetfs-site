@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:27:16.070Z",
+  "updated": "2026-12-26T21:23:52.682Z",
   "total_tracked": 180,
   "top": [
     {
@@ -11,8 +11,38 @@
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 1,
+      "votes": 2,
       "yield": "94.3%"
+    },
+    {
+      "symbol": "XLEI",
+      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+      "votes": 2,
+      "yield": "22.6%"
+    },
+    {
+      "symbol": "AMDY",
+      "name": "YieldMax AMD Option Income Strategy ETF",
+      "votes": 1,
+      "yield": "85%"
+    },
+    {
+      "symbol": "AMYY",
+      "name": "GraniteShares YieldBOOST AMD ETF",
+      "votes": 1,
+      "yield": "71%"
+    },
+    {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 1,
+      "yield": "40.3%"
+    },
+    {
+      "symbol": "EGGY",
+      "name": "NestYield Dynamic Income ETF",
+      "votes": 1,
+      "yield": "40.8%"
     },
     {
       "symbol": "GPIQ",
@@ -31,36 +61,6 @@
       "name": "Overlay Shares Large Cap Equity ETF",
       "votes": 1,
       "yield": "10.5%"
-    },
-    {
-      "symbol": "PLTY",
-      "name": "YieldMax PLTR Option Income Strategy ETF",
-      "votes": 1,
-      "yield": "101%"
-    },
-    {
-      "symbol": "RSPA",
-      "name": "Invesco S&P 500 Equal Weight Income Advantage ETF",
-      "votes": 1,
-      "yield": "9.3%"
-    },
-    {
-      "symbol": "XLEI",
-      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 1,
-      "yield": "22.6%"
-    },
-    {
-      "symbol": "AAPW",
-      "name": "Roundhill AAPL WeeklyPay ETF",
-      "votes": 0,
-      "yield": "26%"
-    },
-    {
-      "symbol": "ACKY",
-      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
-      "votes": 0,
-      "yield": "14.9%"
     }
   ]
 }
