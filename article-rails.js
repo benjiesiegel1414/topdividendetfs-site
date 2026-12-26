@@ -37,7 +37,7 @@
   }
   function place(){var rc=col.getBoundingClientRect();var room=rc.left;var ok=room>=234&&window.innerWidth>=1420;L.style.display=R.style.display=ok?'':'none';L.style.left=Math.max(12,rc.left-210-24)+'px';R.style.left=(rc.right+24)+'px';if(ok){fitRail(L,'.tdb,.tdpro','a.row,a.art,a.lnk,.tdt a',118);fitRail(R,'.tdb,.tdpro','a.row,a.art,a.lnk,.tdt a',118);}return ok;}
   function onScroll(){
-    var a=hs[0].getBoundingClientRect().top,last=col.getBoundingClientRect().bottom,vh=window.innerHeight,show=last>vh*0.75;   /* visible from the moment the page loads; they only tuck away once the article has scrolled past */
+    var a=hs[0].getBoundingClientRect().top,last=col.getBoundingClientRect().bottom,vh=window.innerHeight,early=/^\/2027(\/|\.html)?$/.test(location.pathname),show=(early||a<vh*0.5)&&last>vh*0.75;   /* panels appear once you scroll into the article; only /2027 shows them from page load */
     L.classList.toggle('show',show);R.classList.toggle('show',show);
     var rc=col.getBoundingClientRect();prog.style.width=(Math.max(0,Math.min(1,(-rc.top+vh*0.3)/Math.max(1,rc.height)))*100).toFixed(1)+'%';
     var cur=0;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<150)cur=i;});
