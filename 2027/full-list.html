@@ -149,7 +149,7 @@
 
     .hdisc{font-size:13px;line-height:1.5;color:#5d6b67;max-width:52em;margin:-10px 0 22px;padding:10px 14px;border-left:3px solid #f0b400;background:#fffaf0;border-radius:0 8px 8px 0}
     .hdisc b{color:var(--ink)}
-    /* #40 to #50: blurred, unlocked by email */
+    /* #8 to #50: blurred, unlocked by email */
     .lockzone{position:relative;border-top:1px solid var(--line);overflow:hidden;min-height:400px;max-height:470px}
     .lockzone[hidden]{display:none}
     .led.fake{filter:blur(6px);opacity:.8;user-select:none;pointer-events:none}
@@ -278,11 +278,11 @@
     <div class="hero-in">
       <div class="eyebrow"><i></i>Full list unlocked &middot; Updated <span data-k="asof">Dec 26, 2026</span></div>
       <h1>The 50 best performing high income ETFs heading into <em>2027</em></h1>
-      <p class="lede">I ranked every high income ETF in our database by what it has actually returned since the day it started trading: price change plus every distribution. You're in. This is the full list: all 50, including #40 to #50, grouped so you can look through them your way. It's a scoreboard, not a buy list.</p>
+      <p class="lede">I ranked every high income ETF in our database by what it has actually returned since the day it started trading: price change plus every distribution. You're in. This is the full list, all 50 names, grouped so you can look through them your way. It's a scoreboard, not a buy list.</p>
       <p class="by">By <b>Benjie</b> &middot; TopDividendETFs.com</p>
       <p class="hdisc"><b>Disclaimer:</b> This list is for education and entertainment only. It is not financial advice or a recommendation to buy or sell any fund. Past performance does not guarantee future results, and data may be delayed or inaccurate. Do your own research.</p>
       <div class="btns">
-        <a class="btn dark" href="#list">See the top 50</a>
+        <a class="btn dark" href="#list">See the list</a>
         <a class="btn pro" href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_hero">Go PRO! 🏆</a>
       </div>
       <div class="stats">
@@ -309,10 +309,10 @@
       <p class="sub">Pick a tab to go through the list your way. Tap any ticker for its full page: dividend history, payout dates and more.</p>
       <div class="tabs" role="tablist" aria-label="Ways to view the list">
         <button class="tab on" role="tab" aria-selected="true" data-t="all" type="button">All 50</button>
-        <button class="tab" role="tab" aria-selected="false" data-t="huge" type="button">Huge income <span data-c="huge">21</span></button>
-        <button class="tab" role="tab" aria-selected="false" data-t="nodecay" type="button">No price decay <span data-c="nodecay">24</span></button>
-        <button class="tab" role="tab" aria-selected="false" data-t="steady" type="button">Steady payouts <span data-c="steady">16</span></button>
-        <button class="tab" role="tab" aria-selected="false" data-t="record" type="button">3+ year track record <span data-c="record">16</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="huge" type="button">Huge income <span data-c="huge" data-k="nHuge">21</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="nodecay" type="button">No price decay <span data-c="nodecay" data-k="nNodecay">24</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="steady" type="button">Steady payouts <span data-c="steady" data-k="nSteady">16</span></button>
+        <button class="tab" role="tab" aria-selected="false" data-t="record" type="button">3+ year track record <span data-c="record" data-k="nRecord">16</span></button>
       </div>
       <div class="card" id="listCard">
         <div class="cardtop">
@@ -443,7 +443,7 @@
   var STAB = 'https://topdividendetfspro.com/data/stability.json';
   /* the rules: high income, at least a year of trading, top tiers of our grading, then the 50 best by annualized total return */
   var MIN_YIELD = 8, MIN_YEARS = 1, TOP = 50, TIERS = ['A+', 'A', 'A-', 'B+', 'B', 'B-'];
-  var FULL = typeof window !== 'undefined' && !!window.__FULL_LIST, LOCK_FROM = 40;   // the free page shows #1 to #39; #40 to #50 are on the emailed full list page
+  var FULL = typeof window !== 'undefined' && !!window.__FULL_LIST, LOCK_FROM = 8;   // the free page shows #1 to #7; #8 to #50 are on the emailed full list page
   var FORM = 'https://assets.mailerlite.com/jsonp/2512297/forms/207944106744218719/subscribe';
   var HUGE_YIELD = 20, STEADY_SCORE = 8, RECORD_YEARS = 3, MS_YEAR = 864e5 * 365.25;
   var NAMEFIX = { AMDW: 'Roundhill AMD WeeklyPay ETF' };   // the sheet has this one mistyped
@@ -532,8 +532,8 @@
     wrap.classList.toggle('open', open || shown <= 20);
     var mb = document.getElementById('moreBtn'); if (mb) mb.textContent = 'Show all ' + shown;
     document.getElementById('empty').hidden = shown > 0;
-    var lz = document.getElementById('lockzone'); if (lz) lz.hidden = !(tab === 'all' && !query && sortKey === 'rank' && sortDir === 1);
-    [].forEach.call(document.querySelectorAll('.tab [data-c]'), function (el) { var g = el.getAttribute('data-c'); el.textContent = rows.filter(function (tr) { return (' ' + tr.dataset.g + ' ').indexOf(' ' + g + ' ') > -1; }).length; });
+    var lz = document.getElementById('lockzone'); if (lz) { lz.hidden = !!query; if (!query) document.getElementById('empty').hidden = true; }
+    if (FULL) [].forEach.call(document.querySelectorAll('.tab [data-c]'), function (el) { var g = el.getAttribute('data-c'); el.textContent = rows.filter(function (tr) { return (' ' + tr.dataset.g + ' ').indexOf(' ' + g + ' ') > -1; }).length; });
     document.getElementById('tabNote').textContent = NOTES[tab][0];
     document.getElementById('tabPro').innerHTML = NOTES[tab][1];
     [].forEach.call(document.querySelectorAll('.led th[data-sort]'), function (th) { th.classList.toggle('on', th.dataset.sort === sortKey); th.classList.toggle('up', th.dataset.sort === sortKey && sortDir === 1); });
@@ -552,7 +552,7 @@
   document.getElementById('tabPro').parentNode.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) { try { gtag('event', 'pro_click', { placement: 'best_2027_tab_' + tab, page_path: '/2027' }); } catch (x) {} } });
   apply();
 
-  /* email gate for #40 to #50: MailerLite sends the link to the full list page */
+  /* email gate for #8 to #50: MailerLite sends the link to the full list page */
   var gf = document.getElementById('gateForm');
   if (gf) gf.addEventListener('submit', function (e) {
     e.preventDefault();
