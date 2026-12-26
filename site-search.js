@@ -112,7 +112,7 @@ header.tde-head{line-height:1.2}
     { n: 'Highest Yield ETFs', d: 'Ranked by yield', u: '/etfs/highest-yield', ic: '💰', k: 'highest yield high yield yields top yield income' },
     { n: 'High Yield ETFs With No Price Decay', d: 'Big yields that held their value', u: '/top-15-highest-yield-etfs-no-price-decay', ic: '🛡️', k: 'price decay no decay nav erosion decay' },
     { n: 'Top Total Returns', d: 'Best total return ETFs', u: '/top-total-returns', ic: '📈', k: 'total return returns performance best performing top performers' },
-    { n: 'Best Performing High Income ETFs for 2027', d: 'Top 20 by total return since inception', u: '/2027', ic: '🏅', k: '2027 best performing high income top 20 total return annualized best etfs' },
+    { n: 'Best Performing High Income ETFs for 2027', d: 'Top 50 by total return since inception', u: '/2027', ic: '🏅', k: '2027 best performing high income top 50 total return annualized best etfs steady payouts' },
     { n: 'Dividend ETFs Beating VOO', d: 'Income ETFs that beat the S&P 500', u: '/dividend-etfs-beating-voo', ic: '🏆', k: 'voo beat beating outperform s&p 500 sp500' },
     { n: 'Big Movers', d: 'Biggest price moves', u: '/big-movers', ic: '🚀', k: 'movers big movers gainers losers moves' },
     { n: 'Top Voted ETFs', d: 'Community favorites', u: '/top-voted-etfs', ic: '🗳️', k: 'voted votes vote community favorites popular' },
