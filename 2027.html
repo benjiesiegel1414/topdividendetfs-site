@@ -43,25 +43,46 @@
 
     /* hero */
     .hero{background:#fff;border-bottom:1px solid var(--line)}
-    .hero-in{max-width:1080px;margin:0 auto;padding:46px 20px 34px}
+    .hero-in{max-width:1080px;margin:0 auto;padding:30px 20px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:40px;align-items:start}
+    .hl{grid-column:1;min-width:0}
+    .hf{grid-column:1;min-width:0}
+    .peek{grid-column:2;grid-row:1/span 2;align-self:center}
     .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;color:var(--green2)}
     .eyebrow i{width:8px;height:8px;border-radius:50%;background:#18a878;box-shadow:0 0 0 4px rgba(24,168,120,.16)}
-    h1{font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-.025em;font-weight:900;margin:14px 0 16px;max-width:15.5em;color:var(--green)}
+    h1{font-size:clamp(30px,4.1vw,46px);line-height:1.06;letter-spacing:-.025em;font-weight:900;margin:12px 0 12px;color:var(--green)}
     h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(127,209,185,.55) 62%)}
-    .lede{font-size:19.5px;line-height:1.55;color:#33443f;max-width:41em;margin:0 0 20px}
-    .by{font-size:14.5px;color:var(--muted);margin:0 0 24px}
+    .lede{font-size:17.5px;line-height:1.5;color:#33443f;margin:0 0 6px}
+    .by{font-size:14px;color:var(--muted);margin:0 0 14px}
     .by b{color:var(--ink)}
     .btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
     .btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:900;font-size:15.5px;text-decoration:none;transition:transform .15s,box-shadow .15s}
     .btn:hover{transform:translateY(-1px)}
     .btn.dark{background:var(--green);color:#fff}
     .btn.pro{background:linear-gradient(135deg,#FFD700,#FFA500);color:var(--green);border:2px solid #FF8C00;padding:11px 20px}
-    .stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
     .stat{padding:18px 20px;border-left:1px solid var(--line)}
     .stat:first-child{border-left:0}
     .stat b{display:block;font-size:30px;line-height:1.1;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
     .stat span{display:block;margin-top:5px;font-size:13.5px;line-height:1.35;color:var(--muted)}
     .stat span span{display:inline;margin:0;font-weight:700;color:var(--ink)}
+
+    /* hero: the list starts here */
+    .peek{position:relative;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 14px 40px rgba(10,40,34,.10)}
+    .pk-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 16px;background:var(--green);color:#fff;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+    .pk-h span{font-weight:700;letter-spacing:0;text-transform:none;font-size:12.5px;color:#bfd9d1}
+    .pk-r{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:10px 16px 11px;border-top:1px solid #edf2f0;text-decoration:none;color:var(--ink)}
+    .pk-r:first-child{border-top:0}
+    .pk-r:hover{background:#f8fbfa}
+    .pk-n{grid-row:1/span 2;font-size:25px;line-height:1;font-weight:900;color:#b9c8c3;font-variant-numeric:tabular-nums}
+    .pk-r:first-child .pk-n{color:var(--gold)}
+    .pk-t{font-size:18px;line-height:1.2;font-weight:900;color:var(--green);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .pk-t small{font-size:12.5px;font-weight:400;color:#5d6b67;margin-left:7px}
+    .pk-a{font-size:21px;line-height:1.2;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums;text-align:right}
+    .pk-a small{font-size:11.5px;font-weight:700;color:#7d8b87;margin-left:3px}
+    .pk-b{grid-column:2/span 2;height:7px;border-radius:4px;background:var(--soft);position:relative;overflow:hidden}
+    .pk-b i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--green)}
+    .pk-more{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:-58px;padding:62px 16px 14px;background:linear-gradient(rgba(255,255,255,0),#fff 52%);font-size:15.5px;font-weight:900;color:var(--green);text-decoration:none}
+    .pk-more i{font-style:normal;display:inline-block}
 
     /* sponsor banner (same block as the homepage) */
     .banner{width:92%;max-width:900px;margin:22px auto;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
@@ -150,24 +171,31 @@
     .tabpro .pr{flex:none;font-size:11px;font-weight:900;letter-spacing:.05em;color:var(--green);background:linear-gradient(135deg,#FFD700,#FFA500);border-radius:5px;padding:2px 7px}
     .tabpro a{font-weight:900;color:var(--green);white-space:nowrap}
 
-    .hdisc{font-size:13px;line-height:1.5;color:#5d6b67;max-width:52em;margin:-10px 0 22px;padding:10px 14px;border-left:3px solid #f0b400;background:#fffaf0;border-radius:0 8px 8px 0}
+    .hdisc{font-size:12.5px;line-height:1.45;color:#5d6b67;margin:0 0 16px;padding:10px 14px;border-left:3px solid #f0b400;background:#fffaf0;border-radius:0 8px 8px 0}
     .hdisc b{color:var(--ink)}
     /* #8 to #50: blurred, unlocked by email */
-    .lockzone{position:relative;border-top:1px solid var(--line);overflow:hidden;min-height:400px;max-height:470px}
+    .lockzone{position:relative;border-top:1px solid var(--line);overflow:hidden;padding:34px 16px 38px;background:#f3f7f5}
     .lockzone[hidden]{display:none}
-    .led.fake{filter:blur(6px);opacity:.8;user-select:none;pointer-events:none}
-    .gate{position:absolute;left:50%;top:44px;transform:translateX(-50%);width:min(540px,calc(100% - 32px));background:#fff;border:2px solid #f0b400;border-radius:16px;padding:24px 24px 20px;text-align:center;box-shadow:0 20px 56px rgba(10,40,34,.26)}
-    .gate .gk{display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#7a5600;background:#fff1c9;border-radius:999px;padding:5px 12px}
-    .gate h3{margin:12px 0 6px;font-size:24px;line-height:1.15;letter-spacing:-.01em}
-    .gate p{margin:0 0 16px;font-size:16px;line-height:1.5;color:#33443f}
-    .gate form{display:flex;gap:8px}
-    .gate input[type=email]{flex:1;min-width:0;height:48px;padding:0 14px;border:2px solid var(--green2);border-radius:10px;font:inherit;font-size:16px;color:var(--ink);background:#fff;outline:0}
-    .gate input[type=email]:focus{border-color:var(--green);box-shadow:0 0 0 4px rgba(127,209,185,.45)}
+    .led.fake{position:absolute;left:0;right:0;top:0;filter:blur(6px);opacity:.75;user-select:none;pointer-events:none}
+    .gate{position:relative;z-index:1;max-width:760px;margin:0 auto;background:var(--green);color:#fff;border:3px solid #FFC400;border-radius:20px;padding:34px 38px 28px;text-align:center;box-shadow:0 0 0 8px rgba(255,196,0,.20),0 30px 70px rgba(10,40,34,.42)}
+    .gate .gk{display:inline-block;font-size:13.5px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:var(--green);background:linear-gradient(135deg,#FFD700,#FFA500);border-radius:999px;padding:7px 16px}
+    .gate h3{margin:16px 0 8px;font-size:clamp(28px,4.4vw,42px);line-height:1.08;letter-spacing:-.02em;color:#fff}
+    .gate h3 em{font-style:normal;color:#FFD34D}
+    .gate p{margin:0 auto 20px;max-width:32em;font-size:18px;line-height:1.5;color:#dcebe6}
+    .gate p b{color:#fff}
+    .gate form{display:flex;gap:10px;max-width:620px;margin:0 auto}
+    .gate input[type=email]{flex:1;min-width:0;height:62px;padding:0 18px;border:3px solid #fff;border-radius:12px;font:inherit;font-size:18.5px;color:var(--ink);background:#fff;outline:0}
+    .gate input[type=email]::placeholder{color:#6b7c78}
+    .gate input[type=email]:focus{border-color:#FFC400;box-shadow:0 0 0 5px rgba(255,196,0,.35)}
     .gate .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-    .gate button{flex:none;height:48px;padding:0 18px;border-radius:10px;border:2px solid #FF8C00;background:linear-gradient(135deg,#FFD700,#FFA500);color:var(--green);font:inherit;font-weight:900;font-size:15.5px;cursor:pointer;white-space:nowrap}
+    .gate button{flex:none;height:62px;padding:0 26px;border-radius:12px;border:3px solid #FF8C00;background:linear-gradient(135deg,#FFD700,#FFA500);color:var(--green);font:inherit;font-weight:900;font-size:18.5px;cursor:pointer;white-space:nowrap;box-shadow:0 8px 22px rgba(255,165,0,.35);transition:transform .15s}
+    .gate button:hover{transform:translateY(-1px)}
     .gate button:disabled{opacity:.7;cursor:default}
-    .gate .gerr{margin:10px 0 0;font-size:14px;color:#b3261e;font-weight:700}
-    .gate .gfine{margin:12px 0 0;font-size:12.5px;color:#6b7c78}
+    .gate .gpts{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:18px 0 0;padding:0;font-size:14.5px;font-weight:700;color:#eef6f3}
+    .gate .gpts li{position:relative;padding-left:22px}
+    .gate .gpts li:before{content:"";position:absolute;left:0;top:6px;width:12px;height:7px;border-left:2.5px solid #FFD34D;border-bottom:2.5px solid #FFD34D;transform:rotate(-45deg)}
+    .gate .gerr{margin:12px 0 0;font-size:15px;color:#FFD34D;font-weight:900}
+    .gate .gfine{margin:14px 0 0;font-size:13px;color:#a9c4bc}
 
     /* PRO */
     .prostrip{display:flex;align-items:center;gap:20px;justify-content:space-between;margin:22px 0 0;padding:20px 24px;border-radius:14px;background:var(--green);color:#fff}
@@ -217,6 +245,8 @@
     .footer a:hover{text-decoration:underline}
 
     @media(max-width:900px){
+      .hero-in{display:flex;flex-direction:column;align-items:stretch}
+      .hl{display:contents}.hl .eyebrow{order:0;align-self:flex-start}.hl h1{order:1}.peek{order:2}.hl .lede{order:3}.hl .by{order:4}.hf{order:5}
       .stats{grid-template-columns:repeat(2,1fr)}
       .stat:nth-child(3){border-left:0}
       .stat:nth-child(n+3){border-top:1px solid var(--line)}
@@ -228,7 +258,10 @@
     }
     @media(max-width:760px){
       body{font-size:16.5px}
-      .hero-in{padding:30px 16px 26px}
+      .hero-in{padding:18px 16px 22px}
+      h1{font-size:29px;margin:8px 0 12px}
+      .lede{font-size:16px;margin:14px 0 4px}
+      .pk-t small{display:none}
       .wrap{padding:0 16px}
       .lede{font-size:18px}
       .stat b{font-size:25px}
@@ -253,14 +286,13 @@
       .cardtop{flex-direction:column;align-items:stretch;gap:12px}
       .find{width:auto}
       .tab{font-size:14.5px;padding:9px 13px}
-      .led.fake tr:nth-child(n+4){display:none}
-      .lockzone{min-height:430px}
-      .gate{top:24px;padding:20px 18px 16px}
-      .gate h3{font-size:21px}
+      .lockzone{padding:22px 10px 26px}
+      .gate{padding:26px 18px 22px;border-radius:18px;box-shadow:0 0 0 6px rgba(255,196,0,.20),0 22px 50px rgba(10,40,34,.42)}
+      .gate p{font-size:16.5px}
       .gate form{flex-direction:column}
-      .gate input[type=email]{flex:none;width:100%}
-      .lockzone{max-height:none}
+      .gate input[type=email]{flex:none;width:100%;text-align:center}
       .gate button{width:100%}
+      .gate .gpts{flex-direction:column;align-items:center;gap:6px}
       #listCard:not(.open) tr.late{display:none}
       #listCard:not(.open) .morebtn{display:block}
       .lock .go{margin-left:0}
@@ -270,6 +302,9 @@
     @media(prefers-reduced-motion:no-preference){
       .trk i{transform-origin:left center;animation:grow .7s cubic-bezier(.2,.7,.3,1) both}
       @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .pk-more i{animation:nudge 1.5s ease-in-out infinite}
+      @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+      .pk-b i{transform-origin:left center;animation:grow .7s cubic-bezier(.2,.7,.3,1) both}
     }
   </style>
 </head>
@@ -279,20 +314,23 @@
 
   <div class="hero">
     <div class="hero-in">
-      <div class="eyebrow"><i></i>Free list &middot; Updated <span data-k="asof">Dec 26, 2026</span></div>
-      <h1>The 50 best performing high income ETFs heading into <em>2027</em></h1>
-      <p class="lede">I ranked every high income ETF in our database by what it has actually returned since the day it started trading: price change plus every distribution. These are the 50 at the top, grouped so you can look through them your way. It's a scoreboard, not a buy list.</p>
-      <p class="by">By <b>Benjie</b> &middot; TopDividendETFs.com</p>
-      <p class="hdisc"><b>Disclaimer:</b> This list is for education and entertainment only. It is not financial advice or a recommendation to buy or sell any fund. Past performance does not guarantee future results, and data may be delayed or inaccurate. Do your own research.</p>
-      <div class="btns">
-        <a class="btn dark" href="#list">See the list</a>
-        <a class="btn pro" href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_hero">Go PRO! 🏆</a>
+      <div class="hl">
+        <div class="eyebrow"><i></i>Free list &middot; Updated <span data-k="asof">Dec 26, 2026</span></div>
+        <h1>The 50 best performing high income ETFs heading into <em>2027</em></h1>
+        <p class="lede">Every high income ETF in our database, ranked by what it has actually returned since the day it started trading: price change plus every distribution. It's a scoreboard, not a buy list.</p>
+        <p class="by">By <b>Benjie</b> &middot; TopDividendETFs.com</p>
       </div>
-      <div class="stats">
-        <div class="stat"><b data-k="total">198</b><span>income ETFs in the database</span></div>
-        <div class="stat"><b data-k="pool">67</b><span>made it through every screen</span></div>
-        <div class="stat"><b data-k="nNodecay">24</b><span>of the 50 show no price decay</span></div>
-        <div class="stat"><b data-k="vooAnn">14.4%</b><span>a year for $VOO since 2010, for reference</span></div>
+      <div class="peek" id="peek">
+        <div class="pk-h">The list starts here <span>return per year since launch</span></div>
+        <div id="peekRows"><a class="pk-r" href="#list"><span class="pk-n">1</span><span class="pk-t">$AMDW<small>Roundhill AMD WeeklyPay ETF</small></span><span class="pk-a">127%<small>a year</small></span><span class="pk-b"><i style="width:100.0%"></i></span></a><a class="pk-r" href="#list"><span class="pk-n">2</span><span class="pk-t">$PLTY<small>YieldMax PLTR Option Income Strategy ETF</small></span><span class="pk-a">65.0%<small>a year</small></span><span class="pk-b"><i style="width:100.0%"></i></span></a><a class="pk-r" href="#list"><span class="pk-n">3</span><span class="pk-t">$CHPY<small>YieldMax Semiconductor Portfolio Option Income ETF</small></span><span class="pk-a">55.9%<small>a year</small></span><span class="pk-b"><i style="width:85.9%"></i></span></a><a class="pk-r" href="#list"><span class="pk-n">4</span><span class="pk-t">$AMDY<small>YieldMax AMD Option Income Strategy ETF</small></span><span class="pk-a">38.7%<small>a year</small></span><span class="pk-b"><i style="width:59.6%"></i></span></a><a class="pk-r" href="#list"><span class="pk-n">5</span><span class="pk-t">$GOOW<small>Roundhill GOOGL WeeklyPay ETF</small></span><span class="pk-a">35.4%<small>a year</small></span><span class="pk-b"><i style="width:54.4%"></i></span></a></div>
+        <a class="pk-more" href="#list">Keep scrolling for the rest <i>&darr;</i></a>
+      </div>
+      <div class="hf">
+        <p class="hdisc"><b>Disclaimer:</b> This list is for education and entertainment only. It is not financial advice or a recommendation to buy or sell any fund. Past performance does not guarantee future results, and data may be delayed or inaccurate. Do your own research.</p>
+        <div class="btns">
+          <a class="btn dark" href="#list">See the list &darr;</a>
+          <a class="btn pro" href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_hero">Go PRO! 🏆</a>
+        </div>
       </div>
     </div>
   </div>
@@ -329,10 +367,12 @@
         <p id="empty" hidden>No fund in this view matches that search.</p>
         <button id="moreBtn" class="morebtn" type="button">Show all 50</button>
         <div class="lockzone" id="lockzone">
-          <table class="led fake" aria-hidden="true"><tbody><tr><td class="rk">8</td><td class="fund"><a>$ETFA</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:47.7%"></i></div><b>31.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+30%</td><td class="num"><span class="lbl">Yield</span>12.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">9</td><td class="fund"><a>$ETFB</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:46.0%"></i></div><b>29.9%</b></div></td><td class="num"><span class="lbl">Total return</span>+33%</td><td class="num"><span class="lbl">Yield</span>13.3%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">10</td><td class="fund"><a>$ETFC</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:44.3%"></i></div><b>28.8%</b></div></td><td class="num"><span class="lbl">Total return</span>+36%</td><td class="num"><span class="lbl">Yield</span>14.6%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.2 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">11</td><td class="fund"><a>$ETFD</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:42.6%"></i></div><b>27.7%</b></div></td><td class="num"><span class="lbl">Total return</span>+39%</td><td class="num"><span class="lbl">Yield</span>15.9%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.3 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">12</td><td class="fund"><a>$ETFE</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:40.9%"></i></div><b>26.6%</b></div></td><td class="num"><span class="lbl">Total return</span>+42%</td><td class="num"><span class="lbl">Yield</span>17.2%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.4 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">13</td><td class="fund"><a>$ETFF</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:39.2%"></i></div><b>25.5%</b></div></td><td class="num"><span class="lbl">Total return</span>+45%</td><td class="num"><span class="lbl">Yield</span>18.5%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.5 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">14</td><td class="fund"><a>$ETFG</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:37.5%"></i></div><b>24.4%</b></div></td><td class="num"><span class="lbl">Total return</span>+48%</td><td class="num"><span class="lbl">Yield</span>19.8%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.6 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">15</td><td class="fund"><a>$ETFH</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:35.8%"></i></div><b>23.3%</b></div></td><td class="num"><span class="lbl">Total return</span>+51%</td><td class="num"><span class="lbl">Yield</span>21.1%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.7 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">16</td><td class="fund"><a>$ETFI</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:34.1%"></i></div><b>22.2%</b></div></td><td class="num"><span class="lbl">Total return</span>+54%</td><td class="num"><span class="lbl">Yield</span>22.4%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.8 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">17</td><td class="fund"><a>$ETFJ</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:32.4%"></i></div><b>21.1%</b></div></td><td class="num"><span class="lbl">Total return</span>+57%</td><td class="num"><span class="lbl">Yield</span>23.7%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">18</td><td class="fund"><a>$ETFK</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:30.7%"></i></div><b>20.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+60%</td><td class="num"><span class="lbl">Yield</span>25.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr></tbody></table>
-          <div class="gate" id="gate"><div class="gk">🔒 #8 to #50 are locked</div><h3>Get the full top 50, free</h3><p>Enter your email and I'll send you the link to the complete list, including the 43 names hidden here.</p>
-            <form id="gateForm" novalidate><input type="email" id="gateEmail" placeholder="Your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send me the full list</button></form>
-            <p class="gerr" id="gateErr" hidden></p><p class="gfine">Free. You'll also get my dividend ETF emails. Unsubscribe anytime.</p></div>
+          <table class="led fake" aria-hidden="true"><tbody><tr><td class="rk">8</td><td class="fund"><a>$ETFA</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:47.7%"></i></div><b>31.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+30%</td><td class="num"><span class="lbl">Yield</span>12.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">9</td><td class="fund"><a>$ETFB</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:46.0%"></i></div><b>29.9%</b></div></td><td class="num"><span class="lbl">Total return</span>+33%</td><td class="num"><span class="lbl">Yield</span>13.3%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">10</td><td class="fund"><a>$ETFC</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:44.3%"></i></div><b>28.8%</b></div></td><td class="num"><span class="lbl">Total return</span>+36%</td><td class="num"><span class="lbl">Yield</span>14.6%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.2 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">11</td><td class="fund"><a>$ETFD</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:42.6%"></i></div><b>27.7%</b></div></td><td class="num"><span class="lbl">Total return</span>+39%</td><td class="num"><span class="lbl">Yield</span>15.9%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.3 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">12</td><td class="fund"><a>$ETFE</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:40.9%"></i></div><b>26.6%</b></div></td><td class="num"><span class="lbl">Total return</span>+42%</td><td class="num"><span class="lbl">Yield</span>17.2%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.4 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">13</td><td class="fund"><a>$ETFF</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:39.2%"></i></div><b>25.5%</b></div></td><td class="num"><span class="lbl">Total return</span>+45%</td><td class="num"><span class="lbl">Yield</span>18.5%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.5 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">14</td><td class="fund"><a>$ETFG</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:37.5%"></i></div><b>24.4%</b></div></td><td class="num"><span class="lbl">Total return</span>+48%</td><td class="num"><span class="lbl">Yield</span>19.8%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.6 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">15</td><td class="fund"><a>$ETFH</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:35.8%"></i></div><b>23.3%</b></div></td><td class="num"><span class="lbl">Total return</span>+51%</td><td class="num"><span class="lbl">Yield</span>21.1%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.7 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">16</td><td class="fund"><a>$ETFI</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:34.1%"></i></div><b>22.2%</b></div></td><td class="num"><span class="lbl">Total return</span>+54%</td><td class="num"><span class="lbl">Yield</span>22.4%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.8 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">17</td><td class="fund"><a>$ETFJ</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:32.4%"></i></div><b>21.1%</b></div></td><td class="num"><span class="lbl">Total return</span>+57%</td><td class="num"><span class="lbl">Yield</span>23.7%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">18</td><td class="fund"><a>$ETFK</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:30.7%"></i></div><b>20.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+60%</td><td class="num"><span class="lbl">Yield</span>25.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">19</td><td class="fund"><a>$ETFL</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:29.1%"></i></div><b>18.9%</b></div></td><td class="num"><span class="lbl">Total return</span>+63%</td><td class="num"><span class="lbl">Yield</span>26.3%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.2 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">20</td><td class="fund"><a>$ETFM</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:27.4%"></i></div><b>17.8%</b></div></td><td class="num"><span class="lbl">Total return</span>+66%</td><td class="num"><span class="lbl">Yield</span>27.6%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.3 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">21</td><td class="fund"><a>$ETFN</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:25.7%"></i></div><b>16.7%</b></div></td><td class="num"><span class="lbl">Total return</span>+69%</td><td class="num"><span class="lbl">Yield</span>28.9%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.4 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr></tbody></table>
+          <div class="gate" id="gate"><div class="gk">🔒 #8 to #50 are locked</div><h3>Unlock the other <em>43 names</em>, free</h3><p>You've seen the top 7. Enter your email and I'll send you the link to <b>the complete top 50</b>.</p>
+            <form id="gateForm" novalidate><input type="email" id="gateEmail" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Unlock all 50 →</button></form>
+            <p class="gerr" id="gateErr" hidden></p>
+            <ul class="gpts"><li>All 50 names, ranked</li><li>Yield, total return and price decay for each</li><li>100% free</li></ul>
+            <p class="gfine">You'll also get my dividend ETF emails. Unsubscribe anytime.</p></div>
         </div>
         <a class="lock" href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_lock"><span>🔒 <b>+<span data-k="more">148</span> more income ETFs</b> in the PRO database, with grades, tax treatment and a Payout Stability Score for each</span><span class="go">Unlock in PRO →</span></a>
         <div class="tabpro"><span class="pr">PRO</span><span id="tabPro">Want every fund in the database, not just the top 50? PRO has all of them, with grades, tax treatment and stability scores.</span> <a href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_tab">Go PRO →</a></div>
@@ -348,6 +388,12 @@
     <section>
       <h2>How the list is built</h2>
       <p class="sub">Four rules, applied to every fund the same way. No opinions, no picks, just the numbers.</p>
+      <div class="stats">
+        <div class="stat"><b data-k="total">198</b><span>income ETFs in the database</span></div>
+        <div class="stat"><b data-k="pool">67</b><span>made it through every screen</span></div>
+        <div class="stat"><b data-k="nNodecay">24</b><span>of the 50 show no price decay</span></div>
+        <div class="stat"><b data-k="vooAnn">14.4%</b><span>a year for $VOO since 2010, for reference</span></div>
+      </div>
       <div class="rules">
         <div class="rule"><b>High income only</b><span>The fund has to yield 8% or more right now. Lower yielding dividend growth funds are a different conversation.</span></div>
         <div class="rule"><b>At least a year of trading</b><span>Anything newer is left out. Funds under 2 years old are tagged, because short track records can swing a lot.</span></div>
@@ -504,6 +550,13 @@
       '<td class="since"><span class="lbl">Trading since</span>' + MON[r.inc.getMonth()] + ' ' + r.inc.getFullYear() + ' <small>' + r.y.toFixed(1) + ' yrs</small></td>' +
       '<td class="dc"><span class="lbl">Price decay</span><span class="' + (r.decay === 'NO' ? 'no">No' : 'yes">Yes') + '</span></td></tr>';
   }
+  /* the hero's peek at the top of the list */
+  function peekHtml(d) {
+    return d.top.slice(0, 5).map(function (r) {
+      var w = Math.max(3, Math.min(100, r.a / d.max * 100));
+      return '<a class="pk-r" href="#list"><span class="pk-n">' + r.rank + '</span><span class="pk-t">$' + esc(r.s) + '<small>' + esc(r.n) + '</small></span><span class="pk-a">' + pct(r.a) + '<small>a year</small></span><span class="pk-b"><i style="width:' + w.toFixed(1) + '%"></i></span></a>';
+    }).join('');
+  }
   function stats(d, now) {
     var top = d.top, voo = d.voo, n = function (g) { return top.filter(function (r) { return r.g.indexOf(g) > -1; }).length; };
     var old = top.slice().sort(function (x, y) { return y.y - x.y; })[0], prov = {}, dt = new Date(now);
@@ -515,7 +568,7 @@
       beat: top.filter(function (r) { return r.a > voo.a; }).length, monthly: top.filter(function (r) { return r.freq === 'Monthly'; }).length, weekly: top.filter(function (r) { return r.freq === 'Weekly'; }).length,
       provs: Object.keys(prov).length, oldYrs: old.y.toFixed(1), oldSym: '$' + old.s, oldTr: Math.round(old.tr) + '%', young: top.filter(function (r) { return r.y < 2; }).length };
   }
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { build: build, rowHtml: rowHtml, stats: stats, LOCK_FROM: LOCK_FROM }; return; }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { build: build, rowHtml: rowHtml, peekHtml: peekHtml, stats: stats, LOCK_FROM: LOCK_FROM }; return; }
 
   /* ---------- page ---------- */
   var tb = document.querySelector('#top50 tbody'), wrap = document.getElementById('listCard');
@@ -576,10 +629,10 @@
       .catch(function () { return fetch(FORM, { method: 'POST', body: fd, mode: 'no-cors' }).then(function () { return { success: true }; }); })
       .then(function (res) {
         if (!(res && res.success)) throw new Error('failed');
-        document.getElementById('gate').innerHTML = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your link is on the way</h3><p>I just emailed you. <b>Confirm your email if it asks</b>, and the link to the full top 50 lands right after.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
+        document.getElementById('gate').innerHTML = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your link is <em>on the way</em></h3><p>I just emailed you. <b>Confirm your email if it asks</b>, and the link to the full top 50 lands right after.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
         try { gtag('event', 'generate_lead', { form: 'list_2027_unlock', page_path: '/2027' }); } catch (x) {}
       })
-      .catch(function () { btn.disabled = false; btn.textContent = 'Send me the full list'; err.textContent = 'Something went wrong. Please try again.'; err.hidden = false; });
+      .catch(function () { btn.disabled = false; btn.textContent = 'Unlock all 50 \u2192'; err.textContent = 'Something went wrong. Please try again.'; err.hidden = false; });
   });
 
   /* refresh from the live database so the list stays current through 2027; the built-in table stays if this fails */
@@ -592,6 +645,7 @@
     var now = Date.now(), d = build(res[0], stab, now);
     if (d.top.length < TOP || !d.voo) return;
     tb.innerHTML = d.top.filter(function (r) { return FULL || r.rank < LOCK_FROM; }).map(function (r) { return rowHtml(r, d.max, d.voo.a); }).join('');
+    var pk = document.getElementById('peekRows'); if (pk) pk.innerHTML = peekHtml(d);
     var s = stats(d, now); Object.keys(s).forEach(function (k) { setK(k, s[k]); });
     apply();
   }).catch(function () {});
