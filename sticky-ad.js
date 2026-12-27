@@ -1,3 +1,5 @@
+/* Sponsor banner image: serve it from this site instead of raw.githubusercontent.com (which some browsers, Safari included, fail to load). */
+(function(){var N='/images/ovl-large-cap-equity-etf.png',R=/raw\.githubusercontent\.com\/benjiesiegel1414\/topdividendetfs-site\/main\/OVL(%20| )new(%20| )display/i;function fix(){try{[].forEach.call(document.querySelectorAll('img'),function(im){if(R.test(im.getAttribute('src')||''))im.src=N;});}catch(e){}}fix();document.addEventListener('DOMContentLoaded',fix);})();
 /* TopDividendETFs.com sticky sponsor ad (OVL / Overlay Shares)
    A floating ad on a soft fade. It rises while the reader is between the in-page
    top and bottom OVL banners and tucks away whenever one of those is on screen. Closable with the X; stays closed for the
@@ -7,7 +9,7 @@
   var KEY = 'tdeStickyClosed';
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
 
-  var IMG = 'https://raw.githubusercontent.com/benjiesiegel1414/topdividendetfs-site/main/OVL%20new%20display%20ad%202.png';
+  var IMG = '/images/ovl-large-cap-equity-etf.png';
   var URL = 'https://lsfunds.com/etfs/ovl';
   var PROSPECTUS = 'https://lsfunds.com/hubfs/Regulatory/Prospectus.pdf?hsLang=en';
   var SHOW_AFTER = 350; // px scrolled before the ad rises
@@ -51,7 +53,7 @@
     // page (top banner visible), shown while scrolling the middle, hidden again
     // when the bottom banner comes into view.
     var inPage = [].filter.call(document.querySelectorAll('img'), function (im) {
-      return /OVL(%20| )new(%20| )display/i.test(im.getAttribute('src') || '') && !bar.contains(im);
+      return /OVL(%20| )new(%20| )display|ovl-large-cap-equity-etf/i.test(im.getAttribute('src') || '') && !bar.contains(im);
     });
     var visible = 0, closed = false, viewed = false;
     function update() {

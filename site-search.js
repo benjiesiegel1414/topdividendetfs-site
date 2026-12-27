@@ -214,3 +214,5 @@ header.tde-head{line-height:1.2}
 })();
 /* article side rails (outline, related reading) on blog posts */
 (function(){try{var s=document.createElement('script');s.src='/article-rails.js';s.defer=true;document.head.appendChild(s);}catch(e){}})();
+/* Sponsor banner image: serve it from this site instead of raw.githubusercontent.com (which some browsers, Safari included, fail to load). */
+(function(){var N='/images/ovl-large-cap-equity-etf.png',R=/raw\.githubusercontent\.com\/benjiesiegel1414\/topdividendetfs-site\/main\/OVL(%20| )new(%20| )display/i;function fix(){try{[].forEach.call(document.querySelectorAll('img'),function(im){if(R.test(im.getAttribute('src')||''))im.src=N;});}catch(e){}}fix();document.addEventListener('DOMContentLoaded',fix);})();
