@@ -293,7 +293,7 @@ const amt = v => { let t = v.toFixed(4).replace(/0+$/, ""); const d = (t.split("
 const possessive = n => n + (/s$/i.test(n) ? "'" : "'s");
 
 const BANNER = `<div class="banner">
-        <a href="https://lsfunds.com/etfs/ovl" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/benjiesiegel1414/topdividendetfs-site/main/OVL%20new%20display%20ad%202.png" alt="OVL ETF by Liquid Strategies" loading="lazy" width="3034" height="375"></a>
+        <a href="https://lsfunds.com/etfs/ovl" target="_blank" rel="noopener noreferrer"><img src="https://topdividendetfs.com/images/ovl-large-cap-equity-etf.png" alt="OVL ETF by Liquid Strategies" loading="lazy" width="3034" height="375"></a>
         <small style="color:#666;font-size:.78em;font-weight:600">Sponsored By</small>
         <small style="color:#666;font-size:.78em;text-align:center;overflow-wrap:anywhere">Read carefully before investing. Prospectus: <a href="https://lsfunds.com/hubfs/Regulatory/Prospectus.pdf?hsLang=en" target="_blank" rel="noopener noreferrer" style="color:#666">https://lsfunds.com/hubfs/Regulatory/Prospectus.pdf?hsLang=en</a></small>
     </div>`;
