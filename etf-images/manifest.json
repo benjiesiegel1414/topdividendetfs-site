@@ -212,6 +212,9 @@
   "WTPI": "WisdomTree Equity Premium Income Fund",
   "RSPA": "Invesco S&P 500 Equal Weight Income Advantage ETF",
   "PBP": "Invesco S&P 500 BuyWrite ETF",
-  "EFAV": "iShares MSCI EAFE Min Vol Factor ETF"
+  "EFAV": "iShares MSCI EAFE Min Vol Factor ETF",
+  "CRCO": "YieldMax CRCL Option Income Strategy ETF",
+  "CVNY": "YieldMax CVNA Option Income Strategy ETF",
+  "YSPC": "YieldMax SPCX Option Income Strategy ETF"
  }
 }
