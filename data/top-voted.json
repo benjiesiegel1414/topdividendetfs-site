@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-28T15:37:24.854Z",
-  "total_tracked": 182,
+  "updated": "2026-12-29T01:29:46.144Z",
+  "total_tracked": 185,
   "top": [
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 11,
+      "votes": 12,
       "yield": "8.5%"
+    },
+    {
+      "symbol": "DIVB",
+      "name": "iShares Core Dividend ETF",
+      "votes": 7,
+      "yield": "2.1%"
     },
     {
       "symbol": "XLEI",
@@ -15,22 +21,34 @@
       "yield": "21.4%"
     },
     {
-      "symbol": "DIVB",
-      "name": "iShares Core Dividend ETF",
-      "votes": 4,
-      "yield": "2.1%"
-    },
-    {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 3,
+      "votes": 4,
       "yield": "40.3%"
     },
     {
       "symbol": "HDV",
       "name": "iShares Core High Dividend ETF",
-      "votes": 3,
+      "votes": 4,
       "yield": "3.1%"
+    },
+    {
+      "symbol": "QQQI",
+      "name": "NEOS Nasdaq 100 High Income ETF",
+      "votes": 4,
+      "yield": "14.2%"
+    },
+    {
+      "symbol": "TMGN",
+      "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
+      "votes": 4,
+      "yield": "22%"
+    },
+    {
+      "symbol": "PLTY",
+      "name": "YieldMax PLTR Option Income Strategy ETF",
+      "votes": 3,
+      "yield": "101%"
     },
     {
       "symbol": "QVAL",
@@ -43,24 +61,6 @@
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 2,
       "yield": "94.3%"
-    },
-    {
-      "symbol": "AMYY",
-      "name": "GraniteShares YieldBOOST AMD ETF",
-      "votes": 2,
-      "yield": "71%"
-    },
-    {
-      "symbol": "OVL",
-      "name": "Overlay Shares Large Cap Equity ETF",
-      "votes": 2,
-      "yield": "10.5%"
-    },
-    {
-      "symbol": "PLTY",
-      "name": "YieldMax PLTR Option Income Strategy ETF",
-      "votes": 2,
-      "yield": "101%"
     }
   ]
 }
