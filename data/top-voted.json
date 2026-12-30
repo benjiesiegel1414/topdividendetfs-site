@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:59:00.117Z",
+  "updated": "2026-12-30T13:41:03.158Z",
   "total_tracked": 187,
   "top": [
     {
@@ -7,6 +7,12 @@
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
       "votes": 12,
       "yield": "8.5%"
+    },
+    {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 7,
+      "yield": "95.3%"
     },
     {
       "symbol": "CHPY",
@@ -19,12 +25,6 @@
       "name": "iShares Core Dividend ETF",
       "votes": 7,
       "yield": "2.1%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 6,
-      "yield": "95.3%"
     },
     {
       "symbol": "TMGN",
