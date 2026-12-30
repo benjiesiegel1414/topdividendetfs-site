@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30T13:41:03.158Z",
+  "updated": "2026-12-30T23:16:16.747Z",
   "total_tracked": 187,
   "top": [
+    {
+      "symbol": "HAKY",
+      "name": "Amplify HACK Cybersecurity Covered Call ETF",
+      "votes": 15,
+      "yield": "14%"
+    },
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
@@ -11,14 +17,14 @@
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 7,
-      "yield": "95.3%"
+      "votes": 8,
+      "yield": "97.0%"
     },
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
       "votes": 7,
-      "yield": "40.9%"
+      "yield": "40.2%"
     },
     {
       "symbol": "DIVB",
@@ -30,7 +36,7 @@
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 5,
-      "yield": "22%"
+      "yield": "21%"
     },
     {
       "symbol": "XLEI",
@@ -54,13 +60,7 @@
       "symbol": "PLTY",
       "name": "YieldMax PLTR Option Income Strategy ETF",
       "votes": 4,
-      "yield": "101%"
-    },
-    {
-      "symbol": "QQQI",
-      "name": "NEOS Nasdaq 100 High Income ETF",
-      "votes": 4,
-      "yield": "14.2%"
+      "yield": "66%"
     }
   ]
 }
