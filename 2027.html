@@ -642,7 +642,8 @@
       .catch(function () { return fetch(FORM, { method: 'POST', body: fd, mode: 'no-cors' }).then(function () { return { success: true }; }); })
       .then(function (res) {
         if (!(res && res.success)) throw new Error('failed');
-        document.getElementById('gate').classList.add('done'); document.getElementById('gate').innerHTML = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your link is <em>on the way</em></h3><p>I just emailed you. <b>Confirm your email if it asks</b>, and the link to the full top 50 lands right after.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
+        document.getElementById('gate').classList.add('done'); document.getElementById('gate').innerHTML = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your list is <em>in your inbox</em></h3><p>I just emailed you the link to <b>the complete top 50</b>. It usually lands within a minute.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
+        document.getElementById('gate').scrollIntoView({ block: 'start' });
         try { gtag('event', 'generate_lead', { form: 'list_2027_unlock', page_path: '/2027' }); } catch (x) {}
       })
       .catch(function () { btn.disabled = false; btn.textContent = 'Send me the list \u2192'; err.textContent = 'Something went wrong. Please try again.'; err.hidden = false; });
