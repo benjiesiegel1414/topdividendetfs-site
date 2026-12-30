@@ -5,7 +5,8 @@ import fs from 'fs';
 import path from 'path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const SKIP_DIRS = new Set(['.git', 'node_modules', '.github', 'etf-images', 'images', 'topdividendetfs.com']);
-const SKIP_FILES = new Set(['x-queue.html']);
+// 2027.html is the ad landing page: no search header, so the email box is the only thing to click.
+const SKIP_FILES = new Set(['x-queue.html', '2027.html']);
 const TAG = '<script src="/site-search.js"></script>';
 let added = 0;
 function walk(dir) {
