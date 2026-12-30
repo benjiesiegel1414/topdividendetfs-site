@@ -45,8 +45,9 @@
     .hero{background:#fff;border-bottom:1px solid var(--line)}
     .hero-in{max-width:1080px;margin:0 auto;padding:30px 20px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:40px;align-items:start}
     .hl{grid-column:1;min-width:0}
-    .hf{grid-column:1;min-width:0}
-    .peek{grid-column:2;grid-row:1/span 2;align-self:center}
+    .hf,.hd{grid-column:1;min-width:0}
+    .hd .hdisc{margin:14px 0 0}
+    .peek{grid-column:2;grid-row:1/span 3;align-self:center}
     .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;color:var(--green2)}
     .eyebrow i{width:8px;height:8px;border-radius:50%;background:#18a878;box-shadow:0 0 0 4px rgba(24,168,120,.16)}
     h1{font-size:clamp(30px,4.1vw,46px);line-height:1.06;letter-spacing:-.025em;font-weight:900;margin:12px 0 12px;color:var(--green)}
@@ -200,6 +201,51 @@
     .gate .gerr{margin:12px 0 0;font-size:15px;color:#FFD34D;font-weight:900}
     .gate .gfine{margin:14px auto 0;font-size:13px;color:#a9c4bc}
 
+    .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+    .tease{max-width:620px;margin:0 auto 18px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.06);overflow:hidden}
+    .tease .tzh{font-size:12.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#FFD34D;padding:11px 14px 9px;border-bottom:1px solid rgba(255,255,255,.14)}
+    .tease ul{list-style:none;margin:0;padding:6px 18px 8px;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;text-align:left}
+    .tease li{display:flex;align-items:center;gap:12px;padding:8px 0;font-size:15.5px;line-height:1.3;color:#dcebe6}
+    .tease li b{flex:none;min-width:38px;text-align:right;font-size:30px;line-height:1;font-weight:900;color:#FFD34D;font-variant-numeric:tabular-nums}
+    .tease li strong{color:#fff}
+    .gate p.why{font-size:16.5px;margin-bottom:18px}
+    /* hero email box */
+    .heroform{border:3px solid #FFC400;border-radius:16px;background:var(--green);color:#fff;padding:18px 20px 16px;box-shadow:0 0 0 5px rgba(255,196,0,.2),0 14px 34px rgba(10,40,34,.22)}
+    .heroform .hft{margin:0 0 12px;font-size:16px;line-height:1.4;color:#dcebe6}
+    .heroform .hft b{display:block;font-size:clamp(23px,2.5vw,28px);line-height:1.15;letter-spacing:-.01em;color:#fff}
+    .heroform .hft em{font-style:normal;color:#FFD34D}
+    .heroform .hff{margin:10px 0 0;font-size:12.5px;line-height:1.4;color:#a9c4bc}
+    .heroform .lf,.xp .lf{display:flex;gap:9px}
+    .heroform input[type=email],.xp input[type=email],.ebar input[type=email]{flex:1;min-width:0;height:54px;padding:0 15px;border:2px solid #fff;border-radius:11px;font:inherit;font-size:17px;color:var(--ink);background:#fff;outline:0}
+    .heroform input[type=email]:focus,.xp input[type=email]:focus,.ebar input[type=email]:focus{border-color:#FFC400;box-shadow:0 0 0 4px rgba(255,196,0,.4)}
+    .heroform button[type=submit],.xp button[type=submit],.ebar button[type=submit]{flex:none;height:54px;padding:0 19px;border-radius:11px;border:2px solid #FF8C00;background:linear-gradient(135deg,#FFD700,#FFA500);color:var(--green);font:inherit;font-weight:900;font-size:16.5px;cursor:pointer;white-space:nowrap}
+    .lf button:disabled{opacity:.7;cursor:default}
+    .heroform .gerr,.xp .gerr{margin:9px 0 0;font-size:14.5px;font-weight:900;color:#FFD34D}
+    /* slim bar */
+    .ebar{position:fixed;left:0;right:0;bottom:0;z-index:900;background:var(--green);color:#fff;border-top:3px solid #FFC400;box-shadow:0 -8px 30px rgba(10,40,34,.3);transform:translateY(110%);visibility:hidden;transition:transform .28s ease-out,visibility 0s .28s;padding:9px 52px calc(9px + env(safe-area-inset-bottom)) 16px}
+    .ebar.show{transform:none;visibility:visible;transition:transform .28s ease-out}
+    .ebar-in{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:18px}
+    .ebar p{margin:0;font-size:17px;line-height:1.25;font-weight:900;white-space:nowrap}
+    .ebar p em{font-style:normal;color:#FFD34D}
+    .ebar .lf{flex:1;display:flex;gap:8px;min-width:0}
+    .ebar input[type=email]{height:44px;font-size:16px}
+    .ebar button[type=submit]{height:44px;font-size:15.5px;padding:0 16px}
+    .ebar .gerr{position:absolute;left:16px;bottom:100%;margin:0 0 8px;padding:7px 12px;border-radius:8px;background:#7a2d12;color:#fff;font-size:14px;font-weight:700}
+    .ebar .x,.xp .x{position:absolute;border:0;background:transparent;color:#cfe2dc;font:inherit;font-size:27px;line-height:1;width:44px;height:44px;cursor:pointer}
+    .ebar .x{right:4px;top:50%;transform:translateY(-50%)}
+    body.has-ebar .footer{padding-bottom:110px}
+    /* leaving pop-up */
+    .xp{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(8,26,22,.72)}
+    .xp.open{display:flex}
+    .xp-c{position:relative;width:100%;max-width:560px;max-height:calc(100vh - 36px);overflow:auto;background:var(--green);color:#fff;border:3px solid #FFC400;border-radius:20px;padding:34px 34px 26px;text-align:center;box-shadow:0 0 60px 10px rgba(255,196,0,.35)}
+    .xp .x{right:6px;top:6px}
+    .xp h3{margin:0 0 8px;font-size:clamp(26px,5vw,35px);line-height:1.1;letter-spacing:-.02em;color:#fff}
+    .xp h3 em{font-style:normal;color:#FFD34D}
+    .xp p{margin:0 0 18px;font-size:17px;line-height:1.5;color:#dcebe6}
+    .xp p b{color:#fff}
+    .xp .no{display:inline;margin-top:14px;padding:6px;border:0;background:none;color:#a9c4bc;font:inherit;font-size:14px;font-weight:400;text-decoration:underline;cursor:pointer}
+    .xp .hff{margin:12px 0 0;font-size:12.5px;color:#a9c4bc}
+
     /* PRO */
     .prostrip{display:flex;align-items:center;gap:20px;justify-content:space-between;margin:22px 0 0;padding:20px 24px;border-radius:14px;background:var(--green);color:#fff}
     .prostrip p{margin:0;font-size:16.5px;line-height:1.5;color:#dcebe6}
@@ -249,7 +295,7 @@
 
     @media(max-width:900px){
       .hero-in{display:flex;flex-direction:column;align-items:stretch}
-      .hl{display:contents}.hl .eyebrow{order:0;align-self:flex-start}.hl h1{order:1}.peek{order:2}.hl .lede{order:3}.hl .by{order:4}.hf{order:5}
+      .hl{display:contents}.hl .eyebrow{order:0;align-self:flex-start}.hl h1{order:1}.hf{order:2}.peek{order:3;margin-top:18px}.hl .lede{order:4}.hl .by{order:5}.hd{order:6}
       .stats{grid-template-columns:repeat(2,1fr)}
       .stat:nth-child(3){border-left:0}
       .stat:nth-child(n+3){border-top:1px solid var(--line)}
@@ -296,6 +342,19 @@
       .gate input[type=email]{flex:none;width:100%;text-align:center}
       .gate button{width:100%}
       .gate .gpts{flex-direction:column;align-items:center;gap:6px}
+      .gate:not(.done){display:flex;flex-direction:column;align-items:center}
+      .gate:not(.done) form{order:1;width:100%}.gate .gerr{order:2}.gate:not(.done) .tease{order:3;width:100%;margin:18px 0 14px}.gate p.why{order:4;margin-bottom:0}.gate .gpts{order:5}.gate:not(.done) .gfine{order:6}
+      .tease ul{grid-template-columns:1fr;padding:4px 14px 6px}
+      .tease li{padding:6px 0}
+      .heroform{padding:16px 15px 14px}
+      .heroform .lf,.xp .lf{flex-direction:column}
+      .heroform input[type=email],.xp input[type=email]{flex:none;width:100%;text-align:center}
+      .heroform button[type=submit],.xp button[type=submit]{width:100%}
+      .xp-c{padding:52px 18px 20px}
+      .ebar{padding:8px 44px calc(8px + env(safe-area-inset-bottom)) 12px}
+      .ebar-in{flex-direction:column;align-items:stretch;gap:6px}
+      .ebar p{font-size:15px}
+      .ebar button[type=submit]{padding:0 13px;font-size:15px}
       #listCard:not(.open) tr.late{display:none}
       #listCard:not(.open) .morebtn{display:block}
       .lock .go{margin-left:0}
@@ -303,12 +362,13 @@
       .more{grid-template-columns:1fr}
     }
     #gate{scroll-margin-top:118px}
+    @media(prefers-reduced-motion:reduce){.ebar,.ebar.show{transition:none}}
     @media(prefers-reduced-motion:no-preference){
       .gate:not(.done){animation:gateGlow 1.5s ease-in-out infinite}
       @keyframes gateGlow{0%,100%{border-color:#FFC400;box-shadow:0 0 0 5px rgba(255,196,0,.18),0 0 18px 2px rgba(255,196,0,.35),0 30px 70px rgba(10,40,34,.42)}50%{border-color:#FFF0B0;box-shadow:0 0 0 15px rgba(255,196,0,.42),0 0 80px 26px rgba(255,190,0,.85),0 30px 70px rgba(10,40,34,.42)}}
       .gate:not(.done) .gfree{animation:freePulse 1.5s ease-in-out infinite}
       @keyframes freePulse{0%,100%{transform:scale(1);text-shadow:0 0 18px rgba(255,211,77,.3)}50%{transform:scale(1.045);text-shadow:0 0 48px rgba(255,211,77,.95)}}
-      .gate:not(.done) button{animation:btnGlow 1.5s ease-in-out infinite}
+      .gate:not(.done) button,.heroform button[type=submit]{animation:btnGlow 1.5s ease-in-out infinite}
       @keyframes btnGlow{0%,100%{box-shadow:0 8px 22px rgba(255,165,0,.35)}50%{box-shadow:0 0 0 6px rgba(255,215,0,.4),0 8px 34px rgba(255,165,0,.9)}}
       .trk i{transform-origin:left center;animation:grow .7s cubic-bezier(.2,.7,.3,1) both}
       @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -336,12 +396,14 @@
         <a class="pk-more" href="#gate">Unlock the other 45, free <i>&darr;</i></a>
       </div>
       <div class="hf">
-        <p class="hdisc"><b>Disclaimer:</b> This list is for education and entertainment only. It is not financial advice or a recommendation to buy or sell any fund. Past performance does not guarantee future results, and data may be delayed or inaccurate. Do your own research.</p>
-        <div class="btns">
-          <a class="btn dark" href="#list">See the list &darr;</a>
-          <a class="btn pro" href="https://topdividendetfspro.com/?utm_source=topdividendetfs&utm_medium=2027&utm_campaign=best_2027_hero">Go PRO! 🏆</a>
+        <div class="heroform" data-lead="hero">
+          <p class="hft"><b>Get all 50 names, <em>100% free</em></b>Sent to your inbox instantly.</p>
+          <form class="lf" novalidate><input type="email" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send me the list →</button></form>
+          <p class="gerr" hidden></p>
+          <p class="hff">No cost, no credit card. You'll also get my dividend ETF emails. Unsubscribe anytime.</p>
         </div>
       </div>
+      <div class="hd"><p class="hdisc"><b>Disclaimer:</b> This list is for education and entertainment only. It is not financial advice or a recommendation to buy or sell any fund. Past performance does not guarantee future results, and data may be delayed or inaccurate. Do your own research.</p></div>
     </div>
   </div>
 
@@ -378,12 +440,14 @@
         <button id="moreBtn" class="morebtn" type="button">Show all 50</button>
         <div class="lockzone" id="lockzone">
           <table class="led fake" aria-hidden="true"><tbody><tr><td class="rk">6</td><td class="fund"><a>$ETFA</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:47.7%"></i></div><b>31.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+30%</td><td class="num"><span class="lbl">Yield</span>12.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">7</td><td class="fund"><a>$ETFB</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:46.0%"></i></div><b>29.9%</b></div></td><td class="num"><span class="lbl">Total return</span>+33%</td><td class="num"><span class="lbl">Yield</span>13.3%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">8</td><td class="fund"><a>$ETFC</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:44.3%"></i></div><b>28.8%</b></div></td><td class="num"><span class="lbl">Total return</span>+36%</td><td class="num"><span class="lbl">Yield</span>14.6%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.2 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">9</td><td class="fund"><a>$ETFD</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:42.6%"></i></div><b>27.7%</b></div></td><td class="num"><span class="lbl">Total return</span>+39%</td><td class="num"><span class="lbl">Yield</span>15.9%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.3 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">10</td><td class="fund"><a>$ETFE</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:40.9%"></i></div><b>26.6%</b></div></td><td class="num"><span class="lbl">Total return</span>+42%</td><td class="num"><span class="lbl">Yield</span>17.2%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.4 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">11</td><td class="fund"><a>$ETFF</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:39.2%"></i></div><b>25.5%</b></div></td><td class="num"><span class="lbl">Total return</span>+45%</td><td class="num"><span class="lbl">Yield</span>18.5%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.5 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">12</td><td class="fund"><a>$ETFG</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:37.5%"></i></div><b>24.4%</b></div></td><td class="num"><span class="lbl">Total return</span>+48%</td><td class="num"><span class="lbl">Yield</span>19.8%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.6 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">13</td><td class="fund"><a>$ETFH</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:35.8%"></i></div><b>23.3%</b></div></td><td class="num"><span class="lbl">Total return</span>+51%</td><td class="num"><span class="lbl">Yield</span>21.1%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.7 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">14</td><td class="fund"><a>$ETFI</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:34.1%"></i></div><b>22.2%</b></div></td><td class="num"><span class="lbl">Total return</span>+54%</td><td class="num"><span class="lbl">Yield</span>22.4%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.8 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">15</td><td class="fund"><a>$ETFJ</a><span class="nm">Enhanced Dividend Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:32.4%"></i></div><b>21.1%</b></div></td><td class="num"><span class="lbl">Total return</span>+57%</td><td class="num"><span class="lbl">Yield</span>23.7%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.0 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">16</td><td class="fund"><a>$ETFK</a><span class="nm">Premium Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:30.7%"></i></div><b>20.0%</b></div></td><td class="num"><span class="lbl">Total return</span>+60%</td><td class="num"><span class="lbl">Yield</span>25.0%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.1 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">17</td><td class="fund"><a>$ETFL</a><span class="nm">Covered Call Income ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:29.1%"></i></div><b>18.9%</b></div></td><td class="num"><span class="lbl">Total return</span>+63%</td><td class="num"><span class="lbl">Yield</span>26.3%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.2 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">18</td><td class="fund"><a>$ETFM</a><span class="nm">High Income Equity ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:27.4%"></i></div><b>17.8%</b></div></td><td class="num"><span class="lbl">Total return</span>+66%</td><td class="num"><span class="lbl">Yield</span>27.6%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.3 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr><tr><td class="rk">19</td><td class="fund"><a>$ETFN</a><span class="nm">Option Income Strategy ETF</span><span class="mt">Fund provider &middot; pays monthly</span></td><td class="ann"><span class="lbl">Annualized return</span><div class="bar"><div class="trk"><i style="width:25.7%"></i></div><b>16.7%</b></div></td><td class="num"><span class="lbl">Total return</span>+69%</td><td class="num"><span class="lbl">Yield</span>28.9%</td><td class="since"><span class="lbl">Trading since</span>Jan 2024 <small>2.4 yrs</small></td><td class="dc"><span class="lbl">Price decay</span><span class="no">No</span></td></tr></tbody></table>
-          <div class="gate" id="gate"><div class="gk">🔒 #6 to #50 are locked</div><h3>Unlock the other <em>45 names</em></h3>
+          <div class="gate" id="gate" data-lead="unlock"><div class="gk">🔒 #6 to #50 are locked</div><h3>Unlock the other <em>45 names</em></h3>
             <div class="gfree">100% FREE</div>
             <p class="ginst">The full list is <b>sent to you instantly</b></p>
-            <p>You've seen the top 5. Enter your email and I'll send you <b>the complete top 50</b>.</p>
-            <form id="gateForm" novalidate><input type="email" id="gateEmail" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send me the list →</button></form>
-            <p class="gerr" id="gateErr" hidden></p>
+            <div class="tease"><div class="tzh">What's behind the lock</div>
+              <ul><li><b data-k="lkNodecay">24</b><span>more names with <strong>no price decay</strong></span></li><li><b data-k="lkHuge">16</b><span>more names yielding <strong>20% or higher</strong></span></li><li><b data-k="lkSteady">16</b><span>more names with <strong>steady payouts</strong></span></li><li><b data-k="lkBeat">25</b><span>more names ahead of <strong>$VOO's</strong> yearly return</span></li></ul></div>
+            <p class="why"><b>Why is it locked?</b> The full ranking goes to my email readers. It costs nothing, just tell me where to send it.</p>
+            <form class="lf" id="gateForm" novalidate><input type="email" id="gateEmail" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send me the list →</button></form>
+            <p class="gerr" hidden></p>
             <ul class="gpts"><li>All 50 names, ranked</li><li>Yield, total return and price decay for each</li><li>No credit card, no cost</li></ul>
             <p class="gfine">You'll also get my dividend ETF emails. Unsubscribe anytime.</p></div>
         </div>
@@ -505,6 +569,18 @@
     <p style="margin:6px 0 0">© 2026 Dividend Empire LLC</p>
   </footer>
 
+<div class="ebar" id="ebar" data-lead="bar" role="region" aria-label="Get the full list by email"><div class="ebar-in"><p>All 50 names, <em>100% free</em></p>
+  <form class="lf" novalidate><input type="email" placeholder="Your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send it →</button></form></div>
+  <p class="gerr" hidden></p><button class="x" type="button" aria-label="Close">&times;</button></div>
+
+<div class="xp" id="xp" role="dialog" aria-modal="true" aria-labelledby="xpT"><div class="xp-c" data-lead="popup"><button class="x" type="button" aria-label="Close">&times;</button>
+  <h3 id="xpT">Before you go: <em>45 names</em> are still locked</h3>
+  <p>You've only seen 5 of the 50. <b><span data-k="lkNodecay">24</span> of the locked ones show no price decay.</b> I'll email you the full list instantly, 100% free.</p>
+  <form class="lf" novalidate><input type="email" placeholder="Enter your email address" autocomplete="email" aria-label="Email address" required><input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Send me the list →</button></form>
+  <p class="gerr" hidden></p>
+  <p class="hff">You'll also get my dividend ETF emails. Unsubscribe anytime.</p>
+  <button class="no" type="button">No thanks</button></div></div>
+
 <script>
 (function () {
   var CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTxCiod-Cwry7E6k9Un9dgrM_ANymC36_IO_wLyNj-YDo2KI7mp_1ZzyNBnBGZOxT48QPM8TCwtsmA4/pub?gid=0&single=true&output=csv';
@@ -575,7 +651,8 @@
     var old = top.slice().sort(function (x, y) { return y.y - x.y; })[0], prov = {}, dt = new Date(now);
     top.forEach(function (r) { prov[r.p] = 1; });
     var hugeDecay = top.filter(function (r) { return r.g.indexOf('huge') > -1 && r.decay === 'YES'; }).length;
-    return { asof: MON[dt.getMonth()] + ' ' + dt.getDate() + ', ' + dt.getFullYear(), total: d.all.length - 1, pool: d.pool.length, more: d.all.length - 1 - top.length,
+    var lk = top.filter(function (r) { return r.rank >= LOCK_FROM; }), ln = function (g) { return lk.filter(function (r) { return r.g.indexOf(g) > -1; }).length; };
+    return { lkNodecay: ln('nodecay'), lkHuge: ln('huge'), lkSteady: ln('steady'), lkBeat: lk.filter(function (r) { return r.a > voo.a; }).length, asof: MON[dt.getMonth()] + ' ' + dt.getDate() + ', ' + dt.getFullYear(), total: d.all.length - 1, pool: d.pool.length, more: d.all.length - 1 - top.length,
       topAnn: pct(top[0].a), topSym: '$' + top[0].s, vooAnn: voo.a.toFixed(1) + '%', lastAnn: pct(top[top.length - 1].a),
       nHuge: n('huge'), nNodecay: n('nodecay'), nSteady: n('steady'), nRecord: n('record'), hugeDecay: hugeDecay, decay: top.length - n('nodecay'),
       beat: top.filter(function (r) { return r.a > voo.a; }).length, monthly: top.filter(function (r) { return r.freq === 'Monthly'; }).length, weekly: top.filter(function (r) { return r.freq === 'Weekly'; }).length,
@@ -627,27 +704,71 @@
   document.getElementById('tabPro').parentNode.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) { try { gtag('event', 'pro_click', { placement: 'best_2027_tab_' + tab, page_path: '/2027' }); } catch (x) {} } });
   apply();
 
-  /* email gate for #6 to #50: MailerLite sends the link to the full list page */
-  var gf = document.getElementById('gateForm');
-  if (gf) gf.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var inp = document.getElementById('gateEmail'), btn = gf.querySelector('button'), err = document.getElementById('gateErr'), email = (inp.value || '').trim();
-    err.hidden = true;
-    if (gf.website && gf.website.value) return;
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Please enter a valid email address.'; err.hidden = false; inp.focus(); return; }
-    btn.disabled = true; btn.textContent = 'Sending...';
-    var fd = new FormData(); fd.append('fields[email]', email); fd.append('ml-submit', '1'); fd.append('anticsrf', 'true');
-    fetch(FORM, { method: 'POST', body: fd, mode: 'cors' })
-      .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
-      .catch(function () { return fetch(FORM, { method: 'POST', body: fd, mode: 'no-cors' }).then(function () { return { success: true }; }); })
-      .then(function (res) {
-        if (!(res && res.success)) throw new Error('failed');
-        document.getElementById('gate').classList.add('done'); document.getElementById('gate').innerHTML = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your list is <em>in your inbox</em></h3><p>I just emailed you the link to <b>the complete top 50</b>. It usually lands within a minute.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
-        document.getElementById('gate').scrollIntoView({ block: 'start' });
-        try { gtag('event', 'generate_lead', { form: 'list_2027_unlock', page_path: '/2027' }); } catch (x) {}
-      })
-      .catch(function () { btn.disabled = false; btn.textContent = 'Send me the list \u2192'; err.textContent = 'Something went wrong. Please try again.'; err.hidden = false; });
+  /* every email box on the page (hero, unlock box, slim bar, leaving pop-up): MailerLite emails the link to the full list page */
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function put(k) { try { localStorage.setItem(k, '1'); } catch (e) {} }
+  function ev(n, p) { try { p.page_path = '/2027'; gtag('event', n, p); } catch (e) {} }
+  var bar = document.getElementById('ebar'), xp = document.getElementById('xp'), gate = document.getElementById('gate'), hero = document.querySelector('.heroform');
+  var joined = get('tde2027_joined') === '1', barOff = false, xpSeen = get('tde2027_popup') === '1', back = null;
+  var OK = '<div class="gk">\uD83D\uDCEC Check your inbox</div><h3>Your list is <em>in your inbox</em></h3><p>I just emailed you the link to <b>the complete top 50</b>. It usually lands within a minute.</p><p class="gfine">Don\'t see it in a few minutes? Check your Promotions or Spam folder.</p>';
+  function done(where) {
+    joined = true; put('tde2027_joined');
+    gate.classList.add('done'); gate.innerHTML = OK;
+    hero.innerHTML = '<p class="hft" style="margin:0"><b>Your list is <em>in your inbox</em></b>I just emailed you the link to the complete top 50. Check Promotions or Spam if you don\'t see it in a few minutes.</p>';
+    if (where === 'popup') { xp.querySelector('.xp-c').innerHTML = '<h3>Your list is <em>in your inbox</em></h3><p>I just emailed you the link to <b>the complete top 50</b>. Check Promotions or Spam if you don\'t see it in a few minutes.</p><button class="no" type="button">Close</button>'; xp.querySelector('.no').focus(); }
+    if (where === 'unlock' || where === 'bar') gate.scrollIntoView({ block: 'start' });
+    seeBar();
+  }
+  [].forEach.call(document.querySelectorAll('form.lf'), function (f) {
+    var box = f.closest('[data-lead]'), where = box.getAttribute('data-lead'), err = box.querySelector('.gerr'), inp = f.querySelector('input[type=email]'), btn = f.querySelector('button'), label = btn.textContent;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = (inp.value || '').trim(); err.hidden = true;
+      if (btn.disabled || (f.website && f.website.value)) return;
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Please enter a valid email address.'; err.hidden = false; inp.focus(); return; }
+      btn.disabled = true; btn.textContent = 'Sending...';
+      var fd = new FormData(); fd.append('fields[email]', email); fd.append('ml-submit', '1'); fd.append('anticsrf', 'true');
+      fetch(FORM, { method: 'POST', body: fd, mode: 'cors' })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .catch(function () { return fetch(FORM, { method: 'POST', body: fd, mode: 'no-cors' }).then(function () { return { success: true }; }); })
+        .then(function (res) { if (!(res && res.success)) throw new Error('failed'); ev('generate_lead', { form: 'list_2027_unlock', placement: where }); done(where); })
+        .catch(function () { btn.disabled = false; btn.textContent = label; err.textContent = 'Something went wrong. Please try again.'; err.hidden = false; });
+    });
   });
+
+  /* slim bar: only while neither the hero box nor the unlock box is on screen */
+  function onScreen(el) { var b = el.getBoundingClientRect(); return b.bottom > 70 && b.top < window.innerHeight - 60; }
+  function seeBar() {
+    var typing = bar.contains(document.activeElement) && document.activeElement.type === 'email';
+    var on = !joined && !barOff && window.scrollY > 200 && (typing || (!onScreen(hero) && !onScreen(gate)));
+    bar.classList.toggle('show', on); document.body.classList.toggle('has-ebar', !joined && !barOff);
+  }
+  window.addEventListener('scroll', seeBar, { passive: true }); window.addEventListener('resize', seeBar);
+  bar.querySelector('.x').addEventListener('click', function () { barOff = true; seeBar(); });
+  seeBar();
+
+  /* leaving pop-up, once per visitor: the mouse heads for the top of the window, or on phones a quick scroll back up after a real look at the page */
+  function openXp() {
+    if (joined || xpSeen || xp.classList.contains('open')) return;
+    var a = document.activeElement; if (a && a.type === 'email') return;
+    xpSeen = true; put('tde2027_popup'); back = a; xp.classList.add('open'); ev('leave_popup', { action: 'shown' });
+    if (window.matchMedia('(hover:hover)').matches) xp.querySelector('input[type=email]').focus(); else xp.querySelector('.x').focus();
+  }
+  function closeXp() { xp.classList.remove('open'); if (back && back.focus) back.focus(); }
+  xp.addEventListener('click', function (e) { if (e.target === xp || e.target.closest('.x') || e.target.closest('.no')) closeXp(); });
+  document.addEventListener('keydown', function (e) {
+    if (!xp.classList.contains('open')) return;
+    if (e.key === 'Escape') { closeXp(); return; }
+    if (e.key === 'Tab') { var f = [].filter.call(xp.querySelectorAll('button,input'), function (x) { return x.tabIndex > -1; }), a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+  });
+  var t0 = Date.now(), deep = 0, peakY = 0;
+  document.documentElement.addEventListener('mouseleave', function (e) { if (e.clientY <= 0 && Date.now() - t0 > 5000) openXp(); });
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY; deep = Math.max(deep, y); if (y > peakY) peakY = y;
+    if (window.matchMedia('(hover:none)').matches && Date.now() - t0 > 20000 && deep > window.innerHeight * 3 && peakY - y > 500) openXp();
+    if (peakY - y > 500) peakY = y;
+  }, { passive: true });
 
   /* refresh from the live database so the list stays current through 2027; the built-in table stays if this fails */
   Promise.all([
