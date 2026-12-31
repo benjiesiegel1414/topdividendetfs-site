@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:16:16.747Z",
+  "updated": "2026-12-31T05:02:57.660Z",
   "total_tracked": 187,
   "top": [
     {
@@ -17,13 +17,13 @@
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 8,
+      "votes": 10,
       "yield": "97.0%"
     },
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 7,
+      "votes": 8,
       "yield": "40.2%"
     },
     {
@@ -33,16 +33,22 @@
       "yield": "2.1%"
     },
     {
+      "symbol": "XLEI",
+      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+      "votes": 6,
+      "yield": "21.4%"
+    },
+    {
+      "symbol": "OVL",
+      "name": "Overlay Shares Large Cap Equity ETF",
+      "votes": 5,
+      "yield": "10.5%"
+    },
+    {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 5,
       "yield": "21%"
-    },
-    {
-      "symbol": "XLEI",
-      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 5,
-      "yield": "21.4%"
     },
     {
       "symbol": "HDV",
@@ -55,12 +61,6 @@
       "name": "JPMorgan NASDAQ Equity Premium Income ETF",
       "votes": 4,
       "yield": "12.1%"
-    },
-    {
-      "symbol": "PLTY",
-      "name": "YieldMax PLTR Option Income Strategy ETF",
-      "votes": 4,
-      "yield": "66%"
     }
   ]
 }
