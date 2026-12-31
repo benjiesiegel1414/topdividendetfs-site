@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T13:54:36.355Z",
-  "total_tracked": 187,
+  "updated": "2026-12-31T23:09:58.638Z",
+  "total_tracked": 188,
   "top": [
     {
       "symbol": "HAKY",
@@ -11,56 +11,56 @@
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 13,
+      "votes": 14,
       "yield": "8.5%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 10,
-      "yield": "97.0%"
+      "yield": "47.9%"
     },
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 9,
-      "yield": "40.2%"
+      "votes": 10,
+      "yield": "40.3%"
+    },
+    {
+      "symbol": "XLEI",
+      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+      "votes": 8,
+      "yield": "21.1%"
     },
     {
       "symbol": "DIVB",
       "name": "iShares Core Dividend ETF",
       "votes": 7,
-      "yield": "2.1%"
-    },
-    {
-      "symbol": "XLEI",
-      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 7,
-      "yield": "21.4%"
+      "yield": "2.4%"
     },
     {
       "symbol": "OVL",
       "name": "Overlay Shares Large Cap Equity ETF",
-      "votes": 6,
+      "votes": 7,
       "yield": "10.5%"
+    },
+    {
+      "symbol": "JEPQ",
+      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
+      "votes": 5,
+      "yield": "12.1%"
+    },
+    {
+      "symbol": "QQQI",
+      "name": "NEOS Nasdaq 100 High Income ETF",
+      "votes": 5,
+      "yield": "14.2%"
     },
     {
       "symbol": "TMGN",
       "name": "TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF",
       "votes": 5,
       "yield": "21%"
-    },
-    {
-      "symbol": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "votes": 4,
-      "yield": "3.4%"
-    },
-    {
-      "symbol": "JEPQ",
-      "name": "JPMorgan NASDAQ Equity Premium Income ETF",
-      "votes": 4,
-      "yield": "12.1%"
     }
   ]
 }
