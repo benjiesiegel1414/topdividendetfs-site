@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:02:57.660Z",
+  "updated": "2026-12-31T13:54:36.355Z",
   "total_tracked": 187,
   "top": [
     {
@@ -11,7 +11,7 @@
     {
       "symbol": "GPIX",
       "name": "Goldman Sachs S&P 500 Premium Income ETF",
-      "votes": 12,
+      "votes": 13,
       "yield": "8.5%"
     },
     {
@@ -23,7 +23,7 @@
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 8,
+      "votes": 9,
       "yield": "40.2%"
     },
     {
@@ -35,13 +35,13 @@
     {
       "symbol": "XLEI",
       "name": "State Street Energy Select Sector SPDR Premium Income ETF",
-      "votes": 6,
+      "votes": 7,
       "yield": "21.4%"
     },
     {
       "symbol": "OVL",
       "name": "Overlay Shares Large Cap Equity ETF",
-      "votes": 5,
+      "votes": 6,
       "yield": "10.5%"
     },
     {
