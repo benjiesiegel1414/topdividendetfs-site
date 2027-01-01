@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:09:58.638Z",
+  "updated": "2027-01-01T05:25:53.930Z",
   "total_tracked": 188,
   "top": [
     {
@@ -15,16 +15,16 @@
       "yield": "8.5%"
     },
     {
+      "symbol": "CHPY",
+      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+      "votes": 12,
+      "yield": "40.3%"
+    },
+    {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
       "votes": 10,
       "yield": "47.9%"
-    },
-    {
-      "symbol": "CHPY",
-      "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 10,
-      "yield": "40.3%"
     },
     {
       "symbol": "XLEI",
