@@ -220,6 +220,10 @@
   "FYEE": "Fidelity Yield Enhanced Equity ETF",
   "XSHP": "Kurv SpaceX Enhanced Income ETF",
   "CGDV": "Capital Group Dividend Value ETF",
-  "PVAL": "Putnam Focused Large Cap Value ETF"
+  "PVAL": "Putnam Focused Large Cap Value ETF",
+  "BNDS": "Infrastructure Capital Bond Income ETF",
+  "MUB": "iShares National Muni Bond ETF",
+  "VCIT": "Vanguard Intermediate-Term Corporate Bond ETF",
+  "VGIT": "Vanguard Intermediate-Term Treasury ETF"
  }
 }
