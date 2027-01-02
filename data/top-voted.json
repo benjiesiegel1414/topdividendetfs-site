@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:15:36.511Z",
+  "updated": "2027-01-02T04:53:52.565Z",
   "total_tracked": 195,
   "top": [
     {
@@ -11,14 +11,44 @@
     {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
-      "votes": 2,
+      "votes": 3,
       "yield": "40.2%"
     },
     {
       "symbol": "AMDW",
       "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 1,
+      "votes": 2,
       "yield": "48.8%"
+    },
+    {
+      "symbol": "OMAH",
+      "name": "VistaShares Target 15 Berkshire Select Income ETF",
+      "votes": 1,
+      "yield": "15.6%"
+    },
+    {
+      "symbol": "OVL",
+      "name": "Overlay Shares Large Cap Equity ETF",
+      "votes": 1,
+      "yield": "10.4%"
+    },
+    {
+      "symbol": "SCHD",
+      "name": "Schwab U.S. Dividend Equity ETF",
+      "votes": 1,
+      "yield": "3.1%"
+    },
+    {
+      "symbol": "SPYT",
+      "name": "Defiance S&P 500 Income Target ETF",
+      "votes": 1,
+      "yield": "21.2%"
+    },
+    {
+      "symbol": "XLEI",
+      "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+      "votes": 1,
+      "yield": "21.1%"
     },
     {
       "symbol": "AAPW",
@@ -31,36 +61,6 @@
       "name": "VistaShares Target 15 ACKtivist Distribution ETF",
       "votes": 0,
       "yield": "14.9%"
-    },
-    {
-      "symbol": "AHD",
-      "name": "GraniteShares Autocallable HOOD ETF",
-      "votes": 0,
-      "yield": "36%"
-    },
-    {
-      "symbol": "AIPI",
-      "name": "REX AI Equity Premium Income ETF",
-      "votes": 0,
-      "yield": "34.8%"
-    },
-    {
-      "symbol": "AMDY",
-      "name": "YieldMax AMD Option Income Strategy ETF",
-      "votes": 0,
-      "yield": "85%"
-    },
-    {
-      "symbol": "AMYY",
-      "name": "GraniteShares YieldBOOST AMD ETF",
-      "votes": 0,
-      "yield": "69%"
-    },
-    {
-      "symbol": "AMZW",
-      "name": "Roundhill AMZN WeeklyPay ETF",
-      "votes": 0,
-      "yield": "46%"
     }
   ]
 }
