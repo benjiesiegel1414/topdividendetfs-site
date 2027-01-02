@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:53:52.565Z",
+  "updated": "2027-01-02T13:01:53.340Z",
   "total_tracked": 195,
   "top": [
     {
@@ -9,16 +9,16 @@
       "yield": "8.5%"
     },
     {
+      "symbol": "AMDW",
+      "name": "AMDW AMD WeeklyPay ETF",
+      "votes": 3,
+      "yield": "48.8%"
+    },
+    {
       "symbol": "CHPY",
       "name": "YieldMax Semiconductor Portfolio Option Income ETF",
       "votes": 3,
       "yield": "40.2%"
-    },
-    {
-      "symbol": "AMDW",
-      "name": "AMDW AMD WeeklyPay ETF",
-      "votes": 2,
-      "yield": "48.8%"
     },
     {
       "symbol": "OMAH",
@@ -31,6 +31,12 @@
       "name": "Overlay Shares Large Cap Equity ETF",
       "votes": 1,
       "yield": "10.4%"
+    },
+    {
+      "symbol": "OVQ",
+      "name": "Overlay Shares Nasdaq 100 Income ETF",
+      "votes": 1,
+      "yield": "12%"
     },
     {
       "symbol": "SCHD",
@@ -55,12 +61,6 @@
       "name": "Roundhill AAPL WeeklyPay ETF",
       "votes": 0,
       "yield": "33%"
-    },
-    {
-      "symbol": "ACKY",
-      "name": "VistaShares Target 15 ACKtivist Distribution ETF",
-      "votes": 0,
-      "yield": "14.9%"
     }
   ]
 }
